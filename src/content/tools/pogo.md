@@ -8,7 +8,7 @@ tags: ["cli", "database", "kubernetes"]
 language: "Go"
 license: "MIT"
 date_added: "2026-11-29"
-featured: false
+featured: true
 ---
 
 run "pogo" and the tool starts a lightweight database client configured against a CNPG cluster in that namespace. No manual port-forwarding or figuring out credentials.

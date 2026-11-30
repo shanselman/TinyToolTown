@@ -9,7 +9,7 @@ tags: ["markdown"]
 language: "Rust"
 license: "MIT"
 date_added: "2026-11-29"
-featured: false
+featured: true
 ---
 
 Open a folder, and pleph shows the markdown files (and folders containing markdown) in that folder. Written in rust to be super-fast.
