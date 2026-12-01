@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import AgentSubmissionPrompt from '../components/AgentSubmissionPrompt.astro';
 
 const toolThemes = [
   'None (site default)',
@@ -91,6 +92,8 @@ const issueBaseUrl = 'https://github.com/shanselman/TinyToolTown/issues/new?temp
           </a>
         </div>
       </div>
+
+      <AgentSubmissionPrompt />
 
       <!-- TinyToolSubmitter CLI -->
       <div class="method-card cli-card">
