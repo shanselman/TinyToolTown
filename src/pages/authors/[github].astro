@@ -32,7 +32,7 @@ const contentProfileEntry = profileEntries.find(entry => {
 const contentProfile = contentProfileEntry ? {
   ...contentProfileEntry.data,
   github: normalizeGitHubHandle(contentProfileEntry.data.github || contentProfileEntry.id.replace(/\.md$/, '')),
-  intro: contentProfileEntry.data.intro || contentProfileEntry.body.trim(),
+  intro: contentProfileEntry.data.intro || contentProfileEntry.body?.trim() || '',
 } satisfies AuthorProfile : undefined;
 const profile = contentProfile || customAuthorProfiles[author.github];
 const isClaimed = Boolean(profile);
