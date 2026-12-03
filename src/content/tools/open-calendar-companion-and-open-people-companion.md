@@ -1,0 +1,16 @@
+---
+name: "Open Calendar Companion and Open People Companion"
+tagline: "Two tiny taskbar companions for your Microsoft 365 calendar and people directory."
+author: "Scott Hanselman"
+author_github: "shanselman"
+github_url: "https://github.com/shanselman/opencalendarcompanion"
+thumbnail: "/thumbnails/open-calendar-companion-and-open-people-companion.webp"
+thumbnail_source: "https://raw.githubusercontent.com/shanselman/opencalendarcompanion/main/docs/screenshot.png"
+tags: ["windows", "calendar", "microsoft-365", "productivity"]
+language: "C#"
+license: "MIT"
+date_added: "2026-12-03"
+featured: false
+---
+
+A small homage to the Microsoft 365 companion apps: Open Calendar Companion shows your day and lets you join online meetings without opening Outlook, while Open People Companion searches colleagues, shows contact cards, and explores org charts. Both are read-only, portable Windows apps that use your existing Microsoft 365 sign-in; the README screenshots use fictional demo data. They are unofficial and independent of Microsoft.
