@@ -17,6 +17,7 @@ A fun, enthusiastic 1-2 sentence overview of what the tool does and why its awes
 
 Content rules:
 - The SUMMARY should be conversational and playful, 1-2 sentences max, under 280 characters
+- Include at least one distinctive word from the Tool name or Tagline in the SUMMARY, without using the complete tool name
 - Pick 3-4 key features, each prefixed with a fun relevant emoji
 - Separate features with " | " (space pipe space)
 - Do NOT use quotes, colons, angle brackets, or newlines in feature text
@@ -100,7 +101,7 @@ function validate(summary, features, context) {
       return { ok: false, reason: `feature length: "${feature}"` };
     }
     if (/[<>:]/.test(feature)) return { ok: false, reason: `feature has forbidden char: "${feature}"` };
-    if (!/^[^\x00-\x7F]+\s+\S/.test(feature)) {
+    if (!/^(?:[^\x00-\x7F]+|[#*0-9]\uFE0F?\u20E3)\s+\S/u.test(feature)) {
       return { ok: false, reason: `feature must start with emoji + space + text: "${feature}"` };
     }
   }

@@ -59,4 +59,9 @@ describe('AI summary prompt and response handling', () => {
 
     expect(parseResponse(`${VALID_RESPONSE}\n<<<SUMMARY>>>duplicate`, TOOL_CONTEXT).ok).toBe(false);
   });
+
+  it('accepts keycap emoji as a feature prefix', () => {
+    const response = VALID_RESPONSE.replace('🔥 Focus sessions', '#️⃣ Search hashtags');
+    expect(parseResponse(response, TOOL_CONTEXT).ok).toBe(true);
+  });
 });

@@ -103,11 +103,16 @@ jobs:
                     signal: controller.signal
                   }
                 );
-                if (!resp.ok) return null;
+                if (!resp.ok) {
+                  console.log(`  ⚠️ README request returned HTTP ${resp.status}`);
+                  return null;
+                }
                 let text = await resp.text();
                 if (text.length > 4000) text = text.slice(0, 4000) + '\n\n[truncated]';
                 return text;
-              } catch {
+              } catch (error) {
+                const message = error instanceof Error ? error.message : String(error);
+                console.log(`  ⚠️ README request failed: ${message.split(token).join('[redacted]').slice(0, 200)}`);
                 return null;
               } finally {
                 clearTimeout(timeout);
