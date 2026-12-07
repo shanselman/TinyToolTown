@@ -70,11 +70,11 @@ Description in markdown body.
 ### GitHub Actions Workflows
 
 - `ci.yml` — Runs `npm ci`, `npm test`, and `npm run build` on every pull request (and `workflow_dispatch`).
-- `deploy.yml` — Builds and deploys to GitHub Pages on push to `main`. Refreshes star counts and generates social cards before building.
+- `deploy.yml` — Builds and deploys to GitHub Pages on push to `main`. Uses the committed star-count cache (no star API calls) and generates social cards before building.
 - `triage-tool.yml` — On new/edited submission issues: runs automated checks, detects duplicates, and applies triage labels.
 - `approve-tool.yml` — Triggered when an issue is labeled `approved`. Adds `queued-import` and dispatches the batch importer.
-- `batch-approve.yml` — Processes the `queued-import` queue: parses issues (shared parser), refuses duplicates, writes tool `.md` files, fetches thumbnails, generates social cards, commits to `main`, and triggers a deploy. Runs on the `approved`-label dispatch with an hourly scheduled fallback. Import commits carry `Imported-from: #N` trailers; after the push, deploy dispatch and per-issue close-out never abort the run, and the next run finishes any queued issue whose trailer is already on `main` instead of flagging it as a duplicate.
+- `batch-approve.yml` — Processes the `queued-import` queue: parses issues (shared parser), refuses duplicates, writes tool `.md` files, fetches thumbnails, generates social cards, commits to `main`, and triggers a deploy. Runs on the `approved`-label dispatch with a scheduled fallback every 6 hours. Import commits carry `Imported-from: #N` trailers; after the push, deploy dispatch and per-issue close-out never abort the run, and the next run finishes any queued issue whose trailer is already on `main` instead of flagging it as a duplicate.
 - `generate-summaries.yml` — Generates AI summaries/features for tools (prompt-injection hardened).
 - `refresh-thumbnails.yml` — Re-fetches thumbnails from READMEs and regenerates affected social cards.
-- `refresh-stars.yml` — Refreshes the GitHub star-count cache and redeploys.
+- `refresh-stars.yml` — Twice weekly (Mon/Thu), refreshes the GitHub star-count cache within an API reserve, commits it, and dispatches a deploy.
 - `refresh-featured-tools.yml` — Rotates the featured-tools selection via PR.

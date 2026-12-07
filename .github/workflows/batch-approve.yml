@@ -8,7 +8,7 @@ on:
         required: false
         default: "25"
   schedule:
-    - cron: "0 * * * *"
+    - cron: "0 */6 * * *"  # Fallback only; approvals dispatch this immediately
 
 concurrency:
   group: tool-file-writer

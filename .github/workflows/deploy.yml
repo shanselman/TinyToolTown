@@ -24,10 +24,6 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - name: Refresh star counts for this build
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/refresh-stars.mjs
       - name: Generate social cards (incremental)
         run: npm run social
       - run: npm run build

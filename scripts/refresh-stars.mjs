@@ -12,6 +12,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
 const TOOLS_DIR = join(ROOT, 'src', 'content', 'tools');
 const CACHE_PATH = join(ROOT, 'src', 'data', 'star-counts.json');
+const API_RESERVE = 200;
 
 function getGitHubRepo(url) {
   if (!url) return null;
@@ -51,8 +52,10 @@ async function main() {
   const rate = await rateRes.json();
   const remaining = rate?.resources?.core?.remaining ?? 0;
   console.log(`GitHub API rate limit remaining: ${remaining}`);
-  if (remaining < repos.size) {
-    console.warn(`⚠ Only ${remaining} requests remaining, need ${repos.size}. Some repos may be skipped.`);
+  // Leave headroom for Pages deploys and issue workflows that share this quota.
+  const budget = Math.max(0, remaining - API_RESERVE);
+  if (budget < repos.size) {
+    console.warn(`⚠ ${remaining} requests remaining; refreshing ${budget} of ${repos.size} repos to keep ${API_RESERVE} in reserve.`);
   }
 
   // Load existing cache
@@ -70,7 +73,10 @@ async function main() {
   } catch {}
 
   // Fetch in batches using conditional requests (ETags)
-  const repoList = [...repos];
+  // Refresh repos missing from the cache first so partial runs fill gaps.
+  const repoList = [...repos]
+    .sort((a, b) => Number(Boolean(cache[a])) - Number(Boolean(cache[b])))
+    .slice(0, budget);
   let fetched = 0;
   let notModified = 0;
   for (let i = 0; i < repoList.length; i += 20) {
