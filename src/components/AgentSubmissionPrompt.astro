@@ -11,8 +11,11 @@ Share the issue links. Tiny Tool Town's maintainers will review each submission.
 ---
 
 <section class="agent-prompt-card" data-agent-prompt>
-  <h2>Built a few tiny tools?</h2>
-  <p>Let your coding agent submit them with GitHub CLI. We'll review each one.</p>
+  <div class="agent-prompt-header">
+    <span aria-hidden="true">🤖</span>
+    <h2>Submit by Agent</h2>
+  </div>
+  <p>Built a few tiny tools? Copy this prompt into your coding agent to submit them with GitHub CLI. We'll review each one.</p>
   <button type="button" class="btn btn-secondary copy-prompt-btn" data-copy-prompt>Copy prompt</button>
   <p class="copy-status" role="status" aria-live="polite" data-copy-status></p>
   <noscript><p>Open the prompt below to copy it manually.</p></noscript>
@@ -56,23 +59,31 @@ Share the issue links. Tiny Tool Town's maintainers will review each submission.
 
 <style>
   .agent-prompt-card {
-    max-width: 600px;
-    margin: 0 auto 1.5rem;
-    padding: 1.5rem;
+    padding: 2rem;
     background: var(--color-bg-card);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
-    text-align: center;
+  }
+
+  .agent-prompt-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .agent-prompt-header span {
+    font-size: 1.5rem;
   }
 
   .agent-prompt-card h2 {
-    font-size: 1.2rem;
-    margin-bottom: 0.35rem;
+    font-size: 1.25rem;
+    font-weight: 700;
   }
 
   .agent-prompt-card p {
     color: var(--color-text-muted);
-    margin-bottom: 0.9rem;
+    margin-bottom: 1.5rem;
   }
 
   .copy-prompt-btn {
@@ -101,7 +112,6 @@ Share the issue links. Tiny Tool Town's maintainers will review each submission.
   summary {
     color: var(--color-accent);
     cursor: pointer;
-    text-align: center;
   }
 
   pre {
@@ -122,11 +132,5 @@ Share the issue links. Tiny Tool Town's maintainers will review each submission.
 
   :global([data-theme="geocities"]) .agent-prompt-card {
     background: var(--color-bg);
-  }
-
-  @media (max-width: 640px) {
-    summary {
-      text-align: left;
-    }
   }
 </style>

@@ -23,7 +23,7 @@ const toolThemes = [
 const issueBaseUrl = 'https://github.com/shanselman/TinyToolTown/issues/new?template=submit-tool.yml';
 ---
 
-<BaseLayout title="Submit a Tool — Tiny Tool Town 🏘️" description="Add your tiny tool to the town! Just fill out a quick GitHub Issue.">
+<BaseLayout title="Submit a Tool — Tiny Tool Town 🏘️" description="Add your tiny tool to the town with GitHub or a coding agent.">
   <Header />
 
   <main id="main" class="container">
@@ -35,7 +35,7 @@ const issueBaseUrl = 'https://github.com/shanselman/TinyToolTown/issues/new?temp
         <div class="method-card primary">
           <div class="method-header">
             <span class="method-icon">📝</span>
-            <h2>Submit via GitHub Issue</h2>
+            <h2>Submit by GitHub Issue</h2>
           </div>
           <p>Just fill out a quick form — no forking, no PRs, no fuss. We'll take care of the rest!</p>
 
@@ -91,42 +91,44 @@ const issueBaseUrl = 'https://github.com/shanselman/TinyToolTown/issues/new?temp
             Submit Your Tool →
           </a>
         </div>
-      </div>
 
-      <AgentSubmissionPrompt />
+        <div class="agent-methods">
+          <AgentSubmissionPrompt />
 
-      <!-- TinyToolSubmitter CLI -->
-      <div class="method-card cli-card">
-        <div class="method-header">
-          <span class="method-icon">🤖</span>
-          <h2>Submit with TinyToolSubmitter CLI</h2>
-        </div>
-        <p>Use the <a href="https://github.com/jamesmontemagno/TinyToolSubmitter" target="_blank" rel="noopener">TinyToolSubmitter</a> CLI to auto-generate your submission using GitHub Copilot! Install via npm (<a href="https://www.npmjs.com/package/tiny-tool-submitter" target="_blank" rel="noopener">tiny-tool-submitter</a>) or use the .NET tool.</p>
-
-        <div class="cli-segmented" aria-label="TinyToolSubmitter install method">
-          <input type="radio" name="cli-mode" id="cli-mode-npm" checked />
-          <label for="cli-mode-npm">npm</label>
-
-          <input type="radio" name="cli-mode" id="cli-mode-dotnet" />
-          <label for="cli-mode-dotnet">.NET</label>
-
-          <div class="cli-commands">
-            <div class="cli-option cli-panel-npm" id="cli-panel-npm">
-              <strong>Install and run with npm:</strong>
-              <pre><code>npm i -g tiny-tool-submitter
-tiny-tool-submit [path-to-repo]</code></pre>
-              <strong>Or run once with npx (no install):</strong>
-              <pre><code>npx tiny-tool-submitter [path-to-repo]</code></pre>
-              <p class="cli-note cli-note-inline">Requires <a href="https://docs.github.com/en/copilot/github-copilot-in-the-cli" target="_blank" rel="noopener">GitHub Copilot CLI</a> on your PATH and Node.js/npm installed.</p>
+          <!-- TinyToolSubmitter CLI -->
+          <div class="method-card cli-card">
+            <div class="method-header">
+              <span class="method-icon">🤖</span>
+              <h2>Submit with TinyToolSubmitter CLI</h2>
             </div>
+            <p>Use the <a href="https://github.com/jamesmontemagno/TinyToolSubmitter" target="_blank" rel="noopener">TinyToolSubmitter</a> CLI to auto-generate your submission using GitHub Copilot! Install via npm (<a href="https://www.npmjs.com/package/tiny-tool-submitter" target="_blank" rel="noopener">tiny-tool-submitter</a>) or use the .NET tool.</p>
 
-            <div class="cli-option cli-panel-dotnet" id="cli-panel-dotnet">
-              <strong>Install and run with .NET:</strong>
-              <pre><code>dotnet tool install --global TinyToolSubmitter
+            <div class="cli-segmented" aria-label="TinyToolSubmitter install method">
+              <input type="radio" name="cli-mode" id="cli-mode-npm" checked />
+              <label for="cli-mode-npm">npm</label>
+
+              <input type="radio" name="cli-mode" id="cli-mode-dotnet" />
+              <label for="cli-mode-dotnet">.NET</label>
+
+              <div class="cli-commands">
+                <div class="cli-option cli-panel-npm" id="cli-panel-npm">
+                  <strong>Install and run with npm:</strong>
+                  <pre><code>npm i -g tiny-tool-submitter
 tiny-tool-submit [path-to-repo]</code></pre>
-              <strong>Or run directly with dnx:</strong>
-              <pre><code>dnx TinyToolSubmitter</code></pre>
-              <p class="cli-note cli-note-inline">Requires <a href="https://docs.github.com/en/copilot/github-copilot-in-the-cli" target="_blank" rel="noopener">GitHub Copilot CLI</a> on your PATH and .NET 10 SDK installed.</p>
+                  <strong>Or run once with npx (no install):</strong>
+                  <pre><code>npx tiny-tool-submitter [path-to-repo]</code></pre>
+                  <p class="cli-note cli-note-inline">Requires <a href="https://docs.github.com/en/copilot/github-copilot-in-the-cli" target="_blank" rel="noopener">GitHub Copilot CLI</a> on your PATH and Node.js/npm installed.</p>
+                </div>
+
+                <div class="cli-option cli-panel-dotnet" id="cli-panel-dotnet">
+                  <strong>Install and run with .NET:</strong>
+                  <pre><code>dotnet tool install --global TinyToolSubmitter
+tiny-tool-submit [path-to-repo]</code></pre>
+                  <strong>Or run directly with dnx:</strong>
+                  <pre><code>dnx TinyToolSubmitter</code></pre>
+                  <p class="cli-note cli-note-inline">Requires <a href="https://docs.github.com/en/copilot/github-copilot-in-the-cli" target="_blank" rel="noopener">GitHub Copilot CLI</a> on your PATH and .NET 10 SDK installed.</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -189,7 +191,7 @@ tiny-tool-submit [path-to-repo]</code></pre>
 <style>
   .submit-page {
     padding: 2.5rem 0 3rem;
-    max-width: 800px;
+    max-width: 960px;
     margin: 0 auto;
   }
 
@@ -206,10 +208,17 @@ tiny-tool-submit [path-to-repo]</code></pre>
   }
 
   .methods {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
     gap: 1.5rem;
     margin-bottom: 3rem;
+  }
+
+  .agent-methods {
+    display: grid;
+    gap: 1.5rem;
+    min-width: 0;
   }
 
   .method-card {
@@ -372,7 +381,6 @@ tiny-tool-submit [path-to-repo]</code></pre>
   }
 
   .cli-card {
-    margin-top: 1.5rem;
     border-color: rgba(99, 179, 237, 0.3);
   }
 
@@ -493,6 +501,12 @@ tiny-tool-submit [path-to-repo]</code></pre>
   .guideline p {
     color: var(--color-text-muted);
     font-size: 0.9rem;
+  }
+
+  @media (max-width: 720px) {
+    .methods {
+      grid-template-columns: 1fr;
+    }
   }
 </style>
 
