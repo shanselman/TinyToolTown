@@ -10,7 +10,7 @@ tags: ["seo", "claude-code", "website-audit"]
 language: "Markdown"
 license: "MIT"
 date_added: "2026-12-04"
-featured: false
+featured: true
 ---
 
 Akii SEO Audit is one skill in the free MIT-licensed Akii SEO & AI Search Optimizer plugin. It checks crawlability, indexing and page metadata, then gives site owners a prioritized list of fixes. It runs in an existing Claude Code session.
