@@ -10,6 +10,8 @@ language: "TypeScript"
 license: "MIT"
 date_added: "2026-08-05"
 featured: false
+ai_summary: "An inbox with a brain, this always-on-top task deck turns quick captures into tidy, actionable proposals—with you firmly in the approval seat. Less list-wrangling, more getting things done!"
+ai_features: ["⚡ Instant capture from anywhere", "🧠 AI suggests structure, priorities, and follow-ups", "🎯 Keeps your Now list focused and flags stale tasks", "🔒 Local-first storage with screen-share protection"]
 ---
 
 Are you, too, a tormented soul struggling to keep track of your to-dos in 7 open notepad windows, 17 emails you kept on unread, and an uncountable amount of PRs and Jira tickets? I am - and I tried every to-do tool out there, yet still kept falling back to my old bad habits every time after a few weeks.

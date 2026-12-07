@@ -12,6 +12,8 @@ license: "MIT"
 theme: "minimal"
 date_added: "2026-08-23"
 featured: false
+ai_summary: "A multitalented little Windows sidekick, ready at a keystroke to find files, launch apps, save screenshots, and keep your clipboard and todos in order. One tiny prompt, a whole toolbox."
+ai_features: ["🔎 Fast file and app search", "🚀 Launcher for apps, bookmarks, and commands", "📋 Clipboard history and todo tracking", "📸 Screenshots and screen recording"]
 ---
 
 Katana lives in the tray. Press Alt+Space and it is in your hands — one thin prompt, many blades. No webview, one process, a couple of megabytes.
