@@ -11,6 +11,8 @@ language: "C#"
 license: "MIT"
 date_added: "2026-08-27"
 featured: false
+ai_summary: "Tired of retyping network settings every time you switch subnets? Flip between DHCP and a saved static IPv4 profile with one click from the Windows tray—your network settings, minus the déjà vu."
+ai_features: ["🖱️ One-click DHCP and static switching", "⚙️ Saved adapter, IP, gateway, and DNS settings", "👀 Tray icon and live status at a glance", "🌗 Light and dark theme support"]
 ---
 
 DHCP Flipswitch sits in the system tray and switches one network adapter between DHCP and a saved static IPv4 profile — address, subnet mask, gateway, primary and secondary DNS — with a single left-click.

@@ -13,6 +13,8 @@ license: "MIT OR Apache-2.0"
 theme: "terminal"
 date_added: "2026-09-21"
 featured: false
+ai_summary: "A lovingly faithful DEC VT emulator that brings vintage terminal vibes to Linux and Windows, from VT52 through VT525. Connect to OpenVMS and other hosts, then enjoy hand-drawn fonts, keyboard clicks, bells, and a gloriously CRT-flavored screen."
+ai_features: ["🖥️ VT52 through VT525 emulation", "🔌 SSH, Telnet, serial, and LAT connections", "🎨 DEC-style fonts and CRT effects", "🔔 Keyclicks, bells, and session recordings"]
 ---
 
 I wanted a free VT emulator that just worked on the Linux desktop and was loyal to the original DEC ecosystem.

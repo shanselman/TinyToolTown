@@ -12,6 +12,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-08-18"
 featured: false
+ai_summary: "Turn a public GitHub issue into a tidy, deterministic snapshot of the facts—no AI guesswork, just useful evidence ready for your workflow. It’s a tiny, zero-dependency Action that even flags when API coverage is incomplete."
+ai_features: ["📋 Captures issue metadata, labels, and assignees", "📈 Summarizes activity and timeline events", "🔗 Records public pull request references", "🛡️ Flags API coverage gaps"]
 ---
 
 Public Issue Evidence Capsule is a zero-dependency, read-only GitHub Action that records selected issue metadata, activity, timeline event counts, linked public pull request references, and explicit API coverage gaps. It never clones or executes target code and uses no AI or telemetry at runtime.

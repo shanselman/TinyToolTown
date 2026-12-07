@@ -13,6 +13,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-11-05"
 featured: false
+ai_summary: "Give your terminal a glow-up with a customizable prompt and live status line for project context, command results, and system activity. Build it from reusable blocks, then bring the same renderer to PowerShell, Bash, Zsh, or Fish."
+ai_features: ["🎨 Flexible layouts and colorful styles", "⚡ Live system activity and command status", "🧩 Reusable built-in and custom blocks", "🐚 Native support for PowerShell, Bash, Zsh, and Fish"]
 ---
 
 StatusLine brings your project context, command results, and system activity right to the place you need them: your prompt and terminal status line. Both are built from the same reusable blocks, so you can create a setup that's useful at a glance and make it your own with flexible layouts, colors, gradients, and icons.

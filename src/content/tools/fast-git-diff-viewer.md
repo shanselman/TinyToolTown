@@ -9,6 +9,8 @@ tags: ["git", "windows"]
 language: "C"
 date_added: "2026-11-20"
 featured: false
+ai_summary: "A tiny, speedy Windows diff viewer that keeps tabs on your Git changes without hogging memory. Leave it beside your editor and enjoy clear, side-by-side diffs with zero installer fuss."
+ai_features: ["⚡ Fast, low-memory performance", "👀 Side-by-side and unified views", "🎨 Syntax and changed-word highlighting", "🔄 Auto-refresh with read-only repo access"]
 ---
 
 A very low-memory, fast git diff viewer for Windows, written in plain C against Win32 and GDI. One small exe, no runtime, no installer. Leave it open beside your editor or a coding agent and watch changes arrive.

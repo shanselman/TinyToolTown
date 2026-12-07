@@ -12,6 +12,8 @@ license: "MIT"
 theme: "neon"
 date_added: "2026-11-20"
 featured: false
+ai_summary: "Classic Minesweeper gets a neon arcade makeover, complete with radar scans, shields, and glorious chain-reaction scoring. Take on five escalating sectors—or enjoy a quick offline round of numbers, nerves, and questionable confidence."
+ai_features: ["🌟 Neon visuals and dramatic effects", "📡 Radar scans and a lifesaving shield", "⚡ Combos up to 5x", "🕹️ Five-sector Arcade Run with upgrades"]
 ---
 
 Minesweeper on Steroids takes the familiar Windows classic and gives it an arcade-sized energy boost. Play Classic for pure deduction, unleash shields and radar in Steroids mode, tackle a repeatable Daily challenge, or conquer five increasingly dangerous sectors in Arcade Run—earning energy, deploying abilities, and choosing upgrades along the way.

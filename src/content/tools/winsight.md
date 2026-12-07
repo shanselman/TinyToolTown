@@ -11,6 +11,8 @@ license: "Apache-2.0"
 theme: "terminal"
 date_added: "2026-12-04"
 featured: false
+ai_summary: "Windows crash logs, translated from cryptic clues into plain-English explanations and useful next steps. It scrubs private data on your device and helps flag trouble before the next crash—your PC’s tiny detective, minus the trench coat."
+ai_features: ["🔍 Evidence-based crash log analysis", "🛡️ Local privacy scrubbing with an inspectable audit", "🔒 Read-only diagnostics with consent for admin checks", "⚡ Early warnings and clear next steps"]
 ---
 
 Windows already records why your PC crashed, froze, or rebooted overnight — then shows you none of it. WinSight reads that evidence (crash dumps, event logs, Reliability Monitor) with 13 read-only diagnostic probes and explains what happened in plain English, with ranked next steps.

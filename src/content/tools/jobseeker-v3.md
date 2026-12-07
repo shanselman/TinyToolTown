@@ -8,6 +8,8 @@ thumbnail: "/thumbnails/jobseeker-v3.webp"
 tags: []
 date_added: "2026-08-06"
 featured: false
+ai_summary: "Turn a job listing into polished, tailored CVs and cover letters in English or Danish, all from a local chat assistant. It checks the evidence and documents before your applications are ready to roll!"
+ai_features: ["🔒 Keeps candidate knowledge and applications local", "🧩 Reviews job requirements against your evidence", "📝 Creates tailored CVs and cover letters in English and Danish", "✅ Checks PDFs before saving"]
 ---
 
 Make job seeking easy ;) 

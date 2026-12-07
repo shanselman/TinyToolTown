@@ -12,6 +12,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-10-05"
 featured: false
+ai_summary: "A comfy, full-screen terminal editor that feels more like your favorite desktop app than a command-line puzzle. Edit with familiar shortcuts, mouse support, and a pleasantly tiny C footprint."
+ai_features: ["⌨️ Familiar shortcuts and text selection", "🖱️ Optional mouse support", "↩️ Indentation and undo history", "🎨 Syntax highlighting and line numbers"]
 ---
 
 TinyEdit is a small full-screen terminal text editor written in plain C (kilo-style, after [kilo](https://github.com/antirez/kilo) by Salvatore Sanfilippo aka antirez), with no dependencies beyond the POSIX standard library.

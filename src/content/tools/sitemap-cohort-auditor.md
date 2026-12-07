@@ -13,6 +13,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-09-14"
 featured: false
+ai_summary: "Catch sitemap changes before they sneak into a release. This lightweight Node CLI compares URL cohorts, follows nested indexes, and flags counts or metadata that deserve a closer look—all from local files."
+ai_features: ["🔍 Compare added and removed URL cohorts", "🌳 Follow nested sitemap indexes", "🖼️ Count page and image entries", "🔒 Local, dependency-free audits with no network requests"]
 ---
 
 Sitemap Cohort Auditor is a dependency-free Node.js CLI for release reviews. It reads sitemap declarations and compares before/after URL cohorts, reporting additions, removals, image coverage, and metadata checks. The included synthetic fixture reports two additions and one removal. It does not crawl listed URLs or predict indexing or rankings.

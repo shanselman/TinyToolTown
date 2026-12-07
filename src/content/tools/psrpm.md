@@ -11,6 +11,8 @@ language: "PowerShell"
 license: "MIT"
 date_added: "2026-11-16"
 featured: false
+ai_summary: "A lightweight, agentless control room for peeking at processes, sockets, and services on Windows machines—locally or over WinRM. Get a Process Explorer-style GUI with tiny remote CPU impact and no extra files or agents to wrangle."
+ai_features: ["🌳 Process tree and live telemetry", "🔌 Socket and service diagnostics", "🕵️ Process lifetime forensics", "🖥️ Monitor up to 10 hosts over WinRM"]
 ---
 
 PSRPM (PowerShell Remote Process Manager) brings a Sysinternals Process Explorer-style hierarchical process tree, TCPView-style socket inspection, Windows Services control, and Handle/DLL search to both local machines and remote Windows servers over a single persistent WinRM `PSSession`.

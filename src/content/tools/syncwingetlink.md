@@ -12,6 +12,8 @@ license: "MIT"
 theme: "forest"
 date_added: "2026-09-21"
 featured: false
+ai_summary: "Missing winget aliases cramping your terminal style? This Windows CLI finds and fixes portable package links so your favorite commands are back in action."
+ai_features: ["🔎 Detect missing and broken links", "🔗 Repair symlinks with confirmation", "🧩 Customize alias rules", "🖥️ Interactive checklist or CLI"]
 ---
 
 When you install a portable package with winget, a command-alias symlink is normally created at `%LOCALAPPDATA%\Microsoft\WinGet\Links\.exe`, and because that folder is on your PATH, you can invoke the tool from the CLI.

@@ -9,6 +9,8 @@ language: "Go"
 license: "AGPL-3.0-only"
 date_added: "2026-07-27"
 featured: false
+ai_summary: "A lightweight userspace VPN that pairs modern cryptography with speedy, cross-platform networking. It’s a sleek little tunnel with an interactive terminal interface and transports for wherever your packets need to go."
+ai_features: ["🔒 Modern cryptography", "⚡ Zero allocations per packet on the dataplane hot path", "🌐 UDP, TCP, and WebSocket transports", "🖥️ Interactive TUI for Linux, macOS, and Windows"]
 ---
 
 TunGo makes it easy to run your own VPN. A working tunnel can be set up in seconds using a single binary and minimal configuration. It runs on Linux, macOS, and Windows, with support for UDP, TCP, and WebSocket transports.

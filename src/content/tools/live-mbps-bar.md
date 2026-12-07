@@ -11,6 +11,8 @@ language: "Swift"
 license: "MIT"
 date_added: "2026-10-14"
 featured: false
+ai_summary: "Keep an eye on your download speed without leaving Safari! A slim bar puts live network activity right at the top of the page, with an optional Mbps readout."
+ai_features: ["📊 Live download speed bar", "⚡ Optional Mbps display", "📶 Wi-Fi and cellular tracking", "🫥 Fullscreen overlay suppression"]
 ---
 
 Live Mbps Bar is a simple iOS app that displays real-time network speed as a small bar at the top of Safari.

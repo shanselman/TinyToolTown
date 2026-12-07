@@ -13,6 +13,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-09-09"
 featured: false
+ai_summary: "Tame the window shuffle while debugging multiple processes in Visual Studio! This extension automatically arranges your app windows so you can focus on the bugs, not the clutter."
+ai_features: ["🪟 Automatic window arrangement", "🖥️ Multi-monitor layouts", "🧩 Custom per-solution rules", "🎮 Console window matching"]
 ---
 
 Debug Window Layout is a lightweight Visual Studio extension that automatically arranges the windows of your debugged processes the moment debugging starts. It detects all processes attached to the debugger, matches their windows by process ID (with title-based fallback for console windows), and snaps them into place across your monitors using simple, solution-local rules stored in .vsdebuglayout.json — or an automatic grid if no config exists.

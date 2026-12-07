@@ -12,6 +12,8 @@ language: "C#"
 license: "MIT"
 date_added: "2026-12-03"
 featured: false
+ai_summary: "Need an API response that’s squeaky clean—or spectacularly broken? Define mock HTTP responses and tweak them on the fly, no restarts required. It’s a lightweight, self-hosted sidekick for testing without the stub-code shuffle."
+ai_features: ["🎭 Customize status codes, headers, and bodies", "⚡ Update responses at runtime", "🖥️ Configure via dashboard, API, or JSON", "📦 Small multi-architecture container"]
 ---
 
 I often work with customers and users on architectures with backend APIs. It happens like this:

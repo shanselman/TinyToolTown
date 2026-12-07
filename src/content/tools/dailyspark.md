@@ -10,6 +10,8 @@ language: "HTML5,  JavaScript"
 license: "MIT"
 date_added: "2026-10-26"
 featured: false
+ai_summary: "Give your day a tiny tear-off-calendar moment with a shared quote from history and a handpicked song—one glance, one little spark."
+ai_features: ["📜 365 daily quotes", "🎵 Handpicked Song of the Day", "🔒 One song draw per day", "⚡ Fast, fully client-side"]
 ---
 
 dailyspark is a simple daily companion that combines a calendar view, an inspiring quote of the day and an optional song recommendation. 

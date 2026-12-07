@@ -10,6 +10,8 @@ license: "Apache-2.0"
 theme: "terminal"
 date_added: "2026-11-15"
 featured: false
+ai_summary: "Give your zsh prompt a pair of ears! See live microphone and speaker levels at a glance while you work on your Mac."
+ai_features: ["🎙️ Live microphone levels", "🔊 System audio monitoring", "📊 dBFS readings and clipping indicators", "🔒 Audio stays on your Mac"]
 ---
 
 Sevi adds two live readings to the right edge of your zsh prompt: how loud your surroundings are (microphone) and how loud your Mac is playing (system output). Values are in dBFS with a small bar, for example: mic -41 ▂ · out -14 ▆

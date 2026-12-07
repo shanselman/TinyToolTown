@@ -13,6 +13,8 @@ license: "MIT"
 theme: "newspaper"
 date_added: "2026-09-03"
 featured: false
+ai_summary: "A tiny football tactics game for lightning-fast breaks: spot your teammates in a sea of lookalike players, thread smart passes, dodge offside, and score before time’s up. Easy to jump into, delightfully tricky to master!"
+ai_features: ["⚡ Zero-dependency instant play", "🎯 Teammate-spotting tactical challenge", "📐 Real-time offside detection", "📱 Mobile-friendly timed and goal-based modes"]
 ---
 
 

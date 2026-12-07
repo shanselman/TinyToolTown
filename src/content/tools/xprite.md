@@ -12,6 +12,8 @@ license: "GPL-2.0-only"
 theme: "retro"
 date_added: "2026-10-12"
 featured: false
+ai_summary: "Make tiny masterpieces and bring sprites to life right in your browser! No account required, just pixels and possibility."
+ai_features: ["🎨 Pixel art and animation editor", "👾 Aseprite file support", "📱 Desktop and mobile friendly", "🏠 Local editing with offline support"]
 ---
 
 Xprite is a free, open-source browser editor focused on pixel art and frame-by-frame sprite animation. Draw with a mouse, touch, or stylus, work with layers and animation frames, open and save .ase/.aseprite projects, and export PNG or GIF. Core editing requires no account, payment, or trial, and artwork is edited and stored locally on the visitor's device.

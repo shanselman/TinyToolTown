@@ -12,6 +12,8 @@ language: "Typescript"
 license: "MIT"
 date_added: "2026-11-15"
 featured: false
+ai_summary: "A neon-soaked match-three where clever swaps spark explosive cascades—and a formidable AI is ready to keep you on your toes. Build special pieces, fill your collectable tray, and watch the board go boom."
+ai_features: ["💥 Chain reactions and explosive special pieces", "🧠 Strong human-like AI opponent", "🎨 Seven distinct colors and shapes", "🎒 Collectable tray for extra moves"]
 ---
 
 A neon match-three puzzle game with explosive special pieces, chain reactions, a collectable tray, and an AI that plays like a strong human. Swap pieces, line up three or more, and watch the board light up.

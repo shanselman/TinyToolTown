@@ -12,6 +12,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-10-25"
 featured: false
+ai_summary: "Give your captions a standards check before they hit the screen! Catch speedy text, wonky timing, and other subtitle slip-ups against Netflix, BBC, and DCMP guidelines."
+ai_features: ["📋 Checks SRT and WebVTT", "⏱️ Flags timing and reading speed issues", "🛠️ Fixes and retimes captions", "🔄 Converts between formats"]
 ---
 
 caption-checker reads an SRT or WebVTT file and tells you which captions break a published standard: Netflix English, the BBC subtitle guidelines or the DCMP Captioning Key. It flags captions that read too fast, lines that are too long, too many lines, captions on screen too briefly or too long, gaps under the minimum, overlaps and broken timestamps, with the caption number and timecode for each one.

@@ -10,6 +10,8 @@ license: "MIT"
 theme: "minimal"
 date_added: "2026-11-03"
 featured: false
+ai_summary: "Give your Windows desktop a stylish timekeeper with frosted-glass looks, fonts and colors to match your vibe, and handy controls that make it feel right at home."
+ai_features: ["🪟 Aero glass and transparent styles", "🎨 Custom colors and system fonts", "🖱️ Resizable window with click-through mode", "🖥️ Multi-monitor support and saved positioning"]
 ---
 
 A customizable desktop clock application built with **.NET 10** and **WPF**.

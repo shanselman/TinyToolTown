@@ -12,6 +12,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-08-23"
 featured: false
+ai_summary: "Wondering whether to open a window? Compare indoor and outdoor absolute humidity to see which way the moisture will flow."
+ai_features: ["🌡️ Sliders and text inputs", "⚡ Instant humidity calculations", "📊 Visual comparison charts", "🪟 Ventilation recommendations"]
 ---
 
 Absolute Humidity Calculator is a simple web tool that helps you decide whether opening a window will make your indoor air drier or more humid. Enter the temperature and relative humidity measured inside and outside, and the tool converts both readings into absolute humidity for a meaningful comparison. It then gives a clear ventilation recommendation and visualizes the difference, turning confusing weather data into a practical, everyday decision.

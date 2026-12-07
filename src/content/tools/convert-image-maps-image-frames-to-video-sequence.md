@@ -11,6 +11,8 @@ license: "MIT"
 theme: "matrix"
 date_added: "2026-08-18"
 featured: false
+ai_summary: "Turn class-tagged image maps into colorful segmentation visuals, convert them back again, or stitch image frames into a video. A handy little toolkit for making dataset prep and previews less of a pixel puzzle!"
+ai_features: ["🎨 Convert instance maps to RGB segmentation maps", "🔄 Turn RGB maps back into instance maps", "🎞️ Create videos from image frames", "⚙️ Choose image size and video frame rate"]
 ---
 
 # Convert : Image ⇆ Maps & Image Frames to Video Sequence 

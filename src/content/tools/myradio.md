@@ -12,6 +12,8 @@ language: "rust"
 license: "MIT"
 date_added: "2026-08-14"
 featured: false
+ai_summary: "Spin up a world of internet radio without leaving your terminal. Search stations, tune in, and watch the audio levels dance—keyboard or mouse, your call."
+ai_features: ["📻 Search and play internet radio stations", "🎚️ Live volume meter and audio visualizer", "⭐ Save favorites and revisit listening history", "🖱️ Mouse and keyboard controls"]
 ---
 
 A terminal UI (TUI) for listening to internet radio. Searches stations via [Radio Browser](https://radio-browser.info/), plays them with rodio (MP3, AAC, OGG/Vorbis, FLAC, WAV), and shows the volume level in real time (dBFS meter + level history as a sparkline). Current version: 1.3.2.

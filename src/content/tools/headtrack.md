@@ -11,6 +11,8 @@ language: "Swift"
 license: "GPL-3.0"
 date_added: "2026-11-01"
 featured: false
+ai_summary: "Turn your head, not your soundstage! This macOS tool uses your webcam to keep audio anchored to your screen, making any headphones feel a little more like real speakers."
+ai_features: ["🎧 Works with wired or Bluetooth headphones", "📷 Webcam head tracking", "🔊 System-wide spatial audio", "🔒 Private on-device processing"]
 ---
 
 On headphones, sound is glued to your head: turn left and the whole mix turns with you. AirPods fix this with motion sensors in the earbuds, but my ordinary headphones can't. HeadTrack does it with the webcam instead. It follows your head and keeps everything your Mac plays (music, YouTube, films, calls) anchored to the screen, like real speakers.

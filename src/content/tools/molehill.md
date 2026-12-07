@@ -12,6 +12,8 @@ license: "MIT"
 theme: "synthwave"
 date_added: "2026-11-15"
 featured: false
+ai_summary: "Tame your VPN collection with one small Windows app! Connect multiple tunnels and handle sign-ins without juggling a pile of clients."
+ai_features: ["🌐 Multiple VPN protocols", "🔀 Simultaneous tunnels", "🔑 Browser SSO and inline sign-in", "🛡️ Windows Credential Manager storage"]
 ---
 
 My daily job requires to have multiple VPN's to connect to company/customer networks. It was always a pain to setup/maintain/use 3+ VPN clients, dealing with different settings, interfaces, etc. 

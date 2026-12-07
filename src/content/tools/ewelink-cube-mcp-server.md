@@ -11,6 +11,8 @@ language: "typescript"
 license: "MIT"
 date_added: "2026-09-09"
 featured: false
+ai_summary: "Give your AI assistant a hands-on way to manage an eWeLink CUBE smart home, from pairing devices and adjusting lights to keeping an eye on live events. Sensor history and a handy dashboard make home automation feel delightfully organized."
+ai_features: ["🏠 Pair and control Cube devices", "⚡ Stream live events with auto-reconnect", "📈 Record and query sensor history", "📊 Explore climate charts in a live dashboard"]
 ---
 
 MCP server for Sonoff Cupe box ore software (eWelink)

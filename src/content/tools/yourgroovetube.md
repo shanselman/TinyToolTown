@@ -13,6 +13,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-08-10"
 featured: false
+ai_summary: "Discover and play YouTube clips with fast keyboard controls, live terminal thumbnails, playlists, and mpv-powered playback—all from the cozy comfort of your terminal."
+ai_features: ["🔍 Official YouTube search and regional discovery", "🎬 Persistent mpv playback with audio and video modes", "🖼️ Kitty iTerm2 Sixel and Unicode terminal thumbnails", "📋 Playlist queues saved libraries and Plex exporting"]
 ---
 
 yourgroovetube brings YouTube discovery and playback into a fast, keyboard-driven terminal interface. Search titles and tags, browse regional popular videos, load public or unlisted playlists, and control persistent mpv playback without reaching for a browser. It renders thumbnails using Kitty, iTerm2, Sixel, or portable Unicode graphics and can switch to audio-only mode while keeping the artwork visible.

@@ -10,6 +10,8 @@ language: "Phyton"
 license: "MIT"
 date_added: "2026-10-21"
 featured: false
+ai_summary: "Give your Windows folders a password-protected hideaway, with a polished local app for managing multiple folders. It’s handy for everyday privacy, though it’s still in development and not designed as high-security protection."
+ai_features: ["🔐 Password-protected folders", "🗂️ Manage multiple folders", "🖥️ Native Windows app", "💾 Portable version available"]
 ---
 
 **(Fiction):**

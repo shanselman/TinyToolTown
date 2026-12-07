@@ -11,6 +11,8 @@ language: "C#"
 license: "MIT"
 date_added: "2026-08-10"
 featured: false
+ai_summary: "Turn Teams calls into tidy Obsidian notes with a tiny Windows tray app that records and transcribes everything locally. No cloud, no account, just your meetings neatly scribbled down."
+ai_features: ["🔒 Offline Whisper transcription", "🎙️ Separate mic and participant tracks", "📝 Speaker-labelled Obsidian notes", "🪟 Automatic Teams call detection"]
 ---
 
 Teams Meeting Scribe sits quietly in your system tray waiting for Teams calls, records them, transcribes them and puts the transcription into your Obsidian vault (or elsewhere). 100% free and local.

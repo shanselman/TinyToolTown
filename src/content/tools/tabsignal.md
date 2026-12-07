@@ -12,6 +12,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-08-21"
 featured: false
+ai_summary: "Keep your Claude Code sessions from playing hide-and-seek with a floating status rail that shows what’s done, working, or blocked. Click to jump to a session, or get a phone ping when you’re away."
+ai_features: ["📊 Always-on-top session status rail", "🚀 Click a chip to raise its window", "📱 Optional phone push when away", "🏷️ Custom names for sessions"]
 ---
 
 I use this tool daily when I am running multiple claude code sessions. It creates rails when new sessions are started and notifies by changing states and colors when any session:

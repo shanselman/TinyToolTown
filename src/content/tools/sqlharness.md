@@ -11,6 +11,8 @@ language: "C#"
 license: "MIT"
 date_added: "2026-11-15"
 featured: false
+ai_summary: "Give your AI’s SQL rewrites a fair, evidence-backed bake-off: compare performance, check results, and inspect execution plans, all in a handy local dashboard. No more trusting a query just because it looks clever!"
+ai_features: ["📊 Repeated performance comparisons", "✅ Result equivalence checks", "🔍 Execution plan and IO inspection", "🖥️ Local dashboard and agent-friendly MCP"]
 ---
 
 SQLHarness turns “this SQL should be faster” into a repeatable comparison. Measure a baseline and a candidate, check result equivalence for the tested inputs, and inspect elapsed time, CPU, IO and query versions in a local dashboard.

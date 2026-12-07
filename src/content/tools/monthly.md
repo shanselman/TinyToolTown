@@ -11,6 +11,8 @@ language: "TypeScript"
 license: "0BSD"
 date_added: "2026-10-21"
 featured: false
+ai_summary: "Turn a pile of GA4 numbers into a tidy traffic command center, with flexible reports, easy property comparisons, and zero browser-side credential drama."
+ai_features: ["🔥 Discover and compare up to 12 GA4 properties", "⚡ Switch between detailed and compact dashboards", "📊 Export polished Markdown or JSON reports", "🧪 Explore a synthetic demo before connecting"]
 ---
 
 Monthly brings up to 12 Google Analytics 4 properties into one self-hosted dashboard. It was built to make checking traffic across several projects easier, without editing configuration files or jumping between GA4 properties.

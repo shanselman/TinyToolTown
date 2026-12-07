@@ -12,6 +12,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-09-30"
 featured: false
+ai_summary: "Give saved Lighthouse reports a tidy pass-or-fail check against route-specific performance budgets. It runs locally, leaves your pages alone, and turns the results into predictable JSON—no live audits or data fetching required."
+ai_features: ["📊 Checks captured Lighthouse metrics against route budgets", "🧮 Supports median, mean, and max aggregation", "🛡️ Reads local files without loading pages or fetching data", "🤖 Emits deterministic JSON with clear exit codes"]
 ---
 
 Web Performance Budget Gate is a zero-dependency Node.js CLI for checking saved Lighthouse JSON against explicit route-level budgets. It gives separate outcomes for a pass, a completed budget failure, and incomplete evidence, so a missing capture cannot look like a successful check. It reads local files only; it does not run Lighthouse, fetch a live page, or measure real-user performance. The public repository includes synthetic passing and failing fixtures.

@@ -10,6 +10,8 @@ language: "Rust, C#, TypeScript, Swift"
 license: "Apache-2.0"
 date_added: "2026-11-20"
 featured: false
+ai_summary: "Keep tabs on your AI coding helpers with a local, tamper-evident trail of their commands, file changes, connections, and prompts. Review the action in a handy dashboard, while your data stays right where it belongs—on your Mac."
+ai_features: ["🧾 Tracks commands, files, network activity, and prompts", "🔒 Append-only, hash-chained local audit log", "🔎 Dashboard for reviewing, searching, and exporting activity", "🛡️ Flags secrets, unexpected access, and large uploads"]
 ---
 
 AI coding agents run commands, edit files and reach the network on your behalf, often faster than you can watch. Thadam is a free, open-source audit trail for that work on macOS.

@@ -14,6 +14,8 @@ language: "HTML"
 license: "Apache-2.0 license"
 date_added: "2026-09-17"
 featured: false
+ai_summary: "Need to test an equation without installing a mountain of TeX? Write LaTeX snippets and see them render instantly in your browser, all locally—math tinkering made delightfully simple."
+ai_features: ["🔒 Local rendering with no backend", "⚡ Real-time MathJax previews", "🛠️ Helpful syntax error fixes", "⌨️ CodeMirror editor with render shortcut"]
 ---
 
 <div align="center"> 

@@ -12,6 +12,8 @@ language: "Swift"
 license: "Apache-2.0"
 date_added: "2026-10-25"
 featured: false
+ai_summary: "Draw right over your screen to make every explanation crystal clear. Circle, point, and highlight your way to fewer which-button moments!"
+ai_features: ["✏️ Editable screen annotations", "🪄 Smart shapes and arrows", "🔦 Zoom and spotlight", "🖥️ macOS and Windows support"]
 ---
 
 I explain things on video calls all day, and pointing with the mouse never felt like enough. So I built Annotator: a little floating toolbar that lets me circle the exact number, bend an arrow to the button I mean, highlight a line and zoom in, right on top of whatever app I'm showing. The marks look hand-drawn, stay on screen while I keep clicking in the app underneath, and I can move or restyle them later.

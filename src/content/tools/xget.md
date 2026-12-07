@@ -11,6 +11,8 @@ language: "go"
 license: "MIT"
 date_added: "2026-09-09"
 featured: false
+ai_summary: "Skip the release-page scavenger hunt: point it at a GitHub or GitLab repo and it finds a prebuilt binary that fits your system, then downloads and extracts it. Tiny install chore, handled!"
+ai_features: ["🔎 Finds matching release assets", "📦 Downloads and extracts binaries", "🦊 Works with GitHub and GitLab", "🛠️ Offers download-only mode"]
 ---
 
 xget is the best way to easily get pre-built binaries for your favorite tools. It downloads and extracts pre-built binaries from releases on GitHub. To use it, provide a repository and xget will search through the assets from the latest release in an attempt to find a suitable prebuilt binary for your system. If one is found, the asset will be downloaded and xget will extract the binary to the current directory or path defined as  `--to` argument. 

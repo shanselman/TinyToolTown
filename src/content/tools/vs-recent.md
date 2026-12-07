@@ -10,6 +10,8 @@ language: "C#"
 license: "MIT"
 date_added: "2026-08-03"
 featured: false
+ai_summary: "Skip the VS Code menu safari and jump straight into a recent project with a speedy native picker. Type a few letters, hit Enter, and get back to building."
+ai_features: ["⚡ Instant picker for recent VS Code folders", "🔎 Case-insensitive filtering across labels and remote names", "🌐 Supports local and remote projects", "🌓 Follows your system light or dark theme"]
 ---
 
 VS Recent is a simple launcher for visual studio code, that lets you jump straight into one of your recent projects (especially WSL or Remote locations) without having to first start visual studio code.

@@ -13,6 +13,8 @@ license: "MIT"
 theme: "minimal"
 date_added: "2026-11-07"
 featured: false
+ai_summary: "Give your Azure notification hubs a cozy home in VS Code! Browse device registrations, hunt by tag, and fire off test notifications without leaving your editor."
+ai_features: ["📋 Browse and manage registrations", "🏷️ Search by tag", "🚀 Send test notifications across platforms", "🔐 Store hub credentials securely"]
 ---
 
 # Azure Notification Hub Explorer for VS Code

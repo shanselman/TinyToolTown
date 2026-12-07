@@ -12,6 +12,8 @@ license: "MIT"
 theme: "minimal"
 date_added: "2026-10-21"
 featured: false
+ai_summary: "Printing too big or too tiny? This handy browser tool gives you a 100 mm test square, checks width and height separately, and suggests a trial correction before you commit to the full print."
+ai_features: ["📄 A4 and US Letter test PDFs", "📏 Separate horizontal and vertical measurements", "🧮 Trial correction for uniform size errors", "🔒 Runs in your browser with no uploads"]
 ---
 
 A small, free browser tool for home-print sizing problems. Choose A4 or US Letter, download a 100 × 100 mm proof PDF, measure its horizontal and vertical sides with a ruler, and enter the measurements. If the axes disagree, it warns that one scale percentage cannot fix both directions.

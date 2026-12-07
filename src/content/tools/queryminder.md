@@ -11,6 +11,8 @@ language: "Python"
 license: "GPL-3.0"
 date_added: "2026-11-07"
 featured: false
+ai_summary: "Keep your to-dos in sight without giving up your favorite Markdown file! This little desktop card makes checking off tasks feel delightfully easy."
+ai_features: ["📌 Always-on-top task card", "📝 Plain Markdown sync", "😴 Snooze tasks until later", "🎨 Playful skins"]
 ---
 
 I got tired of having to ask Hermes what's pending for today.

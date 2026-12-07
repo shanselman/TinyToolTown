@@ -13,6 +13,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-11-05"
 featured: false
+ai_summary: "Turn PowerShell into a lively full-screen command center: monitor your system, browse files and logs, explore objects, or build custom terminal apps. Small commands, big terminal energy!"
+ai_features: ["📊 System monitoring and charts", "📁 File browsing and log viewing", "🔎 Explore PowerShell objects", "🛠️ Design and build custom TUIs"]
 ---
 
 fullscreen is both a set of useful full-screen terminal apps and a framework for building your own. 

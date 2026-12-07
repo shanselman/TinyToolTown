@@ -13,6 +13,8 @@ license: "MIT"
 theme: "newspaper"
 date_added: "2026-09-09"
 featured: false
+ai_summary: "Take a catfish for a wild swim through a living ocean, balancing gravity, gobbling golden insects, and dodging sharks and vultures. It’s a delightfully lean arcade challenge that’s ready to play in your browser, no setup needed!"
+ai_features: ["🐟 Snappy one-button survival gameplay", "🪲 Golden insect hunts and combo multipliers", "🌊 Procedurally generated ocean and canvas-drawn visuals", "🏆 Saved personal bests and achievements"]
 ---
 
 

@@ -10,6 +10,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-08-23"
 featured: false
+ai_summary: "Need to size up a cylindrical tank? Pop in its diameter and length for instant capacity in handy units—no install, account, or fuss required."
+ai_features: ["🧮 Quick cylinder volume math", "🌍 Metric and imperial inputs", "🔄 Liters, gallons, and cubic units", "🕵️ Runs in your browser with no tracking"]
 ---
 
 Tank Volume Calculator is a small browser-based tool for calculating the capacity of a cylindrical tank from its diameter and length.

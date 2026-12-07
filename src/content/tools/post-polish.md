@@ -10,6 +10,8 @@ language: "HTML"
 license: "MIT"
 date_added: "2026-12-04"
 featured: false
+ai_summary: "Tidy, format, and polish your social posts for a crisp, publish-ready finish. It turns post-writing into a quick, fuss-free copy-and-paste flow."
+ai_features: ["✨ LinkedIn-ready formatting", "💬 Viva Engage post cleanup", "📋 Copy-ready text", "🚀 A polished pre-publish workflow"]
 ---
 
 Post Polish is a single HTML file from my Maduroq Tiny Tools collection. Paste in a draft, choose LinkedIn or Viva Engage, tidy up the spacing and formatting, and copy it back into the app. It’s for that last editing pass when the post is ready but the spacing still looks off.

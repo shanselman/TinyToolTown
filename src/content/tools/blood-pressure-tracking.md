@@ -10,6 +10,8 @@ language: "TypeScript"
 theme: "ocean"
 date_added: "2026-08-27"
 featured: false
+ai_summary: "Snap a photo of your blood pressure monitor and let AI do the number-reading, while you keep tabs on readings, trends, and medications. Handy reports and reminders make staying organized feel like less of a chore."
+ai_features: ["📷 AI-powered photo scanning", "📊 Reading history and trend charts", "👨‍👩‍👧‍👦 Tracking for multiple people", "📄 Color-coded PDF reports"]
 ---
 
 Features

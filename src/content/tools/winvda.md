@@ -13,6 +13,8 @@ license: "Apache-2.0"
 theme: "terminal"
 date_added: "2026-10-05"
 featured: false
+ai_summary: "Tame Windows virtual desktops without the COM drama. This lightweight engine and handy CLI switch desktops and pin windows or apps, while its stateless design keeps things steady through Explorer restarts."
+ai_features: ["🖥️ List and switch virtual desktops", "📌 Pin windows or apps across desktops", "🛡️ Stateless design survives Explorer restarts", "🐍 Pure Python with no external dependencies"]
 ---
 
 winvda is a zero-dependency Python library and CLI tool for inspecting, switching, and managing Windows 10 and 11 virtual desktops and pinned window states.

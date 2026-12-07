@@ -13,6 +13,8 @@ license: "MIT License"
 theme: "newspaper"
 date_added: "2026-08-18"
 featured: false
+ai_summary: "Turn spare minutes into a typing-speed sprint with live WPM and accuracy feedback, playful animations, and progress charts. Tweak the timer, chase achievements, and watch your keyboard skills level up!"
+ai_features: ["⌨️ Customizable 15–120 second tests", "⚡ Live WPM and accuracy tracking", "📈 Charts for test results and typing history", "🏆 Achievements for speed and accuracy"]
 ---
 
 # 🐻 RoarWPM
