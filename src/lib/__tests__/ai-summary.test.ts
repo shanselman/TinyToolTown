@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-const { buildUserPrompt, generateSummary, parseResponse } = require('../../../scripts/ai-summary.cjs');
+const { buildUserPrompt, fetchReadme, generateSummary, parseResponse } = require('../../../scripts/ai-summary.cjs');
 
 const TOOL_CONTEXT = { toolName: 'Tiny Pomodoro', tagline: 'A focused work timer' };
 const VALID_RESPONSE = `<<<SUMMARY>>>
@@ -48,6 +48,22 @@ describe('AI summary prompt and response handling', () => {
     );
     expect(disconnect).toHaveBeenCalledOnce();
     expect(response).toBe(VALID_RESPONSE);
+  });
+
+  it('retries a forbidden README fetch with the workflow token', async () => {
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce({ status: 403, ok: false })
+      .mockResolvedValueOnce({ status: 200, ok: true, text: async () => 'Public README' });
+
+    await expect(fetchReadme('microsoft', 'AI-Engineering-Coach', {
+      token: 'copilot-token',
+      fallbackToken: 'workflow-token',
+      fetchImpl
+    })).resolves.toBe('Public README');
+
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(fetchImpl.mock.calls[0][1].headers.Authorization).toBe('Bearer copilot-token');
+    expect(fetchImpl.mock.calls[1][1].headers.Authorization).toBe('Bearer workflow-token');
   });
 
   it('accepts one valid summary and rejects duplicated sentinel blocks', () => {

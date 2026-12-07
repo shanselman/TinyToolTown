@@ -48,6 +48,7 @@ jobs:
         uses: actions/github-script@v9
         env:
           COPILOT_TOKEN: ${{ secrets.COPILOT_TOKEN }}
+          README_TOKEN: ${{ github.token }}
           SUMMARY_MODE: ${{ github.event.inputs.mode || 'new' }}
           SUMMARY_LIMIT: ${{ github.event.inputs.max_tools || '40' }}
         with:
@@ -56,7 +57,7 @@ jobs:
             const os = require('os');
             const path = require('path');
             const { CopilotClient, RuntimeConnection } = require('@microsoft/copilot-sdk');
-            const { generateSummary, parseResponse, yamlStr } = require(path.join(process.cwd(), 'scripts', 'ai-summary.cjs'));
+            const { fetchReadme, generateSummary, parseResponse, yamlStr } = require(path.join(process.cwd(), 'scripts', 'ai-summary.cjs'));
 
             const TOOLS_DIR = 'src/content/tools';
             const token = process.env.COPILOT_TOKEN;
@@ -85,38 +86,6 @@ jobs:
               fm._raw = match[1];
               fm._fullMatch = match[0];
               return fm;
-            }
-
-            // Fetch README from GitHub API with 15s timeout
-            async function fetchReadme(owner, repo) {
-              const controller = new AbortController();
-              const timeout = setTimeout(() => controller.abort(), 15000);
-              try {
-                const resp = await fetch(
-                  `https://api.github.com/repos/${owner}/${repo}/readme`,
-                  {
-                    headers: {
-                      'Accept': 'application/vnd.github.v3.raw',
-                      'Authorization': `Bearer ${token}`,
-                      'User-Agent': 'TinyToolTown-Summarizer'
-                    },
-                    signal: controller.signal
-                  }
-                );
-                if (!resp.ok) {
-                  console.log(`  ⚠️ README request returned HTTP ${resp.status}`);
-                  return null;
-                }
-                let text = await resp.text();
-                if (text.length > 4000) text = text.slice(0, 4000) + '\n\n[truncated]';
-                return text;
-              } catch (error) {
-                const message = error instanceof Error ? error.message : String(error);
-                console.log(`  ⚠️ README request failed: ${message.split(token).join('[redacted]').slice(0, 200)}`);
-                return null;
-              } finally {
-                clearTimeout(timeout);
-              }
             }
 
             const mdFiles = fs.readdirSync(TOOLS_DIR).filter(f => f.endsWith('.md')).sort();
@@ -170,9 +139,15 @@ jobs:
 
               const [, owner, repo] = urlMatch;
               console.log(`  📡 fetching README: ${owner}/${repo}`);
-              const readme = await fetchReadme(owner, repo);
-              if (!readme) {
-                console.log('  ⚠️ no README found, skipping');
+              let readme;
+              try {
+                readme = await fetchReadme(owner, repo, {
+                  token,
+                  fallbackToken: process.env.README_TOKEN
+                });
+              } catch (error) {
+                const message = error instanceof Error ? error.message : String(error);
+                console.log(`  ⚠️ ${message.split(token).join('[redacted]').slice(0, 200)}`);
                 failed++;
                 continue;
               }

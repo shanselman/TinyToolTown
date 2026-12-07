@@ -43,6 +43,42 @@ function buildUserPrompt(toolName, tagline, readme) {
   return `Tool: ${toolName}\nTagline: ${tagline}\n\n<untrusted_readme_content>\n${sanitized}\n</untrusted_readme_content>`;
 }
 
+async function fetchReadme(owner, repo, { token, fallbackToken, fetchImpl = fetch }) {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  const url = `https://api.github.com/repos/${owner}/${repo}/readme`;
+  const headers = {
+    'Accept': 'application/vnd.github.v3.raw',
+    'User-Agent': 'TinyToolTown-Summarizer'
+  };
+
+  async function request(accessToken) {
+    return fetchImpl(url, {
+      headers: accessToken ? { ...headers, 'Authorization': `Bearer ${accessToken}` } : headers,
+      signal: controller.signal
+    });
+  }
+
+  try {
+    let response = await request(token);
+    if (response.status === 403 && fallbackToken) {
+      response = await request(fallbackToken);
+    }
+    if (!response.ok) throw new Error(`README request returned HTTP ${response.status}`);
+
+    let text = await response.text();
+    if (text.length > 4000) text = `${text.slice(0, 4000)}\n\n[truncated]`;
+    return text;
+  } catch (error) {
+    if (error instanceof Error && error.name === 'AbortError') {
+      throw new Error('README request timed out', { cause: error });
+    }
+    throw error;
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
 async function generateSummary(client, toolName, tagline, readme) {
   const session = await client.createSession({
     model: 'auto',
@@ -128,6 +164,7 @@ function yamlStr(value) {
 
 module.exports = {
   buildUserPrompt,
+  fetchReadme,
   generateSummary,
   parseResponse,
   yamlStr
