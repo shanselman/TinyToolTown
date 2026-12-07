@@ -53,6 +53,7 @@ jobs:
         with:
           script: |
             const fs = require('fs');
+            const os = require('os');
             const path = require('path');
             const { CopilotClient, RuntimeConnection } = require('@microsoft/copilot-sdk');
             const { generateSummary, parseResponse, yamlStr } = require(path.join(process.cwd(), 'scripts', 'ai-summary.cjs'));
@@ -119,8 +120,9 @@ jobs:
             let processed = 0, skipped = 0, failed = 0;
             let targeted = 0;
 
+            const runtimeDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'ttt-copilot-summary-'));
             const client = new CopilotClient({
-              runtime: RuntimeConnection.forSpawnedStdio(),
+              runtime: RuntimeConnection.forSpawnedStdio({ baseDirectory: runtimeDirectory }),
               mode: 'empty',
               github: { token, useLoggedInUser: false }
             });
