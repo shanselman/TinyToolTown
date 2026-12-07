@@ -17,7 +17,7 @@ A fun, enthusiastic 1-2 sentence overview of what the tool does and why its awes
 
 Content rules:
 - The SUMMARY should be conversational and playful, 1-2 sentences max, under 280 characters
-- Include at least one distinctive word from the Tool name or Tagline in the SUMMARY, without using the complete tool name
+- Include at least one distinctive word from the Tool name or Tagline in the SUMMARY, without using the complete tool name; if those fields are generic, use a concrete word from the README
 - Pick 3-4 key features, each prefixed with a fun relevant emoji
 - Separate features with " | " (space pipe space)
 - Do NOT use quotes, colons, angle brackets, or newlines in feature text
@@ -119,12 +119,13 @@ function validate(summary, features, context) {
   }
 
   const expected = tokenize(`${context.toolName} ${context.tagline}`);
-  if (expected.length > 0) {
+  const sourceTokens = tokenize(context.readme || '');
+  if (expected.length > 0 || sourceTokens.length > 0) {
     const summaryTokens = new Set(tokenize(summary));
-    if (!expected.some(token => summaryTokens.has(token))) {
+    if (![...expected, ...sourceTokens].some(token => summaryTokens.has(token))) {
       return {
         ok: false,
-        reason: `summary has zero token overlap with name/tagline (expected one of: ${expected.slice(0, 8).join(',')})`
+        reason: `summary has zero token overlap with name/tagline or README (expected one of: ${[...expected, ...sourceTokens].slice(0, 8).join(',')})`
       };
     }
   }

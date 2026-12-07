@@ -80,4 +80,17 @@ describe('AI summary prompt and response handling', () => {
     const response = VALID_RESPONSE.replace('🔥 Focus sessions', '#️⃣ Search hashtags');
     expect(parseResponse(response, TOOL_CONTEXT).ok).toBe(true);
   });
+
+  it('uses README terms when the tool metadata is generic', () => {
+    const response = VALID_RESPONSE.replace(
+      'A focused timer that helps you stay in the flow with gentle breaks.',
+      'Keep your windows arranged just right, even after a reboot.'
+    );
+
+    expect(parseResponse(response, {
+      toolName: 'Screen-setup-saver',
+      tagline: 'Tool',
+      readme: 'Ever spent five minutes getting your windows just right, only to lose it all after a reboot?'
+    }).ok).toBe(true);
+  });
 });

@@ -168,7 +168,7 @@ jobs:
               }
               if (!raw) { failed++; continue; }
 
-              const result = parseResponse(raw, { toolName, tagline });
+              const result = parseResponse(raw, { toolName, tagline, readme });
               if (!result.ok) {
                 console.log(`  🛡️ rejected by validator: ${result.reason}`);
                 failed++;
