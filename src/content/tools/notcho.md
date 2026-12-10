@@ -6,7 +6,7 @@ author_github: "aritchie"
 github_url: "https://github.com/ShinySoftware/Notcho"
 website_url: "https://shinysoftware.github.io/Notcho/"
 release_url: "https://github.com/ShinySoftware/Notcho/releases/latest"
-tags: ["macos", "notch", "productivity", "dotnet", "maui", "fun"]
+tags: ["macos", "notch", "productivity", "dotnet", "maui"]
 language: "C#"
 license: "MIT"
 date_added: "2026-12-04"

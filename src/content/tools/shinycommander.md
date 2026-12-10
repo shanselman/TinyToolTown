@@ -5,8 +5,8 @@ author: "Allan Ritchie"
 author_github: "aritchie"
 github_url: "https://github.com/ShinySoftware/Commander"
 website_url: "https://shinysoftware.github.io/Commander/"
-release_url: "https://github.com/ShinySoftware/Commander/releases/latest"
-tags: ["file-manager", "productivity", "keyboard", "macos", "windows", "linux", "dotnet", "maui"]
+release_url: "https://github.com/ShinySoftware/Commander/releases"
+tags: ["file-manager", "productivity", "keyboard", "dotnet", "maui"]
 language: "C#"
 license: "MIT"
 date_added: "2026-12-04"

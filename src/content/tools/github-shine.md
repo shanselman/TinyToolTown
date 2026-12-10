@@ -4,8 +4,8 @@ tagline: "Shine a spotlight on your GitHub repos: stars, issues, PRs and build s
 author: "Allan Ritchie"
 author_github: "aritchie"
 github_url: "https://github.com/aritchie/githubmon"
-release_url: "https://github.com/aritchie/githubmon/releases/latest"
-tags: ["github", "gitea", "dashboard", "developer-tools", "macos", "windows", "linux", "dotnet", "blazor"]
+release_url: "https://github.com/aritchie/githubmon/releases"
+tags: ["github", "dashboard", "developer-tools", "dotnet", "blazor"]
 language: "C#"
 license: "MIT"
 date_added: "2026-12-04"

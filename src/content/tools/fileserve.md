@@ -6,7 +6,7 @@ author_github: "aritchie"
 github_url: "https://github.com/ShinySoftware/ShinyFileServe"
 website_url: "https://shinysoftware.github.io/ShinyFileServe/"
 release_url: "https://github.com/ShinySoftware/ShinyFileServe/releases/latest"
-tags: ["file-server", "self-hosted", "nuget", "npm", "docker", "macos", "windows", "linux", "dotnet"]
+tags: ["file-server", "self-hosted", "docker", "dotnet", "maui"]
 language: "C#"
 license: "MIT"
 date_added: "2026-12-04"
