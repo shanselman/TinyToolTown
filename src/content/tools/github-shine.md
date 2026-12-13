@@ -4,6 +4,7 @@ tagline: "Shine a spotlight on your GitHub repos: stars, issues, PRs and build s
 author: "Allan Ritchie"
 author_github: "aritchie"
 github_url: "https://github.com/aritchie/githubmon"
+thumbnail: "/thumbnails/github-shine.webp"
 release_url: "https://github.com/aritchie/githubmon/releases"
 tags: ["github", "dashboard", "developer-tools", "dotnet", "blazor"]
 language: "C#"

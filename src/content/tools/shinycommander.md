@@ -4,6 +4,7 @@ tagline: "A keyboard-first, dual-pane file manager in the spirit of Total Comman
 author: "Allan Ritchie"
 author_github: "aritchie"
 github_url: "https://github.com/ShinySoftware/Commander"
+thumbnail: "/thumbnails/shinycommander.webp"
 website_url: "https://shinysoftware.github.io/Commander/"
 release_url: "https://github.com/ShinySoftware/Commander/releases"
 tags: ["file-manager", "productivity", "keyboard", "dotnet", "maui"]

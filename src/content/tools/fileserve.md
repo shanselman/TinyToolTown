@@ -4,6 +4,7 @@ tagline: "A self-hosted file server for a small team that lives in your system t
 author: "Allan Ritchie"
 author_github: "aritchie"
 github_url: "https://github.com/ShinySoftware/ShinyFileServe"
+thumbnail: "/thumbnails/fileserve.webp"
 website_url: "https://shinysoftware.github.io/ShinyFileServe/"
 release_url: "https://github.com/ShinySoftware/ShinyFileServe/releases/latest"
 tags: ["file-server", "self-hosted", "docker", "dotnet", "maui"]

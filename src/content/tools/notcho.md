@@ -4,6 +4,7 @@ tagline: "Turns the MacBook camera notch into a live panel you hover to open."
 author: "Allan Ritchie"
 author_github: "aritchie"
 github_url: "https://github.com/ShinySoftware/Notcho"
+thumbnail: "/thumbnails/notcho.webp"
 website_url: "https://shinysoftware.github.io/Notcho/"
 release_url: "https://github.com/ShinySoftware/Notcho/releases/latest"
 tags: ["macos", "notch", "productivity", "dotnet", "maui"]
