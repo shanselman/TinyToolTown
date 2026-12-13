@@ -12,6 +12,8 @@ language: "C#"
 license: "MIT"
 date_added: "2026-12-04"
 featured: false
+ai_summary: "Give your MacBook’s notch a second job: hover to pop open a live panel, then let it tuck away when you’re done. It’s a tiny bit of screen real estate with a surprisingly big bag of tricks."
+ai_features: ["👆 Hover to open and dismiss the live notch panel", "🔄 Sync settings and keys across computers", "🪟 Snap windows into halves, thirds, or quarters", "🎤 Present with drawing tools, audience polls, and live questions"]
 ---
 
 Notcho turns the black notch at the top of your MacBook's screen into something useful. Hover over it and it opens into a panel: what's playing, the weather, your next meeting, a timer, a spot to drop files, and plenty more. Move away and it tucks back behind the camera.

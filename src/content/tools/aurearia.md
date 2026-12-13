@@ -10,6 +10,8 @@ language: "Go"
 license: "MIT"
 date_added: "2026-12-10"
 featured: false
+ai_summary: "Turn your coin collection into a well-cataloged personal museum, with smart analysis, portfolio insights, and sharing—all safely self-hosted."
+ai_features: ["🏛️ Rich metadata with images provenance grades and full-text search", "🤖 AI coin analysis using Claude or Ollama", "📊 Portfolio value trends wishlists and gap analysis", "📱 Installable PWA with offline read access"]
 ---
 
 Aurearia is a self-hosted Progressive Web App for a personal coin collection, with an emphasis on ancient and historical coins. It brings coin photos, provenance, catalog references, and notes together with collection statistics, wish lists, auction tracking, and shareable showcases. Install it on a phone or desktop and browse cached collection data offline.

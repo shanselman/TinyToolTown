@@ -12,6 +12,8 @@ language: "C#"
 license: "MIT"
 date_added: "2026-12-04"
 featured: false
+ai_summary: "Give your team’s files a cozy home with a server that hangs out in the system tray and opens right in the browser—no client installs, just sharing made delightfully simple."
+ai_features: ["🖥️ Runs on desktop or headless in Docker", "🌐 Browser-based file portal", "🔄 Resumable large uploads", "🔐 Group permissions, quotas, and audit logs"]
 ---
 
 FileServe turns a folder on your computer into a file server for your team. It runs from the system tray on macOS, Windows or Linux, or headless in Docker on a NAS, and everyone else just uses a browser: nothing to install on their end.

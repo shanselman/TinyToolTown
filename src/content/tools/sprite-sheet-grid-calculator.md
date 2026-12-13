@@ -10,6 +10,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-12-03"
 featured: false
+ai_summary: "Sprite-sheet math without the spreadsheet headache: get precise atlas dimensions, UVs, and bleed padding so your pixels stay crisp and your game assets behave."
+ai_features: ["📐 Exact power-of-two atlas sizing", "🎯 UV origins and stride constants", "🛡️ Padding and bleed extrusion calculations", "🎮 Godot 4 and Phaser 3 slicing configs"]
 ---
 
 Sprite Sheet Grid & Extrusion Calculator computes packed sprite atlas dimensions, optimal power-of-two (POT) column layouts, packing efficiency, and shader UV step/origin coordinates right in the browser with no account required.
