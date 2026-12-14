@@ -8,7 +8,7 @@ tags: ["sudoku", "education", "puzzles", "windows", "desktop"]
 language: "C#"
 license: "MIT"
 date_added: "2026-12-10"
-featured: false
+featured: true
 ai_summary: "Turn Sudoku into a logic lesson as you generate, scan, or enter puzzles and follow every move with clear, pattern-by-pattern explanations."
 ai_features: ["🧠 17+ solving techniques", "👁️ Local photo scanning", "🔍 Step-by-step visual highlights", "💬 Context-aware Ollama Q&A"]
 ---

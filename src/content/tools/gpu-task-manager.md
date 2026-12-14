@@ -9,7 +9,7 @@ tags: ["gpu", "terminal", "monitoring", "llm", "windows"]
 language: "Python"
 license: "MIT"
 date_added: "2026-11-12"
-featured: true
+featured: false
 ai_summary: "Finally, a GPU memory meter with a useful answer to “what’s using all that VRAM?” Track processes, local AI models, and GPU activity in a snappy terminal dashboard across major platforms."
 ai_features: ["🔍 Per-process GPU memory and engine activity", "🤖 Connects workloads to model files and runtimes", "🧠 Breaks down LLM weights, KV cache, and buffers", "💻 Supports Windows, Linux, WSL, and macOS"]
 ---

@@ -1,12 +1,12 @@
 {
-  "lastRun": "2026-11-12",
+  "lastRun": "2026-12-14",
   "selectedSlugs": [
-    "easi-run",
-    "gpu-task-manager",
-    "devwinui",
-    "hurl",
-    "sharpide",
-    "peon-ping"
+    "aurearia",
+    "sudoku-solver-tutor",
+    "open-calendar-companion-and-open-people-companion",
+    "akii-seo-audit",
+    "simple-linkedin-composer",
+    "winpacho"
   ],
   "lastFeatured": {
     "peekdesktop": "2026-04-14",
@@ -29,6 +29,12 @@
     "hurl": "2026-11-12",
     "sharpide": "2026-11-12",
     "peon-ping": "2026-11-12",
-    "gpu-task-manager": "2026-11-12"
+    "gpu-task-manager": "2026-11-12",
+    "aurearia": "2026-12-14",
+    "sudoku-solver-tutor": "2026-12-14",
+    "open-calendar-companion-and-open-people-companion": "2026-12-14",
+    "akii-seo-audit": "2026-12-14",
+    "simple-linkedin-composer": "2026-12-14",
+    "winpacho": "2026-12-14"
   }
 }

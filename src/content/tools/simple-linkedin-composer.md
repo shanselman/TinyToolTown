@@ -11,7 +11,7 @@ tags: ["editor", "composer", "linkedin", "web app"]
 language: "JavaScript"
 license: "MIT"
 date_added: "2026-12-03"
-featured: false
+featured: true
 ai_summary: "Give your LinkedIn drafts a little formatting magic: bold, lists, and links that survive the paste, without sending your post content to the cloud."
 ai_features: ["✍️ Rich-text formatting that survives pasting", "💾 Local drafts and reusable templates", "#️⃣ Searchable hashtags sorted by name or frequency", "📦 Import and export snippets as JSON"]
 ---

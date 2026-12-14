@@ -9,7 +9,7 @@ tags: ["coins", "numismatics", "collecting", "self-hosted", "pwa"]
 language: "Go"
 license: "MIT"
 date_added: "2026-12-10"
-featured: false
+featured: true
 ai_summary: "Turn your coin collection into a well-cataloged personal museum, with smart analysis, portfolio insights, and sharing—all safely self-hosted."
 ai_features: ["🏛️ Rich metadata with images provenance grades and full-text search", "🤖 AI coin analysis using Claude or Ollama", "📊 Portfolio value trends wishlists and gap analysis", "📱 Installable PWA with offline read access"]
 ---

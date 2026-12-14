@@ -10,7 +10,7 @@ tags: ["windows", "calendar", "microsoft-365", "productivity"]
 language: "C#"
 license: "MIT"
 date_added: "2026-12-03"
-featured: false
+featured: true
 ai_summary: "Your Microsoft 365 calendar and people directory get tiny taskbar-sidekicks! Peek at your day, hop into meetings, find colleagues, and explore your org chart without opening Outlook."
 ai_features: ["📅 Color-coded calendar and agenda views", "⚡ Join meetings with one click", "🔎 Find people and contact details", "🧭 Explore your organization chart"]
 ---
