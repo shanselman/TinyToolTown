@@ -6,7 +6,7 @@ author_github: "majmccloud"
 github_url: "https://github.com/Zevedei-Partner-Ltd/DebugWindowLayout"
 thumbnail: "/thumbnails/debug-window-layout.webp"
 website_url: "https://marketplace.visualstudio.com/items?itemName=ZevedeiPartnerLtd.debugwindowlayout"
-thumbnail_source: "https://zevedeipartnerltd.gallerycdn.vsassets.io/extensions/zevedeipartnerltd/debugwindowlayout/1.0.4/1786448468614/image__4.png"
+thumbnail_source: "https://github.com/Zevedei-Partner-Ltd/DebugWindowLayout/blob/main/material/markup_2.png"
 tags: ["visual studio", "vs", "debug", "window", "layout"]
 language: "C#"
 license: "MIT"
