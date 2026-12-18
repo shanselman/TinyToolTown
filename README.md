@@ -120,6 +120,26 @@ npm run build    # Build for production
 npm run preview  # Preview production build
 ```
 
+## WebMCP
+
+Tiny Tool Town uses the [static-site WebMCP approach](https://montemagno.com/adding-webmcp-to-a-static-hugo-site-on-github-pages/): Astro builds `/webmcp/index.json` from the public tools collection, and GitHub Pages serves it as a static file. A compatible browser registers three tools in the open tab. Other browsers load neither the tool module nor its catalog; even in supported browsers the catalog is fetched only on the first valid call.
+
+| Tool | What it returns |
+|---|---|
+| `search-tools` | Public listings, newest first, with optional text, tag, programming language, and GitHub author filters. |
+| `get-tool` | Listing metadata and links for an exact slug from `search-tools`. |
+| `list-tags` | Tags with listing counts, optionally filtered by name. |
+
+These are read-only catalog lookups, not live GitHub checks. They don't read favorites, submit issues, or fetch linked sites. Lists default to five entries and accept up to ten; pass `nextOffset` back with the same filters when `hasMore` is true. Responses are JSON text capped at 4,000 characters, with explicit errors for invalid input or unavailable data.
+
+To try it, use an Edge or Chrome build with native WebMCP enabled (see the [browser setup](https://developer.chrome.com/docs/ai/webmcp)). Open the site or a localhost preview and run this in DevTools:
+
+```js
+const tools = await document.modelContext.getTools();
+const search = tools.find(tool => tool.name === 'search-tools');
+JSON.parse(await document.modelContext.executeTool(search, { limit: 3 }));
+```
+
 ## AI Summary Generator
 
 A .NET 10 CLI tool in `tools/TinyToolSummarizer/` that uses the [GitHub Copilot SDK](https://github.com/jamesmontemagno/hello-copilot-sdk-dotnet) to auto-generate fun AI summaries and key features for every tool in the directory.
