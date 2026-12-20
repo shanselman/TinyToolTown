@@ -1003,10 +1003,6 @@
     "stars": 48,
     "etag": "W/\"617f74d49447665c120500c07eacf090e3e2ddaeed8df72cef14bcf874bdf67f\""
   },
-  "jamesmontemagno/app-hotkeytyper": {
-    "stars": 10,
-    "etag": "W/\"2343a1d076aa842bb0eaab7e6eaeff28bcc6359080f74cde51a4f98eda6af8df\""
-  },
   "jamesmontemagno/bananify": {
     "stars": 9,
     "etag": "W/\"873865622d1c45c22fa1e147c580c75b77ef37adee87bea03cb1bf80d5713a22\""
@@ -1026,10 +1022,6 @@
   "jamesmontemagno/clipboard-next": {
     "stars": 10,
     "etag": "W/\"7011e3055b7c75f115ebd00fd8d0dd51bf078a57196a98755402dcc8a9b3686f\""
-  },
-  "jamesmontemagno/dev-days-giveaway": {
-    "stars": 1,
-    "etag": "W/\"0bb2bd4d013de623db4c1ac852bde456db9270b30fb47b8e2d13f6e1650c8961\""
   },
   "jamesmontemagno/github-flashback": {
     "stars": 7,
@@ -1059,14 +1051,6 @@
     "stars": 93,
     "etag": "W/\"989e6426513b9a7aef7198584650880140005d1aa99ce5fab87bec0dbcbfa726\""
   },
-  "jamesmontemagno/podcast-metadata-generator": {
-    "stars": 26,
-    "etag": "W/\"b55e11c2684a31129ef47918bee0d1978c8d031e9e4c22e3103f987493b4fb7e\""
-  },
-  "jamesmontemagno/post-helper-cli": {
-    "stars": 2,
-    "etag": "W/\"dbb5df99253b9f18ae89d9d484a8a34e51d1cf6501083d398e7669af4afb3c71\""
-  },
   "jamesmontemagno/switch-library": {
     "stars": 0,
     "etag": "W/\"1bb8ed18ad8b66d863c8a18fd9b843fe51da84c751fbf996aab77e569ac6a684\""
@@ -1078,10 +1062,6 @@
   "jamesmontemagno/tiny-clips-mac": {
     "stars": 56,
     "etag": "W/\"f20eb9d5a06eb2f7424911cdbafb6c869f1600b4a0dcfc5de62014eccbd70564\""
-  },
-  "jamesmontemagno/TinyToolSubmitter": {
-    "stars": 1,
-    "etag": "W/\"27094a56365fefdeec16d00ea673484432dc2635f9dfc8cb9c690b1ad3883e5c\""
   },
   "jamiegunn/pongish": {
     "stars": 0,

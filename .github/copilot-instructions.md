@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Tiny Tool Town is a community-driven directory website for free, open-source tiny tools, built with [Astro](https://astro.build) and deployed as a static site to GitHub Pages. Tools are submitted via GitHub Issues (directly, or through the external [TinyToolSubmitter](https://github.com/jamesmontemagno/TinyToolSubmitter) CLI, which opens an issue for you), automatically converted to markdown content files, and rendered into the site.
+Tiny Tool Town is a community-driven directory website for free, open-source tiny tools, built with [Astro](https://astro.build) and deployed as a static site to GitHub Pages. Tools are submitted via GitHub Issues (directly or with the agent prompt on the submission page), automatically converted to markdown content files, and rendered into the site.
 
 ## Build & Run
 
