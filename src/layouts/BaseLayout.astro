@@ -84,6 +84,18 @@ const ogImageType = ogImageExt === 'jpg' || ogImageExt === 'jpeg'
 </body>
 </html>
 
+<script>
+  import type { WebMCPContext } from '../lib/webmcp';
+
+  const api = (document as Document & { modelContext?: WebMCPContext }).modelContext;
+  if (typeof api?.registerTool === 'function') {
+    const ready = import('../lib/webmcp')
+      .then(({ registerWebMCPTools }) => registerWebMCPTools(api, import.meta.env.BASE_URL))
+      .catch(error => console.error('Tiny Tool Town WebMCP registration failed', error));
+    api.waitForToolsUntil?.(ready);
+  }
+</script>
+
 <style is:global>
   @import '../styles/global.css';
 </style>

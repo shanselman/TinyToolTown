@@ -12,6 +12,8 @@ license: "MIT"
 theme: "minimal"
 date_added: "2026-12-14"
 featured: false
+ai_summary: "This tiny headphone switch makes Bluetooth audio hopping a one-click affair, with a handy tray icon to keep your tunes on the right ears."
+ai_features: ["🎧 One-click connect and disconnect", "📶 Tray icon shows connection status", "🔋 Hover for headphone name and battery level", "⌨️ Set a shortcut to switch from anywhere"]
 ---
 
 Changing Windows audio output to my airpods is something I do several times a day. Usually, it takes three clicks and a few seconds while the action center animates and bluetooth devices load.

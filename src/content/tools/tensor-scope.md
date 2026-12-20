@@ -10,6 +10,8 @@ language: "C#"
 license: "MIT"
 date_added: "2026-12-14"
 featured: false
+ai_summary: "Peek inside Tensor models with a native Windows viewer that makes values, bits, bytes, and metadata easy to explore. It even exports to NumPy, all locally and without Python—no tensor left behind!"
+ai_features: ["🔎 Browse tensors and model statistics", "🧩 Decode numeric values down to their bits", "📦 Export tensors to NumPy", "🔒 Open large models locally and read-only"]
 ---
 
 **What does it do?**
