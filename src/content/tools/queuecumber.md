@@ -12,6 +12,8 @@ language: "Swift"
 license: "MPL-2.0"
 date_added: "2026-12-18"
 featured: false
+ai_summary: "Your podcast queue just got a privacy-first glow-up! Discover what to play next with recommendations built right on your device."
+ai_features: ["🎧 Automatic episode ranking", "🔒 On-device listening history", "🚗 CarPlay support", "☁️ Optional private iCloud sync"]
 ---
 
 Queuecumber is a free podcast player for iPhone, iPad and Apple TV, with CarPlay, in English and Danish. It learns what you like and builds your queue for you: shows you finish move up, shows you skip move down, and the ranking runs entirely on your device. There's no account, no tracking, no analytics and no server of mine. Optional sync uses your own private iCloud database, which I can't read.
