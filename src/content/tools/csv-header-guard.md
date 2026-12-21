@@ -11,6 +11,8 @@ language: "Python"
 license: "MIT"
 date_added: "2026-12-14"
 featured: false
+ai_summary: "This CSV sidekick spots duplicate headers before a second price column overwrites or misleads the first, keeping imports clean and deliveries drama-free."
+ai_features: ["🚨 Detects duplicate column names", "🧪 Checks the first logical CSV record", "🔍 Flags headers wrapping across lines", "💻 Runs locally in your browser"]
 ---
 
 If a CSV header is `sku,price,price` and a row is `A12,24.00,18.00`, Python’s `csv.DictReader` keeps `18.00` under `price`. The row count is right, but `24.00` is gone from the dictionary.
