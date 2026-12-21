@@ -8,9 +8,7 @@ Thanks for helping grow the town! 🏘️ There are two main ways to contribute:
 The easiest path — no code required:
 
 1. [Open a new submission issue](https://github.com/shanselman/TinyToolTown/issues/new?template=submit-tool.yml)
-   and fill out the form. (You can also use the external
-   [TinyToolSubmitter](https://github.com/jamesmontemagno/TinyToolSubmitter) CLI,
-   which generates and opens the issue for you.)
+   and fill out the form, or use the [agent prompt](https://www.tinytooltown.com/submit/).
 2. Automated triage (`triage-tool.yml`) checks that the repo exists, is public,
    has a README, and has an open-source license, then labels the issue.
 3. A maintainer reviews and labels it `approved`.
