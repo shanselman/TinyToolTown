@@ -1,631 +1,647 @@
 {
+  "2EU55/jvlang-relay-go": {
+    "stars": 0,
+    "etag": "W/\"a57fa48c04d612c2987e13d43752dec0e6c05dd6fc6584fe83158c2cda89b455\""
+  },
   "5wz897dt6s-eng/LiveMbpsBar": {
     "stars": 0,
-    "etag": "W/\"dcac2788eeb174e03a07eff4fa86b8c83c6aaa8f4a7e4c5f8e1d58f508e1a56c\""
+    "etag": "W/\"d29ca0d60f48d428fff208222b9b4003ec0dbbb8aad0160186be46efec2f6902\""
   },
   "aaronpowell/discord-docker-updater": {
     "stars": 4,
-    "etag": "W/\"d123cb7789a4029553b46eff004818dd2f76b1c2f161e05df526735d8ef83eef\""
+    "etag": "W/\"ec71a1ff1e1e34a787b51293e5ead80dda798589bb131032a2572257fce73e3e\""
   },
   "abnersajr/treebrush": {
     "stars": 0,
-    "etag": "W/\"0f84183bffe1fd0b09a78c518e7b58fae578fa40143db03418f37a74e8a1d141\""
+    "etag": "W/\"999def097e8b8ff10d7e803a2a75c5963631af3b519afcf7f01d56809d046d84\""
   },
   "achingono/ms-todo-cli": {
     "stars": 6,
-    "etag": "W/\"ea229c7113cc0f429eb0c2caaee71ab3b7eb15057f293601bf4933d1fb58513e\""
+    "etag": "W/\"16fc0bdf3cc07fb34f36acbde3bd878fdf0c8ede3768154ffadf2b4c73575b09\""
   },
   "achingono/simplefin-cli": {
     "stars": 2,
-    "etag": "W/\"7f2ac2073a208af3874757713996b01758475c4660aba900779a233a666f18ee\""
+    "etag": "W/\"ac06f42e77bb8f8989950c2d1b0e0008be90e0db19e83e40ae0ed7f320a31a57\""
   },
   "Aeon-Group/jwt-interpreter": {
     "stars": 2,
-    "etag": "W/\"d100b588bff9716c745f2866dce5ff8bf8694447b5094d2a22263466ca08b7ed\""
+    "etag": "W/\"24d182b65b08fb49081e310f5762034d3124e2767812e9d780f6b72d1b413972\""
+  },
+  "aertas77/datasimula-test-fixtures": {
+    "stars": 0,
+    "etag": "W/\"99f6caa7e14e2deca89183eb87a40acee1685c8c5f9384d674d92201dd446b79\""
   },
   "aherrick/AndyTV": {
     "stars": 12,
-    "etag": "W/\"8d3a3fedf76bdabb9c79bf950b261df16ffc16e52c824314af5bcb4c0169219a\""
+    "etag": "W/\"cf44eea7a07cb2c14f1753647c6902cc94cda88fc0be5b12178067b12695a5d4\""
   },
   "aherrick/GithubActionDashboard": {
     "stars": 4,
-    "etag": "W/\"53e780ce7ab60ce08b6e03f4777dd388ee759ebe3ee182859686bbd506120269\""
+    "etag": "W/\"e3ab3caea8e7cec3d01da800f498b2c5c261cffbcb6e79e147791785b7cc5961\""
   },
   "aherrick/Shadr": {
     "stars": 1,
-    "etag": "W/\"49df987a34215baa7d2423bf74f4efbc40677985ca328c5f09ae12dcce0a090c\""
+    "etag": "W/\"266057a32ce2b6d7e47c77579df545d12efd3a78a07ee7f1899f7e3e001af531\""
   },
   "ahinas/MonitorSwitch": {
     "stars": 0,
-    "etag": "W/\"f1ed5ac35d4d16249e398d625d1ab5ce39feeedba3ee1223aa6a4b6201d91766\""
+    "etag": "W/\"99c28ffe71d56720a5572a31436334ea101fc253cacc7a2d91990eb09c570a42\""
   },
   "akii-technologies-ltd/akii-seo-ai-search-optimizer": {
     "stars": 86,
-    "etag": "W/\"dd2a8e8b695042600903f676e4fd15f5017e96ad9ba4c42f051e8940563c49d1\""
+    "etag": "W/\"c37dd8bcab75110d08d00786ddc9658865c89858e639c8bfaecd83891f57c5ff\""
   },
   "Akshay2996/barely": {
     "stars": 1,
-    "etag": "W/\"3ad8488e6e17f25445ea67ef1633ecb6b81747c1ff52c02e51c27a6770c6b796\""
+    "etag": "W/\"1388bb011d66d16356c95496d124fdc0164e852c3090f26526c2e21eace96860\""
   },
   "alexknowshtml/kuato": {
     "stars": 180,
-    "etag": "W/\"2a955a9453b9098fd357178613daf7fb3056b44ba7724e1b41be81b8d4e585ab\""
+    "etag": "W/\"27288cd79a2d32609cf3817e4fd86714252044ed320cfacbcf4dc72d11014da0\""
   },
   "alexknowshtml/smaug": {
-    "stars": 959,
-    "etag": "W/\"6e90a17871a1cb5223378ed33f321411e893efc0a47d6df44999304a6518785c\""
+    "stars": 960,
+    "etag": "W/\"8d39bd8d90cc7e8004fdb8cb55eb24b09a1444fac70672fe5eaa1bab1923e827\""
   },
   "alexknowshtml/unmumble": {
     "stars": 8,
-    "etag": "W/\"56f0e863f6b78c2fccab006c669ab6caef304f6e3288e8d5b62da915083aa939\""
+    "etag": "W/\"ba2488291708a41b2de9a2abec79f6fcc2f7898657054ec8f55f0d62bd894aa5\""
   },
   "alvinashcraft/heart-it": {
     "stars": 0,
-    "etag": "W/\"f1b2301cf476ad5f019ad88ccc4832e96306dc360faf8e8727e8969e0a3d782d\""
+    "etag": "W/\"b4cda2c2f47079ba126c12eb326ec22af903b5f5f3c216eacd5b31f1e7044296\""
   },
   "alvingeo/urlreader": {
     "stars": 1,
-    "etag": "W/\"4e57a98eb45f1549dcdd7815e5cc3aaf1f0fd23a5bad54752a26793de5613dd3\""
+    "etag": "W/\"8d5a58fae09438549f7fd55d365afd0eb3cbb1bc066171017c4fc347edf6fa9a\""
   },
   "amellini/screeny": {
     "stars": 2,
-    "etag": "W/\"209e703ca10868d47833e96ceed7b17ffcbe8840a25b5a187c3e88270cc09342\""
+    "etag": "W/\"51cc02c4a63a8049364621f265e3981deed8f2accbd9ef0dbeee52a8b29fe8d2\""
   },
   "amirf147/readback": {
     "stars": 1,
-    "etag": "W/\"068321848ae1666c94371a0b68cd2e9d984cb59c1068a4669bdd534ae436982f\""
+    "etag": "W/\"4794f53b45789975ccf552e39206c7fa4d1ba786dc456196a3c6c6f5a0beea1c\""
   },
   "amirf147/vdtree": {
     "stars": 0,
-    "etag": "W/\"ea2ce142f25fd34c7c5e4dc19c6370580803acc1b93bd56179adf47964decbff\""
+    "etag": "W/\"e2d33c3e2fc436a1ad30a5e347effaee9b22193e09f19c5c36c5cfe7702d031a\""
   },
   "amirf147/winstasis": {
     "stars": 2,
-    "etag": "W/\"abadc0b692dec51ada39d98cd191ba1eadd8f1c388e69e3d9e4a44b9a79e86d5\""
+    "etag": "W/\"f7d580c6b4b0acb4dc6fe426cb31a9440a05df06327e29e24de155b9aa336dae\""
   },
   "amirf147/winvda": {
     "stars": 1,
-    "etag": "W/\"1800e24c90eb8302c9f01c1d2ce6cda48495e3d94b21a39bc7f8791d92f54b69\""
+    "etag": "W/\"2ab15689edf5b74f9c01e544930197be0a1206cd3fa25a47afff8c34bc26936a\""
   },
   "AMR2010M/butterfly-css": {
     "stars": 1,
-    "etag": "W/\"9b61b7713ec43a9e6785eb3e0661f5bf87dd5421ae317bdd8755e94fb44799e2\""
+    "etag": "W/\"2d80642b3832544b35757c2982267a5ee0c84708f3be558225cc0ffcd294e38e\""
   },
   "anaisbetts/kreuzakt": {
     "stars": 153,
-    "etag": "W/\"c0a0e854b19f175992024277b9fd3fbc2df5abd01079df418624b182397f150a\""
+    "etag": "W/\"b9fe3b991d67ec6c7f7869fe40310758ece5c86b3cb9024877a8727f3fd622b8\""
   },
   "anderskeis/pycompressweb": {
     "stars": 2,
-    "etag": "W/\"f12365dd69518256beedda569c529d35a62615ea56335872f3270316fc423576\""
+    "etag": "W/\"2478d0ddab2dc020cd60d9b337f4b4f5e8720b87d98d4d5d7bdcafb11dfc4018\""
   },
   "andrea-migliaccio/dockerino": {
     "stars": 3,
-    "etag": "W/\"36f98105975ce13bf78d34b58f296da3c88172e0d6df7585c44e115d17b3e2f7\""
+    "etag": "W/\"1bc5841ef1d1004e7e1b4a3b132fbeb0bd6c5b897f6e02bfacf0b442b073843f\""
   },
   "andrea-migliaccio/xq-ui": {
     "stars": 3,
-    "etag": "W/\"39b1858bc6bf7df22dae75d9854ae3d82a71bfea8e7b08e07751e0b79e3a8ed0\""
+    "etag": "W/\"79458c322c5e52a67d7cd65a04977061d0efebd1f4bc49f7d157b7890112ed3b\""
   },
   "andreagrandi/logbasset": {
     "stars": 6,
-    "etag": "W/\"0a2975e575c204ec0c06ba947eb90f000831f04e8b85dcd67104fb29ab329053\""
+    "etag": "W/\"3432c208a4d1f798bdce8dfe5a876772536f4b129a00fdcf9095df41874c52c4\""
   },
   "AndreaGriffiths11/annotation-overlay": {
     "stars": 27,
-    "etag": "W/\"1d1d160bf2a5603e4faa47957a109a9a785c5c5ff9d4633e778221f0f7eab0aa\""
+    "etag": "W/\"06593f071d059f56b2d8e8325dc2ce29079a7ee68401edbb7dd8cdf30257afbd\""
   },
   "AndreaGriffiths11/squeeze": {
     "stars": 0,
-    "etag": "W/\"100a717412d4a1fa2442746fcbf32e20051b7040063e7835ab037fc643f792d3\""
+    "etag": "W/\"918e8ea5cc3ece49da7dfdaf4b917ac5f7da334fda452bac64bf555e72fc4a37\""
   },
   "andrewmassart/prompt-book": {
     "stars": 6,
-    "etag": "W/\"21fc8d721e547b9a5e558f5c5ce50a256eed2b57f9dffdefb8fbcc7b5a8ca638\""
+    "etag": "W/\"5fc8c008bea4d23ef0ff46b5c7e19fd9283d2ceaad3118e346a8406bec72b997\""
   },
   "andrewtheart/MonitorBrightnessControl": {
     "stars": 1,
-    "etag": "W/\"8be8860efe0431661d170ee891679f3d7c4cedfbb2139d61e3dee901aa30920e\""
+    "etag": "W/\"972d2a7ae9adbb4d81af9e5834b75a366ccf1ca0209adc417e2d302f81fe43ea\""
   },
   "andybochmann/blob-mounter": {
     "stars": 2,
-    "etag": "W/\"15afba4a283e7c571e7c1484b3173bad9ed3b5a92f5ca682b06775785a295d15\""
+    "etag": "W/\"15258700338fd596ad1ac165c2adf6e6888236f4735982061f1617aa6055f5ca\""
   },
   "andybochmann/DevKill": {
     "stars": 1,
-    "etag": "W/\"90caaecfdd8e47cc1a931f95e0c82a1eca9283b0da8449530abf00052cf9c608\""
+    "etag": "W/\"a1a1e688808215e78184070b44b58d0f14a6f2d9014707c7ef65d2b841722143\""
   },
   "andylbrummer/booklife-mcp": {
-    "stars": 7,
-    "etag": "W/\"ba7e4805d91056fc1cd0e87ebc0acb3b91d72daaf8b2bf84e011625343da1e73\""
+    "stars": 8,
+    "etag": "W/\"b62977331dadf4c4ea2771cff16a124bb0159a6419ded3d6f514829e08124680\""
   },
   "anhoa2007-coder/lancer-notes": {
     "stars": 2,
-    "etag": "W/\"e55c1abd0a6f314aac2346d11b1714466e514ab82f7e07512c2a51cfc704262d\""
+    "etag": "W/\"1d89e6e7eb7f1c185b112789112cef9bbaa02f3ace02c42af3299b0e0344b0b8\""
   },
   "anishalatchman/linkedin-flame-scroll": {
     "stars": 0,
-    "etag": "W/\"be6dcdfbde0d17adc80509367b8614108d84f3020b98ea66eba9c75aed2169bb\""
+    "etag": "W/\"89dc28756ce492f7a15f08d97a9c9e731aa956517bacc00686d0f3ba0718c95b\""
   },
   "antoinecellerier/picture-frame-preprocessor": {
     "stars": 2,
-    "etag": "W/\"ac92d4744b35d5c2a19b458a7546d334b159a05799b21840619693cc0efcc245\""
+    "etag": "W/\"d99b578a0b68c05d95d570cfe41e7216b911a70ac2d0c43706744fa90f4a66d2\""
   },
   "arafato/cf-nuke": {
     "stars": 9,
-    "etag": "W/\"713577c63fb60ec2c3f0883c1a706481f494a2e2f6f96b85a99de9303f3c054a\""
+    "etag": "W/\"43def71088ac4dcc8bcc6df143fd4a41927a518870d5a06b8d3110fd8f5956fd\""
   },
   "arcships/light-ocr": {
-    "stars": 672,
-    "etag": "W/\"7375e6529af2808c7ddb69e61870563e8436b283a7312173a26bc4f039097763\""
+    "stars": 673,
+    "etag": "W/\"989ef1da995da75b86e648f94eb37cd8190d1157d4eacebe1ca08ebc6292e5dd\""
   },
   "aritchie/githubmon": {
     "stars": 0,
-    "etag": "W/\"f167e775171e1c37ce2041d0cc9c85f210a402f2a0bbd4b92223d7ae9a157587\""
+    "etag": "W/\"5ee10c37cb7ffd83beff8a574abac300da94d3863255b9f8c8f74214c3e1f0bb\""
   },
   "arjain18/MarkdownEditor": {
     "stars": 3,
-    "etag": "W/\"8760f55d89382b55e4a706e9723d35a41bab20b17db28f935d93bf9ac9f134a4\""
+    "etag": "W/\"c77e7164fdf798a0f9a06f5faa11a8be51a8dc9a3f76a8fdc0da2123bdf041e3\""
   },
   "arpadbarta/Time": {
     "stars": 36,
-    "etag": "W/\"ddbe705475c57b54cacdaf11b9cac93bf45c5d2e6b7ddbf17724ec5455133fa6\""
+    "etag": "W/\"f5e07fab2e72ed0728b9f2e498b600e69fb3a3f101d763272adf2972b2b9a385\""
   },
   "arverma0/posh-rec": {
     "stars": 3,
-    "etag": "W/\"fc682b330543045652b92025fcf6082f80cba35637842307b73028a0d4845fcd\""
+    "etag": "W/\"b2f26342efb318ae398f8a28f95938a92e9397d9b08f1ed623c4dc6825fa2ccb\""
   },
   "asdrubalchirinos/musjxa": {
     "stars": 0,
-    "etag": "W/\"be0fecc6466f951b691286dc8901bbe16d5858813187d0250092b9a459b6db37\""
+    "etag": "W/\"0608196f592c95b581d9fdb76f3c1f334418ac9000aa6c4f2f64b0030a620108\""
   },
   "ashleywolf/contributor-history": {
     "stars": 2,
-    "etag": "W/\"293efe0c7fbe386a726b1b30d8db48cd0eda65489e4450bcb1e2e45e961139ba\""
+    "etag": "W/\"ec9a14507f20615dbd3102fb97d20a940751ed0e07ea29b4751a258c4af6aa69\""
   },
   "ashleywolf/scream-invaders": {
     "stars": 2,
-    "etag": "W/\"5090032d2e9c8cd066ef4b01d6ce44a35bcd073ceb3cae5f4b9e517dcf009d2c\""
+    "etag": "W/\"70082e191c5a174260f97b063f4866c2eebe94032dc041cb81dd9cb20e44087f\""
   },
   "asiliskender/oxori": {
     "stars": 1,
-    "etag": "W/\"15ce6ac816b10d3e5ab2de45e77b7265d9e322b8ec0b59afb45bef7f65584a3d\""
+    "etag": "W/\"4340886561597bf0836bcf82d90bc124366b7624f3a1727c4e1eb5ef71b5f7b2\""
   },
   "asynkron/Asynkron.Profiler": {
-    "stars": 21,
-    "etag": "W/\"bfb9e9537a0c6725e4bf54a617c2dcdc65f782184aa539f900c60f363459cb31\""
+    "stars": 22,
+    "etag": "W/\"75fc91ccdfeb4afebd9dd0ec1803fd52a2379e9779a7750fe36f4e482844c4cd\""
   },
   "aurorascharff/ClickLight": {
     "stars": 318,
-    "etag": "W/\"925f6798d32738203d429d1e32644d9f2ef59855f33147dffb62dfb08dc1ce52\""
+    "etag": "W/\"3de84ef96d98098ffe4490334c7e713be4135594d4ded8055b3a0222dbecdce5\""
   },
   "Avid29/Zarem": {
     "stars": 16,
-    "etag": "W/\"3be0acad521c53fc9198eb8b182e273ae5745fb59d4f8fdfb556906166d905d0\""
+    "etag": "W/\"73d2b7fbe1334640fcbb145da7c181fe9715591f884bf7a4a2ffe2234d60c0af\""
   },
   "avikeid2007/KaiROS-AI": {
     "stars": 30,
-    "etag": "W/\"192f38cca525fcbc3b47758bfb542e1a2ae961ca72e4d259a3f41a3c50ed2110\""
+    "etag": "W/\"29bfc35a095483de3701cfd19b906151ce4149ab1eadfbef5758eddea5a891b8\""
   },
   "avikeid2007/Ping-Legacy": {
     "stars": 25,
-    "etag": "W/\"d11be9a16e8fadfb4c2358c6bed2472899469e36dd2d0d1401265a8199962fa5\""
+    "etag": "W/\"d47e482e2798839c07889a1d6533ef86e69e0094abddfbf8f6609f6a92bad9da\""
   },
   "avipars/ImageConverter": {
     "stars": 3,
-    "etag": "W/\"bab9a187c0402ea891b20f86f751f7ecb61eab15690dbafc0d7f41512676fc40\""
+    "etag": "W/\"959dce072462d33c1fbd74bf4b336387dc03b646d9002d43b519558c1684b65b\""
   },
   "azs06/copilot-bar": {
     "stars": 4,
-    "etag": "W/\"a7ac1881b0db654c983b54a72008c8c14e1d0fc027c062ae22f02719c2d10673\""
+    "etag": "W/\"a3c19cb21f61e3b1824b96d5962a216969e6f560fc074c2708c479d3468c6938\""
   },
   "azureholic/breaktimer": {
     "stars": 0,
-    "etag": "W/\"07e10bbfb7c8229bb111a2fc62c29e71fea42eef2d57c0e58736656f288b982a\""
+    "etag": "W/\"404ca31e6e2b9ccc9efd0e75c1335e121baef60fc04ef5dfa021ba2593d0df55\""
   },
   "azureholic/MouseMover": {
     "stars": 0,
-    "etag": "W/\"b38c7de0bb77cd4b2167fc25eb2f06fb0cae262da119e0e62f5be71b1fcf6c26\""
+    "etag": "W/\"abca3300c6decd56e476a6cc0c00dd9be37691501abc468044a33938c210f651\""
   },
   "BA-CalderonMorales/terminal-jarvis": {
     "stars": 138,
-    "etag": "W/\"8ac775275fa810ad077f6309926e91bf3da50dcccb0357e8eea907082b75a59b\""
+    "etag": "W/\"81f8e42fc8a1665018e4e180a541cff84cbee06a93312e137039e2a8f48b1c6c\""
   },
   "BaakWu/WindowsMovieMakerAestheticGenerator": {
     "stars": 3,
-    "etag": "W/\"f54f771b2942bd2083021ba616d2db5c46d76b148666cb26257781fb08307765\""
+    "etag": "W/\"eb603f942cbf4b800584eade3d289f8ed3a8e97672f736b0223957526c0c9201\""
   },
   "BaryoDev/Baryo.CLI": {
     "stars": 0,
-    "etag": "W/\"770cdbcce6084f63f6d5e2e28a821bdb4f2673de61139c385f7003cc68d517a9\""
+    "etag": "W/\"2bd904fd62d7f1a81d1c1de634ab393970d76ab150d9c6510d5b6575f839e20e\""
   },
   "bcantoni/bookmarklets": {
     "stars": 2,
-    "etag": "W/\"d9ed6206a1e686e8169e2610a03ee400aae4f1626fd70f4355cc219bdacc25df\""
+    "etag": "W/\"1901f55fc2405d5c3c2e790d12c37bddafe1adabefcf1927b2a0934eb060f266\""
   },
   "benmartens/copilot-chat-export": {
     "stars": 1,
-    "etag": "W/\"aea554d320bb1fa1a1bdc2fbd24c942439663de13a148a80de30c8bf9c50e36b\""
+    "etag": "W/\"261949c6bcfb3e84e0bba29fd1608fb28cfd21b20b7b94240a0515106df9c988\""
   },
   "benyblack/ntilde": {
     "stars": 23,
-    "etag": "W/\"2fc041e629bae75d45de076d727cc396549c57e3a500bb9313816f3153d5fdc8\""
+    "etag": "W/\"08b7a46e463c34f8749e158b816945c281a2799e479a214b92e9ad8544078dcd\""
   },
   "BethanyJep/writing-editor": {
     "stars": 0,
-    "etag": "W/\"bedf115333fa0724ae4714d2840805bf2077cdcbc3053c76c5542d2627150221\""
+    "etag": "W/\"cfd094c08759a67978abd145982df7ca573125bb939a3373f6a1c9ecd30d7427\""
   },
   "bexelbie/online-compact-calendar": {
     "stars": 4,
-    "etag": "W/\"a86a4a78fa521fddc1997520e15ec705e7e832f701627f88c14dc99188479357\""
+    "etag": "W/\"76bd496a5fba7cd09dbec35bd60471aef4b7a3c10d0558c12ba9e9a4dab2acda\""
   },
   "BieleckiLtd/Gridlet": {
     "stars": 11,
-    "etag": "W/\"3beeaf5f62f4c60c551986e51aab7f017dca0585faa03d40ce96aac8d72ccda8\""
+    "etag": "W/\"8496fd393b13ef405fe0eb14d844377acd79c6993ae073504fbd9a8f41ef6e7d\""
   },
   "BieleckiLtd/IosScreenCaptureTool": {
     "stars": 18,
-    "etag": "W/\"b44be751293f32596f3d3748b06f9f4e39730a3fd658df3675f8f96b9df1db83\""
+    "etag": "W/\"f99c003189751bac7d7bf4bbdfebf91cfcb87626900b644e9e9d87e247b5e477\""
   },
   "BillyClassTime/when-does-iss-visit-my-house": {
     "stars": 2,
-    "etag": "W/\"87643b0c9d2afee413e44a07de6428c863a785c8013e37791f247871aacaa588\""
+    "etag": "W/\"3c1720d59a56872425fe5afa24d2be3b77499542a272795ce21798fa737e0252\""
   },
   "bilusteknoloji/pipg": {
     "stars": 11,
-    "etag": "W/\"013a8978b0680730c905d9dcee8a1964666991dda645ecc57e0ee5e2ac19ea25\""
+    "etag": "W/\"f69e98f719a36fe69c3657e256de3fc59225a9cced6761b1da904f8c37338b54\""
   },
   "blakegordon/DirectBench": {
     "stars": 1,
-    "etag": "W/\"e600b9ae6096f13eb2d0f2aee66be57099844d7b707036347779e1640b26b297\""
+    "etag": "W/\"ea6c25b3a4f8530d2fead8e5f632d3899ee5ed97848a42112d2f3afbfdf055ca\""
   },
   "Blubern/llm-logprob-demo": {
     "stars": 2,
-    "etag": "W/\"9f456b8193ca60c0f6f1008ad63edd7a62a4c9a54c56e77749a2be218a104799\""
+    "etag": "W/\"d91aa1afa910f4c0d1324d09d10dee4776e8b6a76abdcde6b4d59bcb21fa3f66\""
   },
   "boysbytes/frame-art-manager": {
     "stars": 2,
-    "etag": "W/\"34265b331f86629eb1ff6a73f710e6d9e04afe9e1cd239b4c670e57825390259\""
+    "etag": "W/\"a2c1dd23d99fb3b70cdf6fe21795a562bcb320d2f16cf7e588fa2bbc8794fa8f\""
   },
   "boysbytes/mattehaus-frame-studio": {
     "stars": 1,
-    "etag": "W/\"98740bee0a69f6140f3f0ccf98ac803c183e6f42be0099d42101b6fc4bb17bad\""
+    "etag": "W/\"d603847c0a718eeb87c4a678284bc087bf87751bdd5e9a575ed464ffbf271d74\""
   },
   "BramDo/qcapi": {
     "stars": 0,
-    "etag": "W/\"e44df81c67bafe1e5b5952005a415a36ebefe68149c56f8875a7e87a576d7c17\""
+    "etag": "W/\"eeae1ec6f6926d2df774a3be51a5c41838b900a09e07baf51cb27de0dc91313b\""
   },
   "brantburnett/SnapView": {
     "stars": 0,
-    "etag": "W/\"6cfb89447ef71224cf280a01f387984cecf6367a8be93258d732181cd527aeb3\""
+    "etag": "W/\"d5516f1c96a6fff20ceba57d492866b5f48a3869c0a46d167c314dcbdd0582d6\""
   },
   "brenordv/mcp-os-doctor": {
     "stars": 1,
-    "etag": "W/\"7efa78f4eb0a1a5065c37cccf24a6d24fca798f4d6c422263956d3729cd54164\""
+    "etag": "W/\"da03a455c413e4bae662012468663603cd5c1f0c882cb343674c1629b8f0f26f\""
   },
   "briandenicola/Aurearia": {
     "stars": 7,
-    "etag": "W/\"03524b7714a236fa2c67f57604ad43c3395382dea1099554daeb5bdc3570b9fe\""
+    "etag": "W/\"01d60a3c306584bf160f200e1e100795e2304c7d15d9f61d3290ac95d29b8568\""
   },
   "briandenicola/sudoku-solver": {
     "stars": 1,
-    "etag": "W/\"ac8fe1814574fae3711891ad509f96f37509403b1268b90310f1318c5e609b77\""
+    "etag": "W/\"dc5642485fb1f878b46acdc42da06c215e70eab3d3d1682ea83455e166dce76e\""
   },
   "BrianPeek/Nanopad": {
-    "stars": 3,
-    "etag": "W/\"05903de2deec31154486b53334432d402b374a6e8c76cfeae3099dce20b21e68\""
+    "stars": 4,
+    "etag": "W/\"08a2471a21badc3548aa423f73fb9606f5e52a2e08f24543ae92525ac96c2520\""
   },
   "brooke-hamilton/share-frame": {
     "stars": 1,
-    "etag": "W/\"757080a8b68d1c1505ab8d3287733b69666145dd3444bfa1697dbb85c09c8e00\""
+    "etag": "W/\"95a03d8abda9dd286da894fd1d37c021346458d5f169579b8d4c9997448234f7\""
   },
   "brucemurphy/Watermark-Lab": {
     "stars": 1,
-    "etag": "W/\"9e2ffac55dfe0aa2a29a499f177c7ccb5c4e19fb24decfb644b20f57c728b66a\""
+    "etag": "W/\"a8e8540b598a429979532b644b11548d573bdb80a09e1d9ec6675e7d3f11924f\""
   },
   "bsimser/3DMaze": {
     "stars": 10,
-    "etag": "W/\"3b245752afb5da41a6c841d3e49c6b85e629a4180b920d63c985ad9790b4f909\""
+    "etag": "W/\"c9b922e0381f129d53d1fd3322357f8c9083b7372a41cad1a7cd52479c2c7351\""
   },
   "builder-magic/timebound-iam": {
     "stars": 12,
-    "etag": "W/\"a2f426b218166ee206c8b5d53839e686a128f9e43cccee7c04270c29179bc270\""
+    "etag": "W/\"31070ff6d70c6620310ab6e3c9655591f3d851d16e5ad39d466f65f961b816ba\""
   },
   "burkeholland/resize-me": {
     "stars": 2,
-    "etag": "W/\"69b249a6e85dda279d7b0fddbfeb0d17b4c6b95fbd300ec7996694ca0e82c553\""
+    "etag": "W/\"6ceba58437e1dff7d78a02d628d07511fa3b1bc91ac089ede2dde93385fbe930\""
   },
   "burntsouup/fanfare": {
     "stars": 2,
-    "etag": "W/\"1b552ab79667beef5beb5c0588338d00ed0a578ab26c38d1e723dc5dbc22ebbe\""
+    "etag": "W/\"0b2590ee2b5ea24424ac7b173e6b736f80e0ef3c8a425a7b55e5fca285a89e13\""
   },
   "Byggarepop/dotnet-mcp-orchestrator": {
-    "stars": 3,
-    "etag": "W/\"56939269c8daddd2ae57379c8c614b9f9d8f302b1a6a55d1920d422d15dbda59\""
+    "stars": 4,
+    "etag": "W/\"f752a05c3d7768fc7f1e6bc048a466fa764bff43e1ec682324dc2a93632160fb\""
   },
   "Byggarepop/TokenSaver": {
     "stars": 4,
-    "etag": "W/\"ac231daae1788dfb66b377676d5843011e002c47aa21dd680709d580e30fdf3a\""
+    "etag": "W/\"58cab704efa0b98a92da374905bae1e34eacad64c1ceeff9b37573e334d46e12\""
   },
   "Byggarepop/Unwritten": {
     "stars": 1,
-    "etag": "W/\"699c9f7a061ab28fabb43062477260e24c4cc24cca4b12afd39aa9d4e69b82ed\""
+    "etag": "W/\"190b29e29e0ca5bbd66a58b41b99d09d69585bac40859f5311dbf73c13d3ffd0\""
   },
   "calca/moka-news": {
     "stars": 1,
-    "etag": "W/\"4c8d6d26e6e563d7843b87cf350289bb361e82de5a884cfe6a8a439a55a58755\""
+    "etag": "W/\"d3ca04bf7e03ce98344af49a69725b681d6e0092d2ea7b990edaf8f3965550c4\""
   },
   "calebrob6/vsrecent": {
     "stars": 1,
-    "etag": "W/\"7005b9e41590f2c2754b9fa73e34af07ec4fb5ce384a024d1b48841af1db2f59\""
+    "etag": "W/\"af9a53bb8a7a4e624cd698be95518f1f286f9724fd476ebf83b0413fbfba105b\""
   },
   "calegeffre/InfiniteAds": {
     "stars": 2,
-    "etag": "W/\"923d34c90742d4bb593dafe6ea312441addc285c76aaebf7ec2ccf807c0df3d0\""
+    "etag": "W/\"2bb6002a1778d97f11f68f8e873d644922309b13d2d1456fc92badf71585d7e1\""
   },
   "camalot/vscode-workspace-tasks": {
-    "stars": 24,
-    "etag": "W/\"064e3f4d260166da79b9977a2513325eb7f1f5d93c245896df607acea23d52df\""
+    "stars": 25,
+    "etag": "W/\"e371c4f39d7cabdb30fdfad714cdf3228e238a0b11a61a58687c2a93899b684e\""
   },
   "camalot/xget": {
     "stars": 4,
-    "etag": "W/\"81769d9c0df9a8f0d8d256737e3957cdc2b632d08b99734626bfc1cb9f1c37dc\""
+    "etag": "W/\"db33d97b7dc0b7ac2ff446dbab64c55976ea36c620257a42bf720cc2e0dbab0e\""
+  },
+  "CancelYourSaas/hookcut-mcp": {
+    "stars": 0,
+    "etag": "W/\"719f4668f52dfb88cf8ed930b6eceb2ff5e3bd08e9d05314da919ba3a21539e2\""
   },
   "casablanque-code/cfzt": {
     "stars": 17,
-    "etag": "W/\"41ebb3d8622b9637cd3a6b4c97fe3b11e0f503b541ba88b4982f05ba475f3374\""
+    "etag": "W/\"e5eacbfa28f1d6736e1e890c313df217ed648a9c3700c4bb058c5bc2aa5815db\""
   },
   "casablanque-code/khm": {
     "stars": 16,
-    "etag": "W/\"3853f7f24c104953963a5c8223e84f104175865cf02a75b73e2850e117c410b8\""
+    "etag": "W/\"01bb2792210a481796d84b3e099f91fe45333accc6fa3fe4cc99d15494eb0af7\""
   },
   "cassidoo/fancygist": {
     "stars": 108,
-    "etag": "W/\"21eacb0db1f3c84e3f4c66f4be546f19336a36be70cc9583736c0abf25c69987\""
+    "etag": "W/\"fc9598dc0f8ef4ee2baef2e86bfeb931bb3e84f40c53dec11804d0f4363db62e\""
   },
   "cassidoo/pocketcal": {
     "stars": 152,
-    "etag": "W/\"9b0a32bf4856b946c076800a33e391b257a2972971c0f57af62394a4f9187c7c\""
+    "etag": "W/\"d00a4d92f9ee502edb37be8e6f8578dc41e15c508cf2d2a9ab34c3920f3ca83d\""
   },
   "cdilorenzo/CreditMeter": {
     "stars": 0,
-    "etag": "W/\"7c5ce8aba1cd460bba63f4628f9c0e7988a96e15935b6393132ad0d773bcac83\""
+    "etag": "W/\"e260ac0d0bf31f3ad57f0e832b7c2e53751e5fa786cea7217657687dc8a95540\""
   },
   "cgsguy2/energy-calculator": {
     "stars": 1,
-    "etag": "W/\"bc7e98e94982fcd3676c2e43613fbec6e230e0f2fa26749dbbebdfec8fbb3d43\""
+    "etag": "W/\"329eb2a60510cb013b1b45f20f500ddbff162e2ce0756f5c625112d58c40a115\""
   },
   "chaosifier/notification-hub-explorer": {
     "stars": 1,
-    "etag": "W/\"551a3d9c4a56bc62bb93a83049f2ae46fccf8d1199a1714254327b8267c8f124\""
+    "etag": "W/\"44e3e956737e82ead5ebbc12f4c9fcdb3fd9650b48b685a05bf312400c6730f5\""
   },
   "chcbz/kit": {
     "stars": 1,
-    "etag": "W/\"0729725453d5a53a070e2c88aacb3883133f62bf867d6949a4e77dcf127cb344\""
+    "etag": "W/\"95adef166f9dd894909e173449372daf8156e5bca2d8700120c6f1631c0c1576\""
   },
   "chrisreddington/timestamp": {
     "stars": 22,
-    "etag": "W/\"702d0c552d6384553b311fea31a24c5d412fbdbf1d768614cf439d6099230818\""
+    "etag": "W/\"7151fef918eb0fefd8ff2fb833ebb69080dfbea370a15a9683b1b74a915ca874\""
   },
   "christian-korneck/docker-pushrm": {
     "stars": 153,
-    "etag": "W/\"39065f2cd5415f2497fa016f9ec15210d1c1e5d89bd2f198321d20e33c3179fd\""
+    "etag": "W/\"3bc5cd7e445d7df5c1512955a73bedc902e2f4a50f83b8fcedbd883269f54690\""
   },
   "christothes/gh-notif-cleaner": {
     "stars": 0,
-    "etag": "W/\"b18df51bac3e51778e63a0d79e8b46bc503682b91fceeb533724ba39afaa045d\""
+    "etag": "W/\"972c4d08cec54714e4d7b86e8fab4f492a2ba7e1db7c5e5517538e96182f5ad0\""
   },
   "cknzraposo/openclaw-dashboard": {
     "stars": 0,
-    "etag": "W/\"a28a2970e5f0c5fc24c4a9a53c0d0e758bd16a380a85cd6ff9bbf6c9b98a8d85\""
+    "etag": "W/\"98b4841db870fb8d936a6368af4f9bf2002fa6b5ca20b7eb385d4e3bba8483cf\""
   },
   "ckob/lazydotnet": {
     "stars": 163,
-    "etag": "W/\"f18179c8a311941c6cdb829583bf76b5e75ab7bfdfb134c406975bb4df8458e8\""
+    "etag": "W/\"50334133b89c089bd5d99e21e63f4a23c8bcad504d326827dc7d86f7237c5f0a\""
   },
   "clatonhendricks/CrashDetectorwithAI": {
     "stars": 13,
-    "etag": "W/\"22c59f309b4e30d496eb7d72c24ccc97462a5739dd144de7bff58a90d5f4350c\""
+    "etag": "W/\"44b4e5e0dd3c833b5d5a7b988896198f5735d2b2ca2616db7e366ef6e081394b\""
   },
   "clubanderson/clubTivi": {
     "stars": 114,
-    "etag": "W/\"819614728aa9562dd67b83c37ad6d94ee0bc8d3def9e0f28f83e2506633f4593\""
+    "etag": "W/\"f816ea11269342e364dd72aad1c775d748a6735b742dc0144a1f79772ac5c8fc\""
   },
   "CoalUnicorn/RustyCalc": {
     "stars": 5,
-    "etag": "W/\"54953830de3baa0788a3ce67199af36aca00dfcafaedb2493465c8af2002d545\""
+    "etag": "W/\"0f92040ee81cf22a089c6b5018ec5d9ad2654fe71d15c026377ebe329e32e1be\""
   },
   "code-qtzl/Terminal-Task-Tracker": {
     "stars": 0,
-    "etag": "W/\"65dcd4526c028714697a9f39be91b2cb7675142e8f65b7a856e9f478d46796d8\""
+    "etag": "W/\"ec8d78cad40c58118edf40f1fced25724b17d8b1942ce035991e75e011ce741e\""
   },
   "CodingWithCalvin/VSToolbox": {
     "stars": 4,
-    "etag": "W/\"ca680c84af10e6c8375b643ce5a3d5af32566822b48573b715e04c00c897a455\""
+    "etag": "W/\"6826bb7b4703dd9f9eab0de6c968d5aa4baad59be4bffa6b6e6fabf93e790416\""
   },
   "cognicio/sftp-deployment": {
     "stars": 0,
-    "etag": "W/\"4f6d248ae0da63c88e08ce8e700cec13e7970e6c33fd6fa6268c1081e6f48a9f\""
+    "etag": "W/\"7a71791ba1ee483526a5e509fe65011c56e7120273d1ef29f6aa17903ca313ae\""
   },
   "colindembovsky/zoomitmac": {
     "stars": 3,
-    "etag": "W/\"67df0b4a28c49b58230e9ef6721fd5093d1c85c0640eb0c7a8ec2773c060e61b\""
+    "etag": "W/\"54d678ca713925a435215fac0b7e1a0d8458985936fcd1fc017e6787d4d4914c\""
   },
   "collabskus/collabskus.github.io": {
     "stars": 2,
-    "etag": "W/\"999231b636067f1e4bd7e1e2bf0761171ab3c3fc77d61dd76eac036a7dc49df4\""
+    "etag": "W/\"1c0e2ed95ec14f1ea6de84b323a6b3d8cd1b4b602308f6c2020c1f2323e84320\""
   },
   "computerguycj/caniusesql": {
     "stars": 0,
-    "etag": "W/\"2be29f19d457396e273ed82fefec57267c3884087dbd6c58d452669ce4dd2b30\""
+    "etag": "W/\"ffbfc28b255d98e362970aeaf0f33458f1003a07d7bf7fab572f5559b6f3bc6d\""
   },
   "computerguycj/SessionChecklist": {
     "stars": 0,
-    "etag": "W/\"9dca2af3607ea76368d79cf89f350c76a1ee69b54271609769abf6e061a28879\""
+    "etag": "W/\"ec47e739ad888cbffa9c11c5eee7d2b74c8221b43891f2945126b86af4ecaf56\""
   },
   "corenominal/drum-kit-canvas.philipnewborough.co.uk": {
     "stars": 0,
-    "etag": "W/\"30f8ba9ca8c6b1af91280e0bd51ad52a0d59c8af9f80b50d90848f40d268195a\""
+    "etag": "W/\"d8dee41fcdd3b27641513a77a7f98a385e26d2b23ea7c082937e5f328c7b8f87\""
   },
   "cpys/codex-quota-overlay": {
     "stars": 3,
-    "etag": "W/\"2e58322f7388e376008cffee80e6b53bbd40ac6990ed99244d27aaf102e3419f\""
+    "etag": "W/\"902bcc43ffeb96fdfa3a8db68cd91ccb103db8cbfc4c12d2181b19022837dc8f\""
   },
   "CryptoJones/omind": {
     "stars": 18,
-    "etag": "W/\"d45a61ac13ed7b02490874659d52fa1e0984c570a054a2d1ff9f81b7dcbab0d3\""
+    "etag": "W/\"44ad5997eae906934abc689115faf808c98c3650087d030ba9f45fa1c47f9281\""
   },
   "cskilbeck/SearchClip": {
     "stars": 20,
-    "etag": "W/\"c223e0bd49690def0d6c6f402e49feccd13ad64f5a2b88ef9611aebbc714b82c\""
+    "etag": "W/\"5ece58b33022084eebdc15536de8d91b717842b1e194176ce01482eef40e5391\""
   },
   "d20Tek/cli-tools": {
     "stars": 0,
-    "etag": "W/\"abb4fc94f6b16ffeb16148f6e8c09f53f2694ebc3536cb88e59b3b1c4b7bf3de\""
+    "etag": "W/\"a6151916aeb4f2e135445ad6c34cdb62d2b0e67dee958bd1c95b6fedbec7e48c\""
   },
   "dalevross/recommendations": {
     "stars": 2,
-    "etag": "W/\"ccffbf18e9137dca990aaba7c81e293a2e0365508a3d3b08e05484229240f898\""
+    "etag": "W/\"148d45c6c7541fc803eea1e0e908d0880f15c2f483001c18e98922970a626f67\""
   },
   "danielgerlag/air-traffic": {
     "stars": 3,
-    "etag": "W/\"0f52fa0defcd599fa432efc016bcca130fd75b0c794778b82b1fc68e24c2b449\""
+    "etag": "W/\"26489447088ab5042aff98f9d44c83fda5c7901f3b6a3d3e2c06d49882736efc\""
   },
   "danko167/narrative-loader": {
     "stars": 0,
-    "etag": "W/\"4ce86fc7673702467b4211f5bfc0a5aa4aec9ea623dbbdc44cb316d2484498e4\""
+    "etag": "W/\"e5f98cf998051025836f91aecebd40ee157900c7c00b1e66a9c978221c9f6af3\""
   },
   "DanWahlin/agent-arcade": {
     "stars": 19,
-    "etag": "W/\"c631a4cbf9e2a484da5c51c2aed5a7379764f54af3b42af4c7508dd228bd2b69\""
+    "etag": "W/\"e4d5f71b3f2261686ef84711ed3d93c84d2f257d0d2a7a6b32e8cc06ebec889d\""
   },
   "davetashner/stringer": {
-    "stars": 62,
-    "etag": "W/\"b2b1ca991bdd60c75505e44fef853d0e654a637cd3e26107e45cf22b38eaebbf\""
+    "stars": 63,
+    "etag": "W/\"86449b5057ec074b389c3b16a88ec452a943cd080307d2a0e429800b32187574\""
   },
   "davidcorbin/DCMiniBrowser": {
     "stars": 0,
-    "etag": "W/\"1f566d8e3d8c03e37de95c9e2cac148319d7c4680fab3ec7c64bb5e52e2317da\""
+    "etag": "W/\"11b04ea362370eadb44ce3a1f528b3cc7b959c55bc162a415e8837aa7e11c9a1\""
   },
   "davidfowl/tally": {
     "stars": 1174,
-    "etag": "W/\"c1c5ccd89b0873fbd09f7b66cfac1f035f15f77d78b9fd341044f063b18896c5\""
+    "etag": "W/\"8dfd006314eece9251a5ffa998ae0759c265bcbce1cd3ffb276ebafae66391ea\""
   },
   "davidrrowley/MirrorMe": {
     "stars": 1,
-    "etag": "W/\"0cbb8f3f598bd4e83e01f6aa7e7d5788c54ec26f31013539ec2753743ec3f85f\""
+    "etag": "W/\"4373694d1bd6ab01450a57b2554f8df8afcc69356c4399db4a514cb7d1ae5816\""
   },
   "dbry23/batch-diffusion": {
     "stars": 1,
-    "etag": "W/\"73daec3c46d7e9cf581daffac7042a7d73a8f252ada2c62e7d04fa3508024a43\""
+    "etag": "W/\"3a1280a8bdde45bc1babd909ebf5a8e09bdc9b86fec6759994cb2c13ebf5068b\""
   },
   "dbry23/cull-diffusion": {
     "stars": 0,
-    "etag": "W/\"02a18416088ad82ea3c558468a1618fd2c7443ed3930c1750e07600aa1a3b076\""
+    "etag": "W/\"76cb1b29cf04c5dcbc82229a3818b0cc6667e05606e74ccbdda1ffc77bbce28e\""
   },
   "debmis/TimeGuard": {
     "stars": 11,
-    "etag": "W/\"1e1258ded849f59681ee1a7115b2ad7af194c389435979006c752985e16801eb\""
+    "etag": "W/\"c9b44abeafb87562097edc67caa32717180823065d4a8a66e8163bb2fdfa96ab\""
   },
   "deckio-art/deck-engine": {
     "stars": 30,
-    "etag": "W/\"76c880a3c0e4195db25b0d23381c158a438cc2b55e617c05f7818d3251a8a7a9\""
+    "etag": "W/\"ff71f863f372962830cd49f6921e14826c9bd2d2c8475044208b1de709dd830a\""
   },
   "Deepak-coder80/dockersec": {
     "stars": 0,
-    "etag": "W/\"78c38de2888aeccb4886a773561487e5d782698ad18b2b169c9a471275b73f60\""
+    "etag": "W/\"0bfb61f91c0b41ed49615aa83ead1117fdce0e8b7aa9235d62fd2e354bf0c87d\""
   },
   "demi-valerith/gsc-opportunity-analyzer": {
     "stars": 0,
-    "etag": "W/\"d2499e2eb488ce10baeaa626ecc23efce265bc539c629a155d47e8400135121e\""
+    "etag": "W/\"eaa272a89c77659c14fb556d9dc552fdb3732b5ec83325bdd1cfdf8e802c00fb\""
   },
   "demi-valerith/yard-material-calculator": {
     "stars": 0,
-    "etag": "W/\"4db79b1688e2742a93fb3f1c7e7d9f135b43a292fd8b79d67352177622af931d\""
+    "etag": "W/\"6a6f80e1a3eb7a85d99d4caeab0c87efbb238a45a212c05ce4ad153c6b19b65a\""
   },
   "derektupper/poke-me": {
     "stars": 1,
-    "etag": "W/\"56e694d6173f4654de6249fe27d66e5d19f6ae24dcfbeb7d7527893dd908c223\""
+    "etag": "W/\"916e33dc35f9f8d53d079c3e364dcd8dcb74b131c015da64d375ae2e64ef5473\""
   },
   "devcastech/beautiful-image": {
     "stars": 0,
-    "etag": "W/\"5149759c95b893b79954ddab26c8eb0069a38f45a018a34bf343c25eae806905\""
+    "etag": "W/\"d97a902ea1ac81192242c0451deb98cacf0b82aa5e0656f61d8b99108992dcff\""
   },
   "devingoble/TimeZoneZone": {
     "stars": 2,
-    "etag": "W/\"74f5473de642ed500440e720d7039167a0da50b5c8284cc9cdf4d2874ef7e891\""
+    "etag": "W/\"639d4ed9722572861b814e6cb52fa446b471a2d666af49698e53073b06f965e2\""
   },
   "dfosco/backlite": {
     "stars": 2,
-    "etag": "W/\"540cb22d3c2313f34254f2cddf91a3710456d6f74188562e874cb05d1da9b3b4\""
+    "etag": "W/\"730baf45a1a9388c7b573df17dc09689e35bdda2ece910a6c05f243d04addcaa\""
   },
   "diegogarber/queryminder": {
     "stars": 1,
-    "etag": "W/\"29fb4a3e3458dd1999fbe7165856e14cd6e3e48ed9be43aa2714ab4ad465563d\""
+    "etag": "W/\"9cff70d4cf79c2023a6421ef29635cbafa778a9355886c1a0ca3d3742ada29cb\""
   },
   "divyamrastogi/redactly": {
     "stars": 0,
-    "etag": "W/\"dd642b9aa8c8cc9120bb098c4ecfc751e0fba5458951602bf1c2cfc3bec3cd16\""
+    "etag": "W/\"67ebc7cf6d103cb04c61a00720155acb59242e1920bac886692908ba4b0a0290\""
   },
   "dohsky/CopyToClipboard": {
     "stars": 0,
-    "etag": "W/\"eecebc2bd012827c8a91e7cc7fbda644a172b98cd1290f9cc3ee6c3e1ec5fcf9\""
+    "etag": "W/\"cc9221625d8700e448b11a49c9a3e8011d2c14490dae4c9a4da5f4db8920fd27\""
   },
   "DomainLang/DomainLang": {
     "stars": 16,
-    "etag": "W/\"2b730c29e58e65885a4b6658b170ddaf5911f5d50169561767359b8dbab49ed5\""
+    "etag": "W/\"be30a85342d41f1f5758fd89aed5ddda0a553e8fdf4fd3bd8aa81b43802d035f\""
   },
   "dorlugasigal/annotator": {
     "stars": 23,
-    "etag": "W/\"90570468caceefb78b3363398e7956af41f6a13a6428aa34304bea73edc20d94\""
+    "etag": "W/\"a83ca0eb30b3a461c6cf87a2b192baad1bdc3c1c494c2f1ab0672d1dc6164ec0\""
   },
   "dorlugasigal/TermBeam": {
     "stars": 44,
-    "etag": "W/\"45f6b4b79d99bb5661c169fa31aa47e348e37149c6cd62e8750ab96b38cc0c64\""
+    "etag": "W/\"2e6e71e67e41c08a8e53088367c8155e6dea61194e7f25590ea91f6b90b63ba1\""
+  },
+  "Dot1226/iap-break-even": {
+    "stars": 5,
+    "etag": "W/\"ccd135e3f8ec0b6a220df685a001303d46b101a49fd6a1e9c1a17e84d8550765\""
   },
   "dotnetemmanuel/StickyScroll": {
     "stars": 1,
-    "etag": "W/\"3fe26815b09b9ba917a8ec37f255ec625f017583edba2aa5d46481976e3ea606\""
+    "etag": "W/\"416e10c4a9bbac72ba8b3c2ac32719fb7755c6046fbe3f0437659b2a44b83c59\""
   },
   "dpluscec/pdf2png": {
     "stars": 1,
-    "etag": "W/\"d6f6c1eef417cb54a1689edea178b371135c9fcc5b2971cc34d8f1c4ba79425e\""
+    "etag": "W/\"31c793442c9ef392892b52ea31b404a6875fd6eddb4c91a2e17a8d2cc743e937\""
   },
   "dracan/timeblock-app": {
     "stars": 1,
-    "etag": "W/\"b825671223fc6a4b0a5e1e8d586ec9df32106f36ac1af7341f0f589f6dd167e6\""
+    "etag": "W/\"0c7d7822fc17ad5a26e429d611474805c2484d2b6d4bd53e4f280fb88924e4a8\""
   },
   "dracan/tomato": {
     "stars": 11,
-    "etag": "W/\"18f11e561ca6cae7680e976c1ff538942b241569ac4fab78354f5eddffc7de0e\""
+    "etag": "W/\"743f6918bfbdd72144abd56744d7100a252181375905ed6bf801327b31782b91\""
   },
   "dubrie/Windchime": {
     "stars": 1,
-    "etag": "W/\"cff136055449949e9bac03d84e99b962640c6f83d21126ae2c2de321fbd5680a\""
+    "etag": "W/\"f446fa7968d2b95068f6b6ab29211f57a9b0547d235bfd5c7c465a2ffafaf6aa\""
   },
   "E-G-C/expand": {
     "stars": 0,
-    "etag": "W/\"88cabae30e2fe9bddeedf33c8d5a11d6f19d4fe112d197a83b84b052c4ee8942\""
+    "etag": "W/\"1f575fdc4031ed59bcbcb48e4a749bf93b8b5c3ada8ac61df8904fe232d3d5c5\""
   },
   "edandersen/teams-meeting-scribe": {
     "stars": 28,
-    "etag": "W/\"495bcc64fd23a660bbe3ef309f1df9441efc74eaecf62dd38dcf89795330cf1d\""
+    "etag": "W/\"da24e0e51924beabe4389fab716c8e746be54ea41a953ea56f6bdb3784725878\""
   },
   "edilec/sitemap-cohort-auditor": {
     "stars": 0,
-    "etag": "W/\"389efa8392d3d776b39a4779192021f379a9d8b683c6b3e4ad7c84fc46708c26\""
+    "etag": "W/\"a8ba133c068925ddd077a380016318e02f4437c3d2dc2402bfafa4d6df14f65b\""
   },
   "edilec/web-performance-budget-gate": {
     "stars": 0,
-    "etag": "W/\"8ec8cd2107131e2c9e356bfe1ba44695900f866f8f610bf9ae21aa2ab72fbfe3\""
+    "etag": "W/\"18394832ec5a8ee3ea98abe4b39fdff1eabbfe76952b84258363511819f05ca8\""
   },
   "elbruno/ElBruno.OllamaMonitor": {
     "stars": 14,
-    "etag": "W/\"1fda8e6d8b207e4924f6bb933a19d7e84437eca348b293174d95129e8db21e43\""
+    "etag": "W/\"b175a1027675a8564160a41e70572ba36b37cf45b9a8fc852986ae055a708b9c\""
   },
   "Elpulgo/azdo": {
     "stars": 58,
-    "etag": "W/\"f5e1ac0991bdf31743f6aff040d916253f1e9897c1dd8da2aa1eaa945cc44987\""
+    "etag": "W/\"3e31cceae2f83aeaadba1e96e21c6413ff9c3ac6a3f81c6609f16889a36826b2\""
   },
   "elysium-studio/Infinity": {
     "stars": 3,
@@ -633,1031 +649,1063 @@
   },
   "EmElkan/sunshine": {
     "stars": 0,
-    "etag": "W/\"3ebf76b1e42185239eedeedd774dbbe834f0f87855b9d9067d4d8a2a04344746\""
+    "etag": "W/\"ca97b7a986748107ca5ffbe6caedf805ad473b9af904cacc4afdb98c54c4c202\""
   },
   "emiliopalmerini/podscribe": {
     "stars": 5,
-    "etag": "W/\"357a26da3d737bb11b7baf3584a28d4b499c042351ab2b0f0ab356e8605ec9b5\""
+    "etag": "W/\"145fb8f0a59efb45596d0476212aa50ab111948a2b3f533697e32e861807e26d\""
   },
   "emiliopalmerini/rabbithole": {
     "stars": 3,
-    "etag": "W/\"58f316d119d41b2682370be0ce37dfc6ca0ac2831abef144ccad39840607f89c\""
+    "etag": "W/\"0ca24f0481e57448e81ccd5742f7fe76a534beae208d9967cf1a68190ce352fe\""
   },
   "Emrullah007/markdown-editor": {
     "stars": 2,
-    "etag": "W/\"81087af161c8eb1ec439fdc608dbba3ade40e845c8d4d5ebcbde323aef0765c7\""
+    "etag": "W/\"0d23a86c24ecf7da78a01229e46390bf10d8900f9c0d93d4f5c11f7ea19ac962\""
   },
   "enigmanet/learnwithnico": {
     "stars": 1,
-    "etag": "W/\"27b78430ee0038ea450d7177a7f0621e84741f709c29393e43d8da7937241f44\""
+    "etag": "W/\"8e44688a9e936bcdb07dd43004b44e33ce43d68aee4a6afe0eb42156610df0d9\""
   },
   "ericchansen/copilot-setup": {
     "stars": 6,
-    "etag": "W/\"61f8c5b830a36af309f1c536ac03fdc890be4be3c57f9100bba7b550ed8cb9bf\""
+    "etag": "W/\"56d416cec34193cdebfcaa54173c0ec4e26dd56c48667f844e92f2b6e038fe77\""
   },
   "ericchansen/PSCommandHelper": {
     "stars": 2,
-    "etag": "W/\"40185f650c2551837bf9064057ad055fdc97ec68a9e52ad026e95af7fc39be2a\""
+    "etag": "W/\"2fd307fdced58fc89e39b22ca364bcd0bd555ad896d694a99f282acf12e79d18\""
   },
   "ericfortis/final-cut-pro-scene-detect": {
     "stars": 10,
-    "etag": "W/\"523d8d41e2e05fd615526913789f41f62f1514938085f0245210354126faf6df\""
+    "etag": "W/\"6e002e24c91fa3d337a3f024b690249370fc16fcbe1ddca7fb271f14fad79f85\""
   },
   "ericfortis/lissajous": {
     "stars": 7,
-    "etag": "W/\"5f017b7410a065c30e745b891536fc51ec20df136c43bb55d8e6c767a0622002\""
+    "etag": "W/\"a6eae99e52a1ff50db207c6f1732532209725cc05e5802ca68ac49fb16c2decc\""
   },
   "ericfortis/tabular-eye": {
     "stars": 1,
-    "etag": "W/\"cbe30692048f13f99c3c684316bdbe7ed3a7c1337ffcb3ec897cf22c30879a4d\""
+    "etag": "W/\"eef1645895066143c4a8e349d9f666b12325d3f06504abc917b0ba8b397f18b5\""
   },
   "EslaMx7/ai-trailers": {
     "stars": 21,
-    "etag": "W/\"649b7b55b173b139706e89f2e20514e280d5803f42c8e815d3bc69f4da2e7e65\""
+    "etag": "W/\"828c554a9bdda2b60b93933234155f566c1f69ae998c01ddd872484bd9cc4dd9\""
   },
   "estruyf/bingscape-tauri": {
     "stars": 0,
-    "etag": "W/\"7bf68b8ab44e51b32107b95c94df3f5bfba8485914a5a37f6839f13b63f952be\""
+    "etag": "W/\"2d225c13d410305ff81e0976c5f427336076b12e20d087e73c853040e1f8eac3\""
   },
   "estruyf/FrameFit": {
     "stars": 3,
-    "etag": "W/\"19ba147994820961eb40f0429653ad593f4878ebfcf5af05e0032102c8a0b261\""
+    "etag": "W/\"a4351f574b3505af18e46ea4d4598076c8af3b440a5eb9267bbc928d45e6dd10\""
   },
   "estruyf/ghostwriter-app": {
     "stars": 16,
-    "etag": "W/\"5ec80ed5c215a2749d445da82ed21fc75106253f9d18225d53c6b0488dde345e\""
+    "etag": "W/\"61172c1d80d281713b0c72badd8fd7fa507dd4606894fe7c308a87ced56f8138\""
   },
   "estruyf/github-copilot-usage-tauri": {
     "stars": 14,
-    "etag": "W/\"3c6f2c95f1e9611ab6688cbe50d5cb7571a83651d8a983061f2c492e7eea45b3\""
+    "etag": "W/\"31530fef938fdec3787868faba8b51fd840599762c8b9f04415419668310d8e6\""
   },
   "estruyf/SpeedReadNotch": {
     "stars": 5,
-    "etag": "W/\"3f41f840e6ebba58b98239c721fab54413e8ab816c4875463916015e42dd4794\""
+    "etag": "W/\"e0061ac70d87e983bcf01550cb7ee5fb3a5e52594ad3c8b967fd971bc07fe263\""
   },
   "estruyf/VoiceSnippets": {
     "stars": 12,
-    "etag": "W/\"59cea1ccb98963df3050e8b240b2444a816af74865591a6688a836d090fb634b\""
+    "etag": "W/\"500b8c09d1c66e60e894677c38639d41129b518014fd64b224591ace68904c81\""
   },
   "exh555/PSRPM": {
     "stars": 0,
-    "etag": "W/\"a4b53e64c5c6aa0ffcb83c34f0b27a80677b382029043313ce6488d0d51a0723\""
+    "etag": "W/\"3b2c63df1285834e39718e47030f6f17dd89a953970504e2aca39410a0b0cb3a\""
   },
   "f/textream": {
-    "stars": 4555,
-    "etag": "W/\"0dc498013d8e31f1878bf3272baf145323ca4ec3abdf789342e27b9fc31dff5c\""
+    "stars": 4569,
+    "etag": "W/\"1ba7e0a21bc2b91db1f8b71ed3bfc32d083519a7786c52f05d26a437657e742b\""
   },
   "famda/semantics": {
     "stars": 2,
-    "etag": "W/\"e2faa5423f7d887b63fe06b5e7ab103c658bb5095e7d9bfb6de01e410d9d30ba\""
+    "etag": "W/\"3b280f9384a9e2f9ff04fcffd907ed2448372612e54099359249b0b3e6f44159\""
   },
   "fdsimoes-git/asset-management": {
     "stars": 2,
-    "etag": "W/\"b5249f7789aa36715b3b2504ba2b3835c287375f7835b143e84413b1f54a54bc\""
+    "etag": "W/\"03996224182d20a9ba9513ab02bea6246d24ea154c2bf2570d1e28cd1bc90c8e\""
   },
   "feoh/plexbar": {
     "stars": 1,
-    "etag": "W/\"70f65ff44e680a7f5105b85da886779d00410d6f3726ce0a1c8d363f87ae23b1\""
+    "etag": "W/\"cb2f2c295e4cee80dcc03bcedd87629d922ec643310d49b47269f320db46544d\""
   },
   "feoh/yourgroovetube": {
     "stars": 3,
-    "etag": "W/\"0db70e772a2c54086dd1c9c0b35a0a261e338a42355fa5a0a76dcbb724259f21\""
+    "etag": "W/\"df2f54defe07b416d11628f092eeb75827f35270d59a89abe9260d95c30e774e\""
   },
   "fffaraz/dupdig": {
     "stars": 2,
-    "etag": "W/\"43d6a4bfdfecbc26be34f9e7e8c729e4b9d40bda1cea6747667c5224242adfde\""
+    "etag": "W/\"b77667a968e1789f211c41128af1a4ebb01f44f26819fc68a60752cc7c8da123\""
   },
   "fiddyschmitt/File-Tunnel": {
-    "stars": 1136,
-    "etag": "W/\"c8b8e6d1fecfc51ca0287304e22fa74a844262f1e3350c3dd7f3af970f671af0\""
+    "stars": 1137,
+    "etag": "W/\"66893d88f832cc4c47cabe3edb2ac25a42ff27f0c81003672e1ee6a0220c5f53\""
   },
   "fiddyschmitt/SimpleKVM": {
     "stars": 864,
-    "etag": "W/\"b3db25c738b3b13192d93627fba4f92873f8a05d6d31e4442304a60750e9fb0c\""
+    "etag": "W/\"600c15c3e1aaaaa3664e7ab9ac267919a797b0b666df40242b3f46d3f653793f\""
   },
   "filipmares/tab-control": {
     "stars": 0,
-    "etag": "W/\"f2bafc3d1c51ded02836d27bd7402573103141e54853c34c03e8448e769cad05\""
+    "etag": "W/\"da0384636b4502f2314854e696ed385859469fab48ebde5a52a906b39070a861\""
   },
   "FlyingBlueMonkey/stumper": {
     "stars": 1,
-    "etag": "W/\"b425914bf197176a76636550975af1f02d91c3b6cb98448714f96964f40d0245\""
+    "etag": "W/\"3ae9579892968b4ad999222c152e62500cd92b9e63c7aa89dc2fafb0851838bb\""
   },
   "foklepoint/court-rules-mcp": {
     "stars": 6,
-    "etag": "W/\"ef04d843515106ced44a827bb4f0584a99f25f3f1a8603180967785d091058e7\""
+    "etag": "W/\"f9eb892301a1f8f7d7c297c09cd4eddb5b59e479731f6d27b309533b13fdfcc9\""
   },
   "franzsilva/PortBuster": {
     "stars": 2,
-    "etag": "W/\"f06a2a92ea596fe779f75a0bcf0026a42825c797bc0532a342f4e545d13ed64d\""
+    "etag": "W/\"cb3e5aa37542f43e26b4636fa77547e92a7a49298e0d6c9b1497d46b909cd003\""
   },
   "fsuskate/claude-code-booster": {
     "stars": 0,
-    "etag": "W/\"69f8d5369e6fd1f84fc3e5dcddbcf63187af1288f233df51ae59c53415bc17a4\""
+    "etag": "W/\"af3c530618106ac4252c937ecbab0b2c03a1f69172b210ba9aaaa1ad52a6583c\""
   },
   "furic/board-game-slack-reminder": {
     "stars": 1,
-    "etag": "W/\"670693814ce3c19c1cd967865f04323feeb5b6625b8546282cf7e1cd0b28c679\""
+    "etag": "W/\"69c5ddbabe5d229514c66001880697597e37d55d307422bc69634d9c19b88ce4\""
   },
   "furic/richfolio": {
     "stars": 15,
-    "etag": "W/\"3188a571d5d64bbcb594bdb9492a911f5da2a3ef980d2d9bcbd66f2b742761d7\""
+    "etag": "W/\"05ea26d0b18009d07fbdaa47c485e71bb439222fb7596c78e2b46b2b203fc2ee\""
   },
   "gab1717/Diaroo": {
     "stars": 3,
-    "etag": "W/\"90fd506390136b55f9f2f79359e0b27d7ce39cffb47546a04b6266e7b4739ae7\""
+    "etag": "W/\"51b82bf8fd47d3a5ff5464c829b930fd029f698bc374eb8c8000cde6919c504a\""
   },
   "GabrieleCastellani/as-audio-switcher": {
     "stars": 2,
-    "etag": "W/\"d73e70a03086107d357feb129b426ff7c1da1ced2e426136e6e5e3d4d1112d31\""
+    "etag": "W/\"3c6aa4267b5fc2f018fdc0f2b8ef05376197e7a36482d51d6404be88d4c924de\""
   },
   "gavc/clldp": {
     "stars": 5,
-    "etag": "W/\"3b13ab96a42f333ece5925be795fa558bc501bf97a55f4a9cf7c7499007f7eae\""
+    "etag": "W/\"60a9bc9ea7f37c98042b48d9ac3fd5faa6937679dd733ee3eaed8b32bb158421\""
   },
   "gcl-team/CLB": {
     "stars": 0,
-    "etag": "W/\"bfbc2752b66a9617cb8a7b07dcfc2e0ef8456b5d2b601f55368c1e73135ecf50\""
+    "etag": "W/\"d052f7864c31b437ed962ebcfacb41698a8882a661b8e261257e8178eca80ba4\""
   },
   "Geert/pexel-wallpaper": {
     "stars": 1,
-    "etag": "W/\"16a0f12ef91a0fd916675ec7d85e3cc6451446b1f3d1ff376bf4f21cbd38ecb1\""
+    "etag": "W/\"467afe57cc50ba9d775d8540c781bb07cc868ad0420a732008dccd8df6914862\""
   },
   "GennaroRiccio/my-todo": {
     "stars": 1,
-    "etag": "W/\"e6c373e662aee4e74206e5794d14c3c24f33c08b54aad9893205cf476bf2474b\""
+    "etag": "W/\"3c3c4be4c31b19f43e53c5ebe25003c95937b8470559f45fb3e99512d79d94c5\""
   },
   "GennaroRiccio/myradio": {
     "stars": 2,
-    "etag": "W/\"951ce7e0f7f134fd3cbb4fc65f1e5da75a5778a52579c2fc10aa9d5d276bf096\""
+    "etag": "W/\"a185c851900c1e74d949c83b5a4a988d48933dfa93209dfd7030e5f873d5fc73\""
   },
   "GennaroRiccio/netscaffold-tui": {
     "stars": 2,
-    "etag": "W/\"e67adb921034c3da1f1fb6dc33463a363527ec6ae53af0aa88053fa23988bb49\""
+    "etag": "W/\"27a70ff9267dc7d12bcca0d2a32a7b1c3165812ff4e85723f9e778aec845f4ca\""
   },
   "GenR8ive/VizuLLM": {
     "stars": 12,
-    "etag": "W/\"bae876806494478578f8aa9133c81e2357d3cfd0cbbedb81436936369620e666\""
+    "etag": "W/\"34308abe1ed1b351ba8bcf083b55f8c40160d3a0e945da72766c650d5fa9c8cf\""
   },
   "gerbermarco/github-copilot-usage-display": {
     "stars": 9,
-    "etag": "W/\"1d5095d6aba5a91e4baa2121f5bb87b02fef6676d8a4b6c31f34ce471f53ebc0\""
+    "etag": "W/\"0950f87fc69dbf1c1706c74ffd38e57fed354c9172856cc17617f44b87304c32\""
   },
   "ghost1372/DevWinUI": {
     "stars": 352,
-    "etag": "W/\"12a8c1355e4720008657761bba34c4af5c879b9bf46341d167a9b51f5dc35891\""
+    "etag": "W/\"41e66628cd16f79799eab9206d054bac06f39c0faefcd83f2b20ed588e1a641a\""
   },
   "gioleppe/SpixelaTUIr": {
     "stars": 21,
-    "etag": "W/\"2af9493a4fa7e0b734316d3281737a960f99dcdc44e9c6950ae9092b62043669\""
+    "etag": "W/\"c84c98ddaf7711e531c7adeab42d1b7a5c5dea357f0ccf241916f811f1187bad\""
   },
   "giorgobiani/molehill": {
     "stars": 2,
-    "etag": "W/\"c7344e1e45d5a11ac92fed193376c71a32ff631f4607274f5b46dd292f52254d\""
+    "etag": "W/\"f63b537c69f327e06495c013e0fe1ecb7c1b790eeff7cec07b605dbb1607fef8\""
   },
   "GithubPhobos/Echo": {
-    "stars": 30,
-    "etag": "W/\"d12c6e1e5513c1f557f59887504362e1ea889f6ac537fa0bbc5a12777dbed678\""
+    "stars": 31,
+    "etag": "W/\"f27ae45f2eb7c0042589dfc137c1f8f59abf9a1946b9765a03b8255395724395\""
   },
   "gkorobkov/cli-helpers": {
     "stars": 3,
-    "etag": "W/\"44ee774df542540e45d060b5114106dd1e79d1f406b707592c718b149b89dd57\""
+    "etag": "W/\"f17cd5b0c0c4390dff3ce5d0c4a44e2afcf6a211ff0aff1ff4202ba3f0fafc69\""
   },
   "glzbcrt/clean-pdf": {
     "stars": 1,
-    "etag": "W/\"ea18d27fd2d22718129e8be5a2d6c053f24cf20d632bfa302125a6b00249ad84\""
+    "etag": "W/\"475718a5939b002a602597debab9d07880c79b61f1f5246f1688ba0e3aee6568\""
   },
   "glzbcrt/tensor-scope": {
     "stars": 1,
-    "etag": "W/\"0f7409ea10068b8a544c72b36d79aebdc0cb9a806a5a3998f7da9300ae4c83e2\""
+    "etag": "W/\"5fc17121ad214dbf696026d2a1d2bfd9d241d42b739c53e0fd8d1db349f8d96f\""
   },
   "gocheski/remote-controller": {
     "stars": 2,
-    "etag": "W/\"d15fce48cda9b849cff233aed0ae6d22ed4bd02549d6ff054ab735fc5336e133\""
+    "etag": "W/\"da75ec938849e0d3372a0de202bba7010ce7fb6a718631ab996fc04cc2644b86\""
   },
   "goxia/TouchFuture": {
     "stars": 0,
-    "etag": "W/\"0373e634ddbbe1ce946839d90266a34633c16c66faa5e85566a9549a074456d3\""
+    "etag": "W/\"543d024b6498d8bed771343b9aa4b6b149e72461add0a49870da1d127434f40f\""
   },
   "gregorypilar/lazywslcontainer": {
     "stars": 0,
-    "etag": "W/\"25311c117ddde904702a4ae43c5f51b792f514fb8e96954cbd197154af38af67\""
+    "etag": "W/\"3d668ae2726d427d5e6850921d63c74fcbce903c3c5c630cd401fa5e38a3dac4\""
   },
   "GuckGuckHQ/GuckGuck_Windows": {
     "stars": 0,
-    "etag": "W/\"de1d1d70f6be4279d87f2daa013a208037bc69968f231eef2047af9d6e9aabcb\""
+    "etag": "W/\"1504d4baf118c0b61c78bb9fe284c218f5ec74589c1ec58c0a3ae6fb7f93bef0\""
   },
   "harder/gh-skillview": {
     "stars": 1,
-    "etag": "W/\"44dfce839f02df062189cdd707784f9cc6e70cebb948ed4f4aeaf3590bf2db8d\""
+    "etag": "W/\"4eef604a5253d66800b161e0736a99dc4cbc6311ae22492faa8471baacd9660f\""
   },
   "harder/wingetscout": {
     "stars": 1,
-    "etag": "W/\"a54828910e8a08a6082e8c854e38c58a71fcdc7ca1800b45cb0c6db087dde427\""
+    "etag": "W/\"dbe09cb3849dd1c47419690650ae3c3428361e7edf6424bd542f292c3e3896a5\""
   },
   "harrykimpel/WhatTheHack-TriviaChallenge": {
     "stars": 0,
-    "etag": "W/\"f1f4ea7e0b267475e6403794516eb023946c8e8b98f72689f94bf6ba180fdd45\""
+    "etag": "W/\"da255e7d7c05a26820b9afd5431c5d9f8549806b4599b6bc6fe021dcf68caadb\""
   },
   "hectorarem/claude_widget_win": {
     "stars": 6,
-    "etag": "W/\"cb471cfbeed19cc0ea4b9c052675b3a3bc7ae63335deec0dee86e2ecee01bd81\""
+    "etag": "W/\"bcb76a6ab5d60e851986dc35372494e60041a9d0da365f8c75b339eb8e77b767\""
   },
   "hel-3d/hel-aqi-widget-win": {
     "stars": 2,
-    "etag": "W/\"b4a4d74842355c9a51bf9626948c70b41fea89f085abe6e6afc5998adefecd86\""
+    "etag": "W/\"7d0038d81e9cd86b33c91347deb4fc7c96e69e5a5d042e17239bed60c22d1fec\""
   },
   "HelpViewer/HelpViewer": {
     "stars": 1,
-    "etag": "W/\"108c68e6622b737bfd1f674516e5f503df73d9aa7024e97e8f439bd93172f1a9\""
+    "etag": "W/\"44f94edb4a0717fa89f9e3cfe44e4a88a762cddbed8f1c113f2e270ba0aa5c60\""
   },
   "HMAKT99/AKF": {
     "stars": 25,
-    "etag": "W/\"8d2ecbfa884d3405c3a3384ba2ef73ad145b893b4271d7f46339a82760a6d219\""
+    "etag": "W/\"926d6a1e98cdcfd88cc59f89e06e6f8673e75d9882ff6a51d00593210031b011\""
   },
   "HMAKT99/UnTouchID": {
-    "stars": 370,
-    "etag": "W/\"5b099f22ecaa4c6f83fd2b776fdf4d2eff912aa9c1648ac60e861041986dacb5\""
+    "stars": 373,
+    "etag": "W/\"9b269315c59e7446a4d3e7d1119f8a68ab23cc9b5864b49e84775dff48b54d8d\""
   },
   "hminaya/devtools": {
     "stars": 6,
-    "etag": "W/\"9477b71b0602a68d8d2ae7ac634e17cd5f180e69e54b5d7b4bc1c997ae56fe36\""
+    "etag": "W/\"fb2a39b0d41efd7de77d2d392f5589ea910e32085bc5ecb610ea9746e7c71053\""
   },
   "homorozeanu/param-diff": {
     "stars": 1,
-    "etag": "W/\"d155b9e7c965b082aadfbbdb0745bc6f2ad7ea5017355c0a8c2a0d40d0bc5388\""
+    "etag": "W/\"c4e96b2dfc0b6d4cab45d0a8125c8f23f65e1fee5e997fa266de462a5296a84c\""
   },
   "Huseyinnurbaki/mocktail": {
     "stars": 278,
-    "etag": "W/\"badc98cc909e2d4db7ea6b6b52b0fe7a342451c33c518bc95fe5c3ac7af34762\""
+    "etag": "W/\"d056f680b54d35ba1333672997a1f1f8240818f3eebb15a79a493e13afa150f6\""
   },
   "hybridmachine/GameOfLife3D.NET": {
     "stars": 1,
-    "etag": "W/\"192bcfea4725f67ee4aeeb86918ad15466c1199329a3c0bdb680194b72522208\""
+    "etag": "W/\"12e3aecac8c45d195f512931913f0eb93f46bb9228f59d36cc959112e3337ca7\""
   },
   "Hypercubed/dice": {
     "stars": 5,
-    "etag": "W/\"90fe0d3235c460a39bbbc66806f47f8d6162ce2943a52417e63fdb1899e6abb5\""
+    "etag": "W/\"47cbcac54d52346c96c1327445e765ec9b4a6c27e7a5f511747baeb466c2374d\""
   },
   "hyunjun12312/steam-market-fee-calculator": {
     "stars": 0,
-    "etag": "W/\"f38eaeb237b617936f6edd9fa1d500d8bf9eda09bf5d9d10a2a31440a9ba870d\""
+    "etag": "W/\"c9fc8c81f85b09ec4c93105e867a41d68c9ad9ec2970cd2f8d2fe407701627ba\""
   },
   "i-am-shodan/DosBoxModemEmulator": {
     "stars": 3,
-    "etag": "W/\"2874aa3e6fb75649ce1046467b50636db252cc9b878e805f71ba6d258bbd36bd\""
+    "etag": "W/\"80f53afd985354967c2b4d70177c19c21a11c57f341cba16fd749bcc8a2f5656\""
   },
   "iainlennox/opensense-widget": {
     "stars": 0,
-    "etag": "W/\"e8a26ac61a8a5e8b80a5178482f6b39a7e1fdab55baf341d2f1ab4e9c3d58d63\""
+    "etag": "W/\"5f9691ffa775a9523130631fdfac5192cc07ff028789f26deb81e8b35a9480fe\""
   },
   "iainlennox/opnsense-widget-mac": {
     "stars": 0,
-    "etag": "W/\"87be78d5188e3cdee116647545b3599d1e118a8edab0182c8e3155ee2b048388\""
+    "etag": "W/\"399a436d40f779e2dba7210619d677838c372cbfbe351c5694cb2babfa53d09c\""
   },
   "iAmBipinPaul/GitWorktreeManager": {
     "stars": 4,
-    "etag": "W/\"c3120f45e0d493bd1a1604dcd1c7253369dc47424e81bd95392a2b9c03e0d280\""
+    "etag": "W/\"3c4be13a01fab8e36acf4563e41445aa432760513f4ec205bb96461a1e28ac67\""
   },
   "iAmBipinPaul/ScreenShift": {
     "stars": 3,
-    "etag": "W/\"646bb440d9370faceea15c9bcd527c587d39c2d6bff765705180b2a5bf73a3d3\""
+    "etag": "W/\"f95c91d75ebb1df76497eccc96368d975b43c512f97485880ba4adffb406efc1\""
   },
   "iamsourabh-in/tf-lens": {
     "stars": 1,
-    "etag": "W/\"72972c09909b046d4db475c09e02c9f137f0ac1e9dac2f3b808428e51a7e2f53\""
+    "etag": "W/\"0b820b29ed7686698a4765db53dc384e5c4974ff37bc09935a46416c6cf7a62e\""
   },
   "IEvangelist/6174": {
     "stars": 0,
-    "etag": "W/\"603ec4df8973c8c7ff915099abfccae7cb7863bc122171d99bfbe1c0303a39a3\""
+    "etag": "W/\"a18f0e20a378b90a95ec5cb1a419557c1bbb3392ffda88d546a83f197347c190\""
   },
   "IEvangelist/profanity-filter": {
     "stars": 35,
-    "etag": "W/\"eda32e921a0a50de4ee95077579b48e1fc45b38cb54cb279c7b5e0628aa31e80\""
+    "etag": "W/\"2c06373fb8bc46700d19d97c0224122b6e85cea1d7f24caca9637f931921a306\""
   },
   "IEvangelist/resource-translator": {
     "stars": 71,
-    "etag": "W/\"c39d96b13d2333707afc66016620bcee0b70383ee69842e76dd926fdb69d816c\""
+    "etag": "W/\"4ac53de29a92748c3e0bf7b72c2254c0a822929dbfd16349575bf53b45d81b93\""
   },
   "ilee38/hacker-news-reader": {
     "stars": 1,
-    "etag": "W/\"6334bf5c9318ddb33aefeeec963292e042dba0121485daa18bd148176903c8e8\""
+    "etag": "W/\"eeaae660e2560d91122cc50ee12e27caf66af822cd0750166f7dd0e37ae34030\""
   },
   "irarainey/beeching": {
     "stars": 7,
-    "etag": "W/\"62aa66c07d8e6309f946096785e8392db3ac366660f5002d3f36d2888dd96515\""
+    "etag": "W/\"3832039de95bf65bb0f5c7b9450f9c02a8085c35899d7a533559dcd42dce3349\""
   },
   "isaacrlevin/TranscriptGenerator": {
     "stars": 5,
-    "etag": "W/\"e338466355297b9d21fc758674e0eb4be758390a30cac5588fe653815047d421\""
+    "etag": "W/\"0bcf95ae5c20950e6c3e892b162e366a85a30ef7707e9f7e132005326404b780\""
   },
   "issinoho/loadbearer": {
     "stars": 0,
-    "etag": "W/\"fe5eed8c8f7fe21e2b07535c0a7e86801e96e082f6f3f08a559049ae7be135bc\""
+    "etag": "W/\"5c4c7d868ce2f94ad6c72c9fbcbca5ed3f3d39c6703db6fa95a973555df193da\""
   },
   "issinoho/tvdinner": {
     "stars": 6,
-    "etag": "W/\"c93bd72d9ec6486db84a6becbbd6566b404cc923351db9d99991cd998ee6f7d2\""
+    "etag": "W/\"14a94e86496dd7fd71132c2c31ed1697a70a0648285a1df43b5664c032cbf6fa\""
   },
   "issinoho/veetee": {
     "stars": 3,
-    "etag": "W/\"f1c358a19a15b3eb4aea7f847bdfbeec6dbdd8a06f79e9b0a7b7e7a0abaf1ca8\""
+    "etag": "W/\"c9f22688c36de80a88763da8b1cd3432f3ca6bd1793d80d544b86036785c2da5\""
   },
   "isureshsubramanian/Sevi": {
-    "stars": 0,
-    "etag": "W/\"1dcdf629c7ebc2fc689a0469b8ede811725a5ab08ae85cf53a13c490803c6944\""
+    "stars": 1,
+    "etag": "W/\"7d4e941d56185188720fa0ff8e7d4169d6c7497098c6ab528add0419e240edae\""
   },
   "isureshsubramanian/Thadam": {
-    "stars": 0,
-    "etag": "W/\"002575047d68d186c2b298a0c774d0e29c709fd6afef7a4c6cca514ff7fe6a6e\""
+    "stars": 1,
+    "etag": "W/\"9a3d43a8f32d86ea6c8b3e5d003047529bbacf00c9d4dd1db74f7d743ee59700\""
   },
   "ivoloshin/schmengen": {
     "stars": 1,
-    "etag": "W/\"2d7bfe2b076aa501ac304853a3383371c8c5eb23b0947b895462535acb0db487\""
+    "etag": "W/\"4b11ecceac6968a058b8dff6484acafaf626bfcb76d67503158a93081617e954\""
   },
   "jakehildreth/Deck": {
     "stars": 27,
-    "etag": "W/\"c1f9da77fd5f0f0357003d7114b7447a3e84b54f3df3482de211378cff2f2b47\""
+    "etag": "W/\"dfe0672ba7eda9450fb2f05b7ccf21830f0ec988b4e5952b475ddb283a4c88de\""
   },
   "jakehildreth/psqr": {
     "stars": 4,
-    "etag": "W/\"8f45e2cd3747d83bde09ef8316984abd25edd843bc36340ffa5f4ae5847c67c6\""
+    "etag": "W/\"220568304d11d740dcef7c2130b81c53ffb277c582c74a896642e0634da2f8b7\""
   },
   "jakehildreth/px2ps": {
     "stars": 4,
-    "etag": "W/\"01d4157c6aaae538dc09f93f4e9bf24199db21523767768d2c64d7143bb58057\""
+    "etag": "W/\"8cd793590035ed56a08edafe9351e91de3615ce4903a768022d58bdfa69f51b7\""
   },
   "jakehildreth/ttf2flf": {
     "stars": 2,
-    "etag": "W/\"74df5d057b55a76ff5fd117e4cbfefb8aa5b782e10e950fbe7c5e106f8335734\""
+    "etag": "W/\"69d7dece9b92d9983ae15f3a02994c1bd8ee2fc26b1fb5dd8e9d79cdf1b37924\""
   },
   "jakespringfield/public-issue-evidence-capsule": {
     "stars": 0,
-    "etag": "W/\"39dfe4cfec1ad86f2fb02e706d30dcebd23fa38a43838c3ce3e88a5850e12ca5\""
+    "etag": "W/\"c6c53c355e182769bfd6025d3050f8941ba900ced5f56f24e892834df2073f8f\""
   },
   "jamcgrath/svelte-component-visualizer": {
     "stars": 2,
-    "etag": "W/\"898163d223694548ae69b339d5f4e8d1c8cf6811229411d88f8db88912532b4f\""
+    "etag": "W/\"5cf9c475d80c0eb7857b5109007ce8af7004e70862fc25ebb0e92685458425b0\""
   },
   "jamesmontemagno/app-fire-calculator": {
     "stars": 48,
-    "etag": "W/\"617f74d49447665c120500c07eacf090e3e2ddaeed8df72cef14bcf874bdf67f\""
+    "etag": "W/\"f06678b08baf34bf25edbedf6d1a55029a2957971d0e42ab06d0036055d5a8b7\""
+  },
+  "jamesmontemagno/app-trimly": {
+    "stars": 8,
+    "etag": "W/\"13529b75dd61d8e4fcef878dbde351b3db1cf1cb6c501a96dcc93020a88e8d87\""
   },
   "jamesmontemagno/bananify": {
     "stars": 9,
-    "etag": "W/\"873865622d1c45c22fa1e147c580c75b77ef37adee87bea03cb1bf80d5713a22\""
+    "etag": "W/\"abca1569ca93b8e4b844a18b5dac2d9baec1f3f320a192eeddf41bfdb92a6621\""
   },
   "jamesmontemagno/bingo-o-matic": {
     "stars": 14,
-    "etag": "W/\"51ea469d9bd3e80be608ef8787647114ef452ea00931db2cbd221b5797a67eda\""
+    "etag": "W/\"053bd54498426d5cd0d06bb20cc8e8386febe451a64be45785e0ed190d95330b\""
   },
   "jamesmontemagno/blazor-scorekeeper": {
     "stars": 9,
-    "etag": "W/\"b1dde1a27e5317ae483fb6590495321978e48940535722cfe379df042ed48ee8\""
+    "etag": "W/\"739003b2d5a38201166c78ee7d805800d90f9ed24e562b9c62eaa533b22f8a99\""
   },
   "jamesmontemagno/captionstack": {
     "stars": 3,
-    "etag": "W/\"7583cd58d6d858160ba1f3c9accd7448e24e3c7dcb54b21a9f61eecbe1433e9e\""
+    "etag": "W/\"3680e0a3f00fedb25f36390b3f836d45d4b6eae83390795158580081589e22bf\""
   },
   "jamesmontemagno/clipboard-next": {
     "stars": 10,
-    "etag": "W/\"7011e3055b7c75f115ebd00fd8d0dd51bf078a57196a98755402dcc8a9b3686f\""
+    "etag": "W/\"f9ec37bb34f7e1e57f6f26e3d0e14cf86ce7ebfe4439a32e5a777268f2d43bea\""
   },
   "jamesmontemagno/github-flashback": {
-    "stars": 7,
-    "etag": "W/\"e8262e22ce3384099f8c9eedd7a72ad72f09b38beff0ceff06205bd1fff77078\""
+    "stars": 9,
+    "etag": "W/\"63895cb5e5872f3dddc517af3391322cdc72332a628b7482fcf2cd60d30f5820\""
   },
   "jamesmontemagno/mcp-badge-creator": {
     "stars": 20,
-    "etag": "W/\"cce3179f5eb14088e9f20240055188be25118631de7133251ef74fbcb37d1bd3\""
+    "etag": "W/\"fbaf176515fc3d1e6f3964a1d4ccfd920bc734b8d0c019b1318f4f1b367eebaf\""
   },
   "jamesmontemagno/my-file-converter": {
     "stars": 6,
-    "etag": "W/\"25b8a8d6f6d94f742181a721fe74a963fc4ff207d0f52b2846cbf4c2c321716b\""
+    "etag": "W/\"a5496c6444069c51495b8ab1e3c629ae2f9c12ee086a21f89a2b75347be11c58\""
   },
   "jamesmontemagno/my-mermaid-visualizer": {
     "stars": 20,
-    "etag": "W/\"86c1461819da786b49bff225aa22bbedaf8cc7532408e68db4e588cc3c0b861c\""
+    "etag": "W/\"2c674fcdecd7d84aa90cc6eb5b3581717e25b9fd6ffaa5e419ccf52fdb444503\""
+  },
+  "jamesmontemagno/MyStreamTimer": {
+    "stars": 104,
+    "etag": "W/\"a79d78d217c043328a881d03f76cd102c1eb79ea0d20bee090e5c1fd1084198c\""
   },
   "jamesmontemagno/ohmyposh-configurator": {
     "stars": 142,
-    "etag": "W/\"828419ba034eaec4183eb23ef63362c82e87639a2fda6d98a887258cb925c1e9\""
+    "etag": "W/\"c71e42c9f8ea08c22ff853b529654d8831990a800390792dd0bca65e8785d91a\""
   },
   "jamesmontemagno/outrokit": {
     "stars": 26,
-    "etag": "W/\"b55e11c2684a31129ef47918bee0d1978c8d031e9e4c22e3103f987493b4fb7e\""
+    "etag": "W/\"4e645f26b4110403fc7f09c1a7dddce51cd5c256d2d38962acea45d7201e0333\""
+  },
+  "jamesmontemagno/parked-prompts": {
+    "stars": 3,
+    "etag": "W/\"80a6ec35dcfae95e76f4e4c8b0b424dd5c7e63297555f03115519e9f1aec77f5\""
   },
   "jamesmontemagno/pdf-diff": {
     "stars": 93,
-    "etag": "W/\"989e6426513b9a7aef7198584650880140005d1aa99ce5fab87bec0dbcbfa726\""
+    "etag": "W/\"09178717681be67ec066ea93a31394a0ebc07bfbc786585c6859ac4c3fdf2d9a\""
+  },
+  "jamesmontemagno/studio-mixer": {
+    "stars": 5,
+    "etag": "W/\"bb542b53b772b2d76dd31463f69957cadd1333a9f43a86b52007a9f012959e66\""
   },
   "jamesmontemagno/switch-library": {
     "stars": 0,
-    "etag": "W/\"1bb8ed18ad8b66d863c8a18fd9b843fe51da84c751fbf996aab77e569ac6a684\""
+    "etag": "W/\"1c3598b34c4b3200a31231cc7667eae880681cb079afda0fb656ded33194503c\""
+  },
+  "jamesmontemagno/syntax-keyboard": {
+    "stars": 1,
+    "etag": "W/\"e77a1790173d34b00857aa37f93dd16b66b94753901ec347312b31e851c30456\""
   },
   "jamesmontemagno/tiny-clips": {
-    "stars": 154,
-    "etag": "W/\"a48d7212228866ee8af9c783362c981d89eb4bb9c694b807ddbda908d299f2c6\""
+    "stars": 156,
+    "etag": "W/\"2a8ea2bf4a25565a726b866afd4f14529993498c25c02a7b7ef1cfc0245b65cf\""
   },
   "jamesmontemagno/tiny-clips-mac": {
     "stars": 56,
     "etag": "W/\"f20eb9d5a06eb2f7424911cdbafb6c869f1600b4a0dcfc5de62014eccbd70564\""
   },
+  "jamesmontemagno/wheel-of-wisdom": {
+    "stars": 0,
+    "etag": "W/\"33b059291a6dac1174a7343c6ace9c4e36411b4be8a5de3ba0e62f1e369d445e\""
+  },
   "jamiegunn/pongish": {
     "stars": 0,
-    "etag": "W/\"bbb2b974faf0d5f06ec4a1abfb4d7d53671bb7597d087563d53bf94445d46038\""
+    "etag": "W/\"0f6ac463704be58a19009e744010f31d92707241f82e0a9d839006e596e015e3\""
   },
   "jamiegunn/tinytoyboxgames": {
     "stars": 0,
-    "etag": "W/\"689a5c79d635ecdd65c5b40a1ce9a89e47a34fad19cc0f9aa55539e0d456a363\""
+    "etag": "W/\"da7be2bedd8359bb6675f1f1fcc4fdc7acfff5e49854f790fbf18e6391517110\""
   },
   "japperJ/blodtryk": {
     "stars": 0,
-    "etag": "W/\"2d8add49136c38e28fe6ffa1ebc030338d4460b457ed7c0407f781244d73f471\""
+    "etag": "W/\"ecba3e55396062929bb4fa206054347d06caf0e37cda83541d92161e55a82242\""
   },
   "japperJ/eWeLink-CUBE-Dashboard": {
     "stars": 0,
-    "etag": "W/\"98b6fe7d147ff5adf6b4f607542622ed73fb1ea949ea107a804058fd2051894a\""
+    "etag": "W/\"d8ecaa071de736405de235ac9e596debce31c6fdd3337fc4805fd298d7e9138a\""
   },
   "japperJ/EwlinkMCP": {
     "stars": 1,
-    "etag": "W/\"e05fd1c00a76ed9b8878c5d9e099b6da11c8b3310875d943e35b86eabf60af1d\""
+    "etag": "W/\"48b4cbbc275b8abdff91bd366aab070312e1ee8a18e9a92ce9ee4a577290636e\""
   },
   "japperJ/flipper": {
     "stars": 0,
-    "etag": "W/\"1281fb28cac86ce5f35045501104b7163b00f88bfdacdc707c3b5c520777a7b2\""
+    "etag": "W/\"9d8f5a5f56ce867111ab26df20a882d4e10de07026f6d08b404cf3f1d44d7fa9\""
   },
   "japperJ/Github-repo-LLMtest": {
     "stars": 1,
-    "etag": "W/\"8d6766d02f39b837c3c7e2a4efff374c1dd4b328aed03063cc2b69acfed54272\""
+    "etag": "W/\"0a916316e2e9c5b902ff12df0d9853742b4f04c23dbe6eecb0e41247773ee3b3\""
   },
   "japperJ/jobseekerv3": {
     "stars": 0,
-    "etag": "W/\"623aebdf812fcc9c5a81e3136c021e1ed893ecec79961dbf5a2a5e914e87d89e\""
+    "etag": "W/\"70642e4fd381b0529bff9a8659289c585d9a1ea6025b48b81c4589036c0d5744\""
   },
   "japperJ/Screen-setup-saver": {
     "stars": 1,
-    "etag": "W/\"d0237c4c42eba3c6b03a7fbdb9c5b40ed11f58f54b2041a7e3e5bfe06af76f85\""
+    "etag": "W/\"a18dc72f0ef20701db448fff12270936671695abb6aaa4d1aecfc5c9aa68e93a\""
   },
   "japperJ/Wincontainer": {
     "stars": 2,
-    "etag": "W/\"ce5e9eda8b049d16436b69c3e58c3e87e034e300ae8b2304752a0fb08bbf2046\""
+    "etag": "W/\"29e5e287122ff6565b60e50c442d80163af75923dcd70a07dda0e087cfcaaf90\""
   },
   "japperJ/wslc-tui-ms": {
     "stars": 0,
-    "etag": "W/\"e7a1eeb6649f3e61c71489b28348cd25ccb8faf61c1a7d5172eecd2b14bceda1\""
+    "etag": "W/\"c8a203e178952f1707209c35aa393f4edac03f8a5031d9aaa668bfae848c4bc4\""
   },
   "javorszky/envsecrets": {
     "stars": 0,
-    "etag": "W/\"648494dba710ba732e0ffd23310757fc5aac2cc3f55a93c4b77014b4d3591f3f\""
+    "etag": "W/\"a2d223603ff538a4bee62d904357f6efc345c94853a6e5c7a3f64de854d2dd32\""
   },
   "jayt87/reasoning-websearch": {
     "stars": 0,
-    "etag": "W/\"b8facc8ae79f9d035b4a7bbb31031c9629009331283f64629552ea30217016ea\""
+    "etag": "W/\"d5d03d85702e166b766fc1d117cbb163c671f7979426d539bed0c18a99f90cd1\""
   },
   "Jcardif/azimg-cli": {
     "stars": 2,
-    "etag": "W/\"d17d1cf192b238e48f076c89706f1f7108914fb61256b5053a757a6a4e029c9d\""
+    "etag": "W/\"293a96c1ac2a9d12e28ebcabb8f7e9a6f4119b28b0dc4681e7e93afaf33bca52\""
   },
   "jchomarat/img-generator": {
     "stars": 2,
-    "etag": "W/\"dc2d3f98cb2e29b55fcb75d4dd59f0e6e5c5cef6712f5c13d1807a89fb12a953\""
+    "etag": "W/\"20d6c6c0a36b177b6a93717505264bddaa1ba41f687d420a43e85aed8c3ce783\""
   },
   "jcleigh/mac-mic-mute": {
     "stars": 6,
-    "etag": "W/\"916edfbb637c35591f88de172bbb197b8cb68644b7ab94fa3f906213995221db\""
+    "etag": "W/\"b2608ae3368863311bb6bb801069afc36371cb3cd11956122ebceb80c06ce8d2\""
   },
   "jdjuan/myskills": {
     "stars": 1,
-    "etag": "W/\"d7b23ec5deae90c7fdf1d1abc643786dbb6b724f32561bd658e6e0763ac697b8\""
+    "etag": "W/\"044d2cec72f10d43b0e72b9e232acba36403b08358966a7cf27f1c5385f3a78c\""
   },
   "jdjuan/SuperChrome": {
     "stars": 0,
-    "etag": "W/\"af7ee7a952bd93013f1889e3bb30833e934d34fff72091ee971d362ef0c91703\""
+    "etag": "W/\"863c7ad5d2ad4ffd6c6120c2041602bf3b12a394c140d38e5bd1bd2177143229\""
   },
   "jebucaro/dotnet-gitmoji": {
     "stars": 0,
-    "etag": "W/\"8e80dcf2e71af32f1e600e8bcc575a9b745b9f7533ea27c818279b07fa2c7ca1\""
+    "etag": "W/\"477d7a075283800811aff5eda109085099cb7c8cf8e678438313e557f8b09fb4\""
   },
   "jenius-apps/ambie": {
     "stars": 2244,
-    "etag": "W/\"c82082b1f3488758649b13f0a50492adc6fd4b2502476aa888ebf5590bd82505\""
+    "etag": "W/\"9dfa01cc1d736d96620211fef0b4631910649d6bf5c573653b65fd2a49bcdd25\""
   },
   "jgador/roslynkit": {
     "stars": 4,
-    "etag": "W/\"50684bcf8c96be06d3425554ea1a90ba8aa3da362da0076a200ef34e3a355806\""
+    "etag": "W/\"a446ab6c32c7a02d7aafb4d5e0ab5356c5036f0d3a336010f3b8178e2f4bfba9\""
   },
   "jgador/sqloom": {
     "stars": 2,
-    "etag": "W/\"4c24655fdd16e97201979172b244a68082db7428b36abafe713cac84df4ddfed\""
+    "etag": "W/\"9ac37d85dc71fa5229e27c32bafd2005376f7274a0a93a8f02b8e5178f00dd47\""
   },
   "jiankn/zoxide-doctor": {
     "stars": 0,
-    "etag": "W/\"a5de140ccc3657d58bc8d8d43fc219f5c2d7c9dd2ee59ab444f9fe320ea4494e\""
+    "etag": "W/\"85fdd73505892c3b5fc259823ffbee89c2109951e274bbc7fca77fe10d320e1b\""
   },
   "jihoo12/github-town": {
     "stars": 0,
-    "etag": "W/\"75dec3cddd42d56581b446d7026ff19b38bfc07a2fc26ce28b5949413f66722b\""
+    "etag": "W/\"514747ebe7e56ad7778fd42193ba243c4a27cf18bd540cb6cdc67d2eb34278f3\""
   },
   "jinghan23/TransPub": {
     "stars": 3,
-    "etag": "W/\"29f757ebb8c1be4f3dbc4ef6e4c435fd765951a63c9639a5fdbb3bfd4289e43e\""
+    "etag": "W/\"82865ae409dd117d5183ee647202d768f97d54334c8ad814d18c95e9e3cf73d4\""
   },
   "jinghan23/xhs-likes-manager": {
     "stars": 3,
-    "etag": "W/\"1f4aee9877e1b1c432f1b22abdfa8882ef5c15165e059c796937facdd0ec2f4d\""
+    "etag": "W/\"1f8cbf39a65632fdc95a3d6ef713e767958f3d328a826e5c3514b60f176f21ea\""
   },
   "jmelosegui/git-sweep": {
     "stars": 5,
-    "etag": "W/\"cee5d866c219e6237ed1e78f5bea7cde0b76a6818c6757ba1495a2dbbaef74ce\""
+    "etag": "W/\"7de2fdddbd1f136a1effd6db55cd42811d6f704f5b0cb9a1a9862721a2b10f52\""
   },
   "jmelosegui/mosaico": {
     "stars": 17,
-    "etag": "W/\"e6ea14ffdde3fc3ec82469c4be3334e114fe21ed12b41f2e42bdd857dd2c567b\""
+    "etag": "W/\"f886c8ee3ebc7f5677115e6f84d32052361c98a5a6953d639ae52312d6f2f5ca\""
   },
   "joepstevens1/MultiServerSqlExecutor": {
     "stars": 1,
-    "etag": "W/\"3a5a696b4742b96bebf8587f9d26f70552008a8432ae3c87c5a04bd6b9ff195a\""
+    "etag": "W/\"b44f3ac04b06328166fd89e45d196660d27bda959a8a96c2610c90c67069009b\""
   },
   "JohnMThompson/ollama-mint-applet": {
     "stars": 0,
-    "etag": "W/\"b7e5e99ae5adafa1c310f496e66794a09a700fb062d3e672a17c79241181f96a\""
+    "etag": "W/\"0d99bbe32e8b8d5ab8f7eac1e02ac4ffe39c6139a48c56834325afc81171bebd\""
   },
   "JohnMThompson/tableau-complexity": {
     "stars": 0,
-    "etag": "W/\"ba070b27887ed3e43f1aa2a7539e7544a462ff1d71f9e5f1288f55077b1b454a\""
+    "etag": "W/\"1fd2e620cfb52178acdf93ead9a2a0bec988053b88b1e3a813b54b2569b798bc\""
   },
   "JohnMThompson/Zoomix": {
     "stars": 2,
-    "etag": "W/\"c82bc4ebb010788e647a1f91e2f0d61c1ffd70548a658f04b6a8bfac17ab2a7b\""
+    "etag": "W/\"be893ca89700ed70b7d4b0ed395e6760fbd188c97cae187c1ba1500af77e9969\""
   },
   "Jon-Corey/EasyConvert": {
     "stars": 2,
-    "etag": "W/\"3c27f867ece5279b98d8f45733968ffd6bf758c47868328e09647816ee3123c6\""
+    "etag": "W/\"3de1afb2548187c0a33207ab32a0afae5e1eac918c27d8c48013ad7a31ddfb0d\""
   },
   "Jon-Corey/VectorText": {
     "stars": 1,
-    "etag": "W/\"a94ef8cf535c2e00631542db1094d5b00299b42c1f0d6195f688857fa378bf9a\""
+    "etag": "W/\"99ddd84a937bfc15c16662a104afbb6fecc5387bfd723a2a86498b8e828a83d9\""
   },
   "joncamp/MailMerge-SVG": {
     "stars": 1,
-    "etag": "W/\"da8f389fb62ef3263e78db73bf29bad618ffd0dc93edb651a82d88a2e2e3d08d\""
+    "etag": "W/\"1318cdc7d27533ad104c089b50ee14fb72f7474b14f253d5044de28964e598c8\""
   },
   "joncamp/scout-patrol-sorter": {
     "stars": 0,
-    "etag": "W/\"2fef5cf1a8c9376bc8c92f3c348741deaace96dd99713eae117c5ef4c8da6447\""
+    "etag": "W/\"b27de40c5378da1de0bc311ce9d9f493fd1e6c2e8a01382be2e1a97f166f3f2b\""
   },
   "JoostVanVelthoven/statusdashboard": {
     "stars": 0,
-    "etag": "W/\"c4d725e49b2a6f78c5d11d0f2f7eaf6cb987028f32e30f60688583ebef3a1fdc\""
+    "etag": "W/\"d32e5cf53e51a22bbdf1d45dd31bb5a4b5a3ae4036ac6c07d9fcd25c61f1685b\""
   },
   "jorgoi/dailyspark": {
     "stars": 0,
-    "etag": "W/\"4fbf0ed6dfb0f5c184d4ef3675cf2fc314a4ebcca9401342101abc18b8d0b772\""
+    "etag": "W/\"553fb1965faa32000335a5838f889936273f7e9de3cdd18f59c877b4a1555136\""
   },
   "Jorgoi/TinyTube": {
     "stars": 0,
-    "etag": "W/\"e10d0d47c566be826bb3ee35924a1af3110178cb47ccdfc9e0b2f940e5c5b1aa\""
+    "etag": "W/\"1eeb7c6a063810c413a4bdcff088a07bbdba436833ad5d8bdec37a2bc3cc75d9\""
   },
   "joshjohanning/envisalink-syslog-listener": {
     "stars": 1,
-    "etag": "W/\"59dc879efd8ffcdf864f395c54825c40ef10c7324ea45d8f90da374b018f27ac\""
+    "etag": "W/\"1489d6daa001893237708fb2465dddcada90d906a6a541166ec5e1601fd11f60\""
   },
   "joshooaj/blobexplorer": {
     "stars": 2,
-    "etag": "W/\"4a3d847ae73ec2a67f26f1a2b039c5f5659de7ca5dee0f4d9e53659b7eda7af9\""
+    "etag": "W/\"52ef0c6ccbda75b37fba438b2fff5fe9d7e3e47f64c24521ce3361d1b3d2c2ce\""
   },
   "joshuacolvin/SnapAgent": {
     "stars": 1,
-    "etag": "W/\"3c9c2adc63008548bf2f618baffa65e929f69ab78e9a9fe19cb960e16811f13f\""
+    "etag": "W/\"7e9e87d62f0d3c136c17f34c380412906ceda29cb0415bcaa63f9c0cbf12e596\""
   },
   "jsburckhardt/co-config": {
     "stars": 0,
-    "etag": "W/\"345354e31ab5f55ea78f026b6cf3a34ba61c07e2ea68a476c07fc20dea198417\""
+    "etag": "W/\"b45ed050f4a07c723e2c80322613d34095771144ce6406802d9ccbfda23fe2c4\""
   },
   "jschell/heic-convert": {
     "stars": 5,
-    "etag": "W/\"4db517b08f2961271d2b655da0e6f4825223d638baa3f11ba7a7326e94086b2b\""
+    "etag": "W/\"6ed3450a20fbb175b3b89977e236e4433657cd9425c183587c7471c4efa5fe38\""
   },
   "jtracey93/UrlClipboardLanguageCleaner": {
     "stars": 1,
-    "etag": "W/\"e8a33e0a317b55c382b48db4f975dfbff33c13ae54eb9447344ed21df351b71d\""
+    "etag": "W/\"809171153679d45e6fef565ab9430406384c897626048db779e38ef0c70b81e5\""
   },
   "JuanjoFuchs/atref": {
     "stars": 0,
-    "etag": "W/\"c737a822e4e5a42ff844d6b090093ce1346f5969ff799e7b3959656632bf8592\""
+    "etag": "W/\"25e4cd414e67b5f9e20e5023de3c85cf9398fda2c84f0db78fedaee8ca6a60ac\""
   },
   "JuanjoFuchs/ccburn": {
     "stars": 96,
-    "etag": "W/\"da4255251cf3a1fe17c4ae82b9f4d594280f77170a755828c3d760783a76a3a1\""
+    "etag": "W/\"b93ea095c2fe183940ae48b03d94abab8abde1c9068b3127f19c3c2892846173\""
   },
   "JuanjoFuchs/hwinfo-tui": {
     "stars": 67,
-    "etag": "W/\"2d351ec7d0387b5ba7ddd6f9362423f21df442a56076461dc0fe65536c8a264e\""
+    "etag": "W/\"bc8e37c8b157673c374f07590c0eff075e9d868bbc98d23faacfa4348acfaca5\""
   },
   "julianosig/easi.run": {
     "stars": 210,
-    "etag": "W/\"1caff262796a588606ccf501bc7cecb532de4dbf69ba6c4f30e28de4889a3443\""
+    "etag": "W/\"5b354a6cfdbac0694c4b7e473cd5f4cd2bd9f8ca5a4bb6f8eb9b8fd0dc6304cb\""
   },
   "junian/markdown-resume": {
-    "stars": 726,
-    "etag": "W/\"58deb2603c93062f73dc69f4593ef48f9ce48f4443d65541392798cd3a65ca4e\""
+    "stars": 728,
+    "etag": "W/\"8cd3ab28e013b70cad7b025c84659137e25f12557ed95b846132e6cf1fbde61e\""
   },
   "JunSince99/LMMown": {
     "stars": 0,
-    "etag": "W/\"cd7b940e9759c9984f245756d1866195477c5f48fb5a7010908a4b4401981a18\""
+    "etag": "W/\"c7a035d202315327a78bc0f393196564dcbf7a3fd96cab3b1b7c343d9e2ddffa\""
+  },
+  "justinmstuart/image-mcp": {
+    "stars": 3,
+    "etag": "W/\"90dd8c14f62f8e87e1c1c0219817530dcbf05b0fc3a9fbf33ee927f1ce9910ce\""
+  },
+  "justinmstuart/sports-mcp": {
+    "stars": 0,
+    "etag": "W/\"bb71a41b48af4762806efe1c6a256c4ff739270bc7f6dc11ade920578198654d\""
   },
   "KadircanKara/tabsignal": {
     "stars": 0,
-    "etag": "W/\"f9ba0ee3e424fb0eb32b47e5b871447c78713f1f9866aaee2d125f3aafda639d\""
+    "etag": "W/\"87b31f86d02088c549ae011d75350ea77ae1fcb1c11b99ef48cdba67c3e9ed85\""
   },
   "kamolc4/tank-volume-calculator": {
     "stars": 0,
-    "etag": "W/\"023163a292ee68ec3efe071e2bc2a685e75614432f11f3f17ba477eb4f95dcb5\""
+    "etag": "W/\"93b78699f9e43f13572e96a4bfdf2a0569c870107dcf0463fbfb18b249994d16\""
   },
   "kclemson/gridwiggle": {
     "stars": 0,
-    "etag": "W/\"7d5927b6a3fdcdb6bccaeda059a3fcac00d1d4547cb7943b0861f8310c603d27\""
+    "etag": "W/\"d2631da050ac32d1e4020494c5a6b9ac76aaebf765b2a74ad1661517ee64fdaa\""
   },
   "kclemson/logactually": {
     "stars": 4,
-    "etag": "W/\"0a2e729c1c7eaed13a7b84ef65b731f87de86199bc85a3d90bed2833a86f4fc3\""
+    "etag": "W/\"d28ba5cb042cde8fe89b4bbe0781c2e60c89f72a3aa28911a8dbced40373092a\""
   },
   "kclemson/smolmoji": {
     "stars": 4,
-    "etag": "W/\"e4ac7fbaa7dbe10947addc4571a0e1414e7abbfbb4d218379b43ef60cc08bdd3\""
+    "etag": "W/\"a65f141f0d9f6e3afb99646a21d28a5e93f25f28ed9f8cb0bfe16aaed79f0dbd\""
   },
   "kevingosse/ClipPing": {
-    "stars": 116,
-    "etag": "W/\"ef768376b371af1134fa3ccbebcf60047749776681e1eaead1e72f2d01bfa437\""
+    "stars": 117,
+    "etag": "W/\"5459a5626ebab9a0b4adb8830cacf60d72334560ff53e10bd6904cb78273c5ce\""
   },
   "kippesp/audiorecorder": {
     "stars": 1,
-    "etag": "W/\"65422e61f0ae3cc92b08181d484e0e864d138e7419afd6d454024e61fa99d1ec\""
+    "etag": "W/\"eb5970e23b2ace65ab1d5b6c4bcb51712ea9cfec4c7db86dbaf8c6c63c0d2b1a\""
   },
   "kippesp/normpath": {
     "stars": 1,
-    "etag": "W/\"893d516c23be0401146e688d7f58fb61792c5feae58df4755077f0d56b6d3123\""
+    "etag": "W/\"398a79fbe0b99b9a929152436f59646385a7437823f2142caa7b8284b9a9ed33\""
   },
   "kitecat/plaintext-web": {
     "stars": 3,
-    "etag": "W/\"e6672a20ce7e28d9f8d344e3e237cfca0da05dff240a1a57af1c519f629f8d52\""
+    "etag": "W/\"42b987217b7929ac96a763a7e72f1dcadb56029de116a7d45d51c6e2cb11c8ae\""
   },
   "kkamegawa/lastexecrecord": {
     "stars": 0,
-    "etag": "W/\"4dd09313a7b5e10cac6350048c99a5c678aef674670b332c1c830068c2bd34b0\""
+    "etag": "W/\"0e38871ee7289ce2bd175243a5354e655cc7bef525d3d6c4240ef3f434f2d2ad\""
   },
   "kkamegawa/syncwingetlink": {
-    "stars": 1,
-    "etag": "W/\"31af0b95c57f32eecef19712edd37de8e0f1869d15f59303a04c13cbc2ed4e3b\""
+    "stars": 2,
+    "etag": "W/\"32c2a0e0d47ccf9e57624e5280b5c17b8089465ff186b5a2c5030fc711c8a43c\""
   },
   "kmanan/game-from-home": {
     "stars": 1,
-    "etag": "W/\"d721969615f53281a750539280f5479a3978bb6331525aeb1fc344a0a265849d\""
+    "etag": "W/\"0964a87a7d6f174779e3a5e993cadbc784917da6b1b0f06fa29a19d58ff3bbb1\""
   },
   "kmanan/opengraph-generator": {
     "stars": 1,
-    "etag": "W/\"bbc74e3f54599c5fe1bd1a3bc251596fb737b78725fd5f00ceffbbbbe1700116\""
+    "etag": "W/\"29c3997f829570b8b4e9243d7d8a0abe42a0a7edfd9da2e98245dac920dfeb98\""
   },
   "kmanan/WindowsNAR": {
     "stars": 5,
-    "etag": "W/\"1eba27b8ea2d47d1079953d0002f28fe97eb21b1a8ebb2bf3d4539bb6a62e27e\""
+    "etag": "W/\"c297da8bd7fff1e53d955a22e5ce6d7b3cb8fc046d4b4e1f6cb05d2fd4f46219\""
   },
   "kriserickson/ai-cli": {
     "stars": 23,
-    "etag": "W/\"fce8543acd10b2d6e68ec7292dca3f008d0fcd633b1f0dd2ef033267ea55521f\""
+    "etag": "W/\"1659db96a21ed0820713bba28927379d80e47d689a7e0d225156d59c73cac1a9\""
   },
   "krishjag/tealeaf": {
     "stars": 6,
-    "etag": "W/\"91abc37a0fa668eed3ad2721ec1ad1246a9b29ce9febe6e4d7be9bb6e89b3070\""
+    "etag": "W/\"d2cbbf61d6bcc130a19e45fed0f9488fa28ac0ea677b708e3c6f3389d2e1a218\""
   },
   "kristiandupont/balls-in-the-air": {
     "stars": 4,
-    "etag": "W/\"d060be61e48276543ec696112eb7182663c8c8aeef4a9a9d6848af2bb7d7200f\""
+    "etag": "W/\"91b0e86b53742096cb99a4b6068804c311806bc89d51b4c29f31d85e1c77fd94\""
   },
   "lachlanallison/chrome-session-viewer": {
     "stars": 45,
-    "etag": "W/\"b65425ac3ac18aa0193995af90cf8f3bc2f676bb237764cb77909659a46e064c\""
+    "etag": "W/\"435b70d46e82fc5f457410489e7a895548d0326848faadd7dd62771e770e8a49\""
   },
   "LadyNaggaga/parley": {
     "stars": 2,
-    "etag": "W/\"3d03f2f3a6cb2f75f68208270af5c82c7fd7ebd293873dcf8136e19c16fee910\""
+    "etag": "W/\"bd44ba126ec4ab63b13995664df2344d92f6b7a4e409cbf405b4ac4678d54fb5\""
   },
   "LadyNaggaga/Stillness": {
     "stars": 7,
-    "etag": "W/\"abe1a1aa9100b353c65fcb90e3f1370553b2f18e6597fcc31488df1d117ab8b2\""
+    "etag": "W/\"9e5eea763c8ed9118b53774a09712663bfde397b9448d2ced5802d059c25523f\""
   },
   "Lakerfield/Lakerfield.PingSweep": {
     "stars": 2,
-    "etag": "W/\"a3e3c209d8b37474f7914114406a16e7a13afe517c944b40863eb9ac7e938399\""
+    "etag": "W/\"2db750cc06e7a1fe14b2192cdbee020744c996d1337cecdc7d2c3d61c3c0eed0\""
   },
   "LanceMcCarthy/Hacked": {
     "stars": 2,
-    "etag": "W/\"3f524220fa910d0833cc123c9118ad0f50cab535c7ca1bb853c91afb169154cd\""
+    "etag": "W/\"68fd8e2c80d26ebd27187a2810f9b5119014d3042acf1dfa2742ab0491aab0a9\""
   },
   "lastcoolnameleft/maker-badges": {
     "stars": 1,
-    "etag": "W/\"ce88acb55ad9cffc1b5462ed2cc2882915b96192079d4adf20e67700a5ff4367\""
+    "etag": "W/\"9ba9614539a6dac41b360f9af0238977ca39ca0207d13e840d253f0363d5dcdd\""
   },
   "lawrencedcodes/vibes": {
     "stars": 4,
-    "etag": "W/\"719110aa54b71ea0a407f86d0b1a8caf3ab65ccc3144073be5ee736b1fd66941\""
+    "etag": "W/\"126ce12c082e4fb08400125930d766c4ceb51ad1dc7eb531d5f52f4e821aa84c\""
   },
   "LeeHolmes/decide": {
     "stars": 2,
-    "etag": "W/\"f09f90e4f82f61b37e96fa2670b6b272cea3efe40f546e65f4ee4af4c70bf9ad\""
+    "etag": "W/\"49d8d60353d7f8d9fd9a1f3729a1fee0dfcd4d3998ee2c1b1bf1d0d7fc0ec352\""
   },
   "LeeHolmes/keyboard-jockey": {
     "stars": 1,
-    "etag": "W/\"1f381c39b51201d1abbc1ecea8e67f83ccc32fe6c8a4652cccffe3ab41aed858\""
+    "etag": "W/\"564602c9dc44d2196288f5f773a803cd2007d0a69c647f71f06be475fa08b6ce\""
   },
   "LeeHolmes/matrix-tetromino": {
     "stars": 4,
-    "etag": "W/\"a4c5a627e4e855ea4ab8ac7d1332569c93f3da4c88acd97c7fc4725e169d9ee5\""
+    "etag": "W/\"0391030fe334b1bcbfa58fc9daedb4e913de45bbfcd73460ac9f409cdde32738\""
   },
   "LeeHolmes/pycoterm": {
     "stars": 2,
-    "etag": "W/\"c551d9b22e8e720505ea0725ff1c93050c71e49fa9e1cca1be8457f0339f138b\""
+    "etag": "W/\"eb85722b2082e367fa007b207bda384615bf25a8d03792349b239d3f76efaf99\""
   },
   "leereilly/dev-tartan": {
-    "stars": 4,
-    "etag": "W/\"e614698c10b4bf5118fd8ae4f9471adf54c631bda5c15f765fd09d800f786ca4\""
+    "stars": 5,
+    "etag": "W/\"49689f7f2d80bfde0a043874b09dc3802cfb54718a28db08524cd759bbd07a93\""
   },
   "leereilly/fanframe-world-cup-2026": {
     "stars": 2,
-    "etag": "W/\"d23a2c379f5ed6390570f5fb49989011851fe5c59abc27ed27f353dd22dac9b4\""
+    "etag": "W/\"71c40bcd5bdebc7282e48c37270452fcec5b392378813088a8cc4656d167707f\""
   },
   "leereilly/gh-dungeons": {
     "stars": 90,
-    "etag": "W/\"06fb6c407235c682f00143aa2b98e4ebe867edab658496def170d77db16c8add\""
+    "etag": "W/\"4980cf673b956d15733b744bfc663e0621739d6e0bd63a80192dc8eda4aca997\""
   },
   "leereilly/rubiks-rubrics": {
-    "stars": 30,
-    "etag": "W/\"29f750ef208c85c2b4938cea5b28edd993666c8216fe2e8dc96a2f2635ab9df7\""
+    "stars": 31,
+    "etag": "W/\"811dd0bc4b80573655af52b9be8dcfe204c772c35fc76bef669346ca1cb8c59c\""
   },
   "lennyzeltser/conversation-replay": {
     "stars": 2,
-    "etag": "W/\"512aaad9194d30285e70f5bae6281c6ffb89542da46ed9768122d1229d4d67b8\""
+    "etag": "W/\"74d25a4515118674bbca2936209f2c8c2d8fc5327704c89c6f050bb787df8824\""
   },
   "lextudio/vscode-wpf": {
     "stars": 17,
-    "etag": "W/\"3c4b151c5e1006d10695f88519fb3244ceb4b83366786e91abef708f4ce10fca\""
+    "etag": "W/\"e7075ca1ce6cf279886e308997b630a390ff26054911cf4058e07b7c270c1fba\""
   },
   "likamrat/copilot-cli-board": {
     "stars": 11,
-    "etag": "W/\"1677f585e2606e61933b245dd45c8983cc5bcabe52d372210f623b06bec6d8f9\""
+    "etag": "W/\"0c8cb42f980e85374b2ad92e225a7605f6e468fa75a0356e54ce8125a565d42b\""
   },
   "ljantzen/timekeeper": {
     "stars": 2,
-    "etag": "W/\"92eae28c002e1c8b9fb816ed61e91937ae05d928729b7a7d35a04c86915cd315\""
+    "etag": "W/\"6b55e9b3d9e966f40bcff27124f29202ad1045d5495fef3a25533841b6ae6029\""
   },
   "londospark/broadcast": {
     "stars": 4,
-    "etag": "W/\"c0e345f8704b0b68dc3de20c7f56a6b380b1d26ce09a02562ac413582c22e556\""
+    "etag": "W/\"1d525efb493cde1abfde3b124a1f1635f8605eb66845c594ab7b6392b6852c7a\""
   },
   "lxxxvi/yes-or-no.fyi": {
     "stars": 0,
-    "etag": "W/\"7f7c88f8f00b6b0989b7b6a5460a7e96c235f9e229cb0eaa7af4d27b7d61e332\""
+    "etag": "W/\"0a75ef827e74e3af8d94a249d9c2a21473fabe36e08e50988a25166a1a915857\""
   },
   "LynXMaSTeR/BluetoothWave": {
     "stars": 7,
-    "etag": "W/\"4b0213b9f54b15af9593aaec10bd2a782d457b8ff7921d687f16c919ef7276a9\""
+    "etag": "W/\"55aebc2ae67b1105ea82887fe8c33c7b2c126a67ee2ccb745edb0b54c5e674a4\""
   },
   "LynXMaSTeR/LSaat": {
     "stars": 5,
-    "etag": "W/\"923a33e6d3ca704d05a5eb93edc65e2b7b228b21a89f481c949bb87cf8cf35be\""
+    "etag": "W/\"42d3e548d93f73627e6f54440e8a4c54e64dd22e9be186413b7bcaa597743e0c\""
   },
   "macromania/agentop": {
     "stars": 12,
-    "etag": "W/\"84a249491d20d0a8fe76656c1155ae0711bd38107907c41978d63dd115f2a58b\""
+    "etag": "W/\"02027a1b74208659d2958dd00363b6c34912acbcfca589c6b02db7989626f1e2\""
   },
   "maduroq/tiny-tools": {
     "stars": 1,
-    "etag": "W/\"70097239dad37baa34dcbe789e1da3b4f3c389986c8a273424d261fadc3b0cf9\""
+    "etag": "W/\"14cbde2fbf369fe7d4c59521c1c6ddba7213243f438f4921a7d3a917e96577de\""
   },
   "maggie-r-m-88/formatter-workspace": {
     "stars": 0,
-    "etag": "W/\"2dfaa892dc9e3fa2f8f0dcf415656db055fb10fcdf093c8962580912712b65df\""
+    "etag": "W/\"ed41b7764c506f67d15bb8bbb8c36bb1656c1ea531d6df69d01d695708bf5764\""
   },
   "mahatab/synode-council-of-ai-agents": {
     "stars": 62,
-    "etag": "W/\"f6cff792421453108acad8bfccb334db2dc6948f51674f5467a0dbfc388258db\""
+    "etag": "W/\"940d26523b1a4bdc41c89f62bf4b906e327e3a3b80b6b67224b45c8bb6c16e57\""
   },
   "mainframev/bastian": {
     "stars": 5,
-    "etag": "W/\"88c7e959f5188739393c873a11285aa4ca8b466e60dab45a2fcc61db2c536d9f\""
+    "etag": "W/\"2424e579dfc587686c0052664672bc5df622360d4124577bfd713cbc89b90a6c\""
   },
   "MajMcCloud/PauseMyBluetooth": {
     "stars": 1,
-    "etag": "W/\"e67ce660b1165450054963b4a5a66521ea37e521405c9a335e30ba94b13647e7\""
+    "etag": "W/\"0b1109366ef81b4cfbb4169546fc4882bf6f61d19c24ee565cc8e1cab74a55f3\""
   },
   "MajMcCloud/ServiceManager": {
     "stars": 4,
-    "etag": "W/\"50528b87dc61d27518f412d7819ef74bc9e7571a450a249c3d0ef5bd556f80ef\""
+    "etag": "W/\"550174d199d57286ee37ac58110bd1b0fb308475227842b7275fa47d905bf5b4\""
   },
   "Manaiakalani/destiny-code-finder": {
     "stars": 3,
-    "etag": "W/\"46358da75c64b3fe1bf4c849202db616e4cc0c5cb4773801cc91ae26e0acdf02\""
+    "etag": "W/\"943c3e76ecc06e6e57ef7d071c5c4c92abcdd4f0fa0e087994dfbcdf75751a0f\""
   },
   "manuelvalenzuela/justtoday": {
     "stars": 0,
-    "etag": "W/\"d619e9b4ff8867a1ed1b19cf5260952ad0ca690a69ab0dc8daa5faecf0a2ccc2\""
+    "etag": "W/\"059176bd2730adf1ae9af3f1934f1717fd9d43257ce0ab7e786b3b6cbcda6bcc\""
   },
   "mariusstrom/op-account-deleter": {
     "stars": 1,
-    "etag": "W/\"4a367a2743d7583fea953611c6a6cb25000c436908591a4ca21b13eea628ee82\""
+    "etag": "W/\"450b1b253d08c22af9206a97c7710f4aa42de5eb62ba096a21ff535ae8958336\""
   },
   "markdav-is/Feature-Highlighter": {
     "stars": 0,
-    "etag": "W/\"b3a7b564451febca9325cb1f5d4e3b0abf0963efcb3a961b3cdf388faf208bee\""
+    "etag": "W/\"4de2bd8676905192df0d9b7567e777a1f2471fbd8aa5436090b15ff622ca3373\""
   },
   "markdav-is/KanBanLess": {
     "stars": 1,
-    "etag": "W/\"41f7897a163f652224777b89c49e0f3b9cdba643cae7b1e44fa893bf067d4074\""
+    "etag": "W/\"670b32ea9e7b6c6a379a44f57c7fb71ebfa501f5cfd8e53aeeb3d64328cc512e\""
   },
   "markdav-is/Oqtane.Module": {
     "stars": 0,
-    "etag": "W/\"0c93b85608ce6d26aa70232402441747d3bfe76302e8b68f1001d616ecd743b7\""
+    "etag": "W/\"3422ab1a5f8c6e4b6c270f9e8fbf774aedafc893a0b719b8e665c80b78e37134\""
   },
   "markdav-is/Skiller": {
     "stars": 10,
-    "etag": "W/\"6aef4385862aaab2250d117bd68bb5fce1e6c60c4c497ab234a31e9c9e2b961a\""
+    "etag": "W/\"7544d1884db42ab900e10af4eaeeb0f067066952183236eccf2a58d351e21374\""
   },
   "markdav-is/Wikidown": {
     "stars": 3,
-    "etag": "W/\"c55ad7b25c3c620fb1077c8c89cd8ac23711cd0bfdd64948bd4f1850c451a054\""
+    "etag": "W/\"788a0b2d655adc6eef3b23846553e75ab8283232ad243c50859754325a9aee55\""
   },
   "markksantos/caption-checker": {
     "stars": 0,
-    "etag": "W/\"004ac2546d151c872c7d1b187458a7aa56993aa516923cf79e52c5c9191b15f0\""
+    "etag": "W/\"8ccb6f1749d5987a1ddec77a656921416aeb455700780bea22c190cf10d5ff45\""
   },
   "markrussinovich/Polypost": {
-    "stars": 249,
-    "etag": "W/\"87abbd3ce05299b956463f9134f9ffc196e00a9a7bba71d10d649c395daeb1b7\""
+    "stars": 251,
+    "etag": "W/\"9e266078d075217de90511af131a9e41f43ee9ce81b0215d8aba3126a90ccd93\""
   },
   "markrussinovich/tinytoolinject": {
     "stars": 1,
-    "etag": "W/\"55ccd48c4b67f3baa2b0cc213d9507bcf4cec1c8a260a5dafbf183d95e588b97\""
+    "etag": "W/\"397f5c3e362bb114a3b047d028663d8365317246bc5187ed5b3b8b3656a4eb52\""
   },
   "marlobello/odsc": {
     "stars": 1,
-    "etag": "W/\"31362383d72c856613d68e432d9d32c0a572f2f7cd8b8b2f0eb15314bc0299cb\""
+    "etag": "W/\"f34a029d6fd120a93b9fe0dc90bfe5ca3c85bc5c6fb867454ce5c428ce774bc7\""
   },
   "marlobello/zephyrus": {
     "stars": 1,
-    "etag": "W/\"964233f18a48f4fe43f6e49c97f7b3b4dc90f5a80f219d0d99c83a9eeab3cbfc\""
+    "etag": "W/\"f49acc87134387f52ff7a18866bcbee012302592d3c3f9d7c33d49cdab1ac4c3\""
   },
   "martian-coder/TinyTools": {
     "stars": 1,
-    "etag": "W/\"e78bbe5273ae9c14ce9881a2ecce6c70d3ff4819e99051d402c0550967c64d83\""
+    "etag": "W/\"d28ae203169cd123548b03085cf476a118c61da5d2010004b59708c85e9407c0\""
   },
   "mathijsvermaat/DragToDesktop": {
     "stars": 0,
-    "etag": "W/\"23ef58ae14ade776bef828caf48fa5578d87b67155e5f9c32558998b7f6a7890\""
+    "etag": "W/\"8936af5e477f922f40b2722deabf1fe9e6b08b7fbd38aee621523d22efe37205\""
   },
   "matsest/lazyazure": {
     "stars": 51,
-    "etag": "W/\"7c3a28b8a3f61c3d7cdbe90ffd39223f0c32f46443323364ebdd02849f84c32e\""
+    "etag": "W/\"18541f6dc6938c6b5475162cc5e7d9cddef72e598c2d995a3638663e5b48f410\""
   },
   "mattacton/dual-video-sync": {
     "stars": 5,
-    "etag": "W/\"b549edb3d80adba66c854550c4b68806bb5e0061d68457b5e46296b26e030c83\""
+    "etag": "W/\"d6677c6a744b596f1618bcdd972dbc4d3b3de60d6896b7a7d35ab467aa5867cd\""
   },
   "MattParkerDev/SharpIDE": {
-    "stars": 3864,
-    "etag": "W/\"a49cd060f6d7c1242580e43c7b83e728f25be2e667190d6da2098a8c1f9494a4\""
+    "stars": 3865,
+    "etag": "W/\"1cef2d6e730eb09da3d57a56ea639a7d6b4ff44a3bc7cad69ef932493e22c34e\""
   },
   "MattVevang/CodeLoom": {
     "stars": 0,
-    "etag": "W/\"d45dcbe082ee553ab2c542c77e41de6d6c1f5bf661f035feb9cfc79b0b90dbd8\""
+    "etag": "W/\"2f5e0ac8ab67b2bf4c68a7c0f161279c4ed43144cec9ed238de8a237d18d4031\""
   },
   "MaxonT/TRACES.md": {
     "stars": 37,
-    "etag": "W/\"36f5c0c0f305d947e348cf7edba5533a3ee08bf647d00cbd16aa9367360c7644\""
+    "etag": "W/\"3e508353feee4db40e9fa13c395461ae457772a1f3b1477e80ec4d3aa01c6983\""
   },
   "melagiri/code-insights": {
     "stars": 80,
-    "etag": "W/\"edabcbfbb6a42218e6893ad415a19af5557305e189647405141797e6a45951dd\""
+    "etag": "W/\"2b8e517019eebfbe176c0120795498078eb4f10f3566e4f194791b737013e10a\""
   },
   "melkor54248/minesweeperonsteroids": {
     "stars": 2,
-    "etag": "W/\"1b7c3feb724f2c883d01ffbe2b0c7329e9238b0700640298f3b1c53d77fc1f7f\""
+    "etag": "W/\"a339016a355566d15bafdaae8d9aa92126fa2620eaa336e7ff81313a865dad88\""
   },
   "merill/cmd": {
     "stars": 197,
-    "etag": "W/\"64ec811a396cf7e44a0ba6ef05ec9d6b3b01ce202bdd18170609d9dbc8ec7f02\""
+    "etag": "W/\"4418e9c20eb4d1d2ea30166a0bfd38bc47e45182112e57c849c4d0c6622737dd\""
   },
   "merill/entra-url-builder": {
     "stars": 10,
-    "etag": "W/\"01cafd30419e58dce6ea9b1c3ad7ab27c809a88c9bac22ab2da2d036c5321014\""
+    "etag": "W/\"9dcc9dc7f9003f079647311ebdb4f411f8bf661c1961bf260614d637bf26e727\""
   },
   "merill/graphxray": {
     "stars": 74,
-    "etag": "W/\"7a2973216aad86c0ec3d1ce3f797ec67f3c5b9de8690110d54a4dd5bfe1a5fff\""
+    "etag": "W/\"2cce17a3999b7d94909c46a7db6cfbec17955262de87f8d4555d60dbefa13091\""
   },
   "merill/refined-microsoft-learn": {
     "stars": 41,
-    "etag": "W/\"f402b022e4afe508aed40f6b8b77479ac5aa79c507144423413c2504f2b22fe1\""
+    "etag": "W/\"707cd16360894b14be608cd2ec43e0478bc089d57352d8a18b123e370c06146b\""
   },
   "merill/uninstall-graph": {
     "stars": 50,
-    "etag": "W/\"10c07e24b62a66d0382f84e47410ada8143b09101b35a2d1d502ca47eff6b9e8\""
+    "etag": "W/\"63539c9b9b7705d5ab41c4d6ce3a7049b657ea03521b9eda560ceb7afb56782d\""
   },
   "merill/vscode-mcp": {
     "stars": 5,
-    "etag": "W/\"3837e6d12b79c213687551bc729c7c2a74375d59c76b76dd77246a1f250bff36\""
+    "etag": "W/\"2ce2e6aad0b7bb2b9f8ebe944bda6f69ba6e43c1e8aa3e19111a88b7ab928e4d\""
   },
   "merill/yako": {
     "stars": 24,
-    "etag": "W/\"3d08c3836370577cf07182882ca05fea69fc2dcfb8cbf5faf61537bc5e0b9e1c\""
+    "etag": "W/\"f2e470ec909e7f1380a16192e019e1a27e00be1c373e8a0154974bbe4e1d931f\""
   },
   "mhous/YouTubeChannelLookup": {
     "stars": 1,
-    "etag": "W/\"9067a2e45bb5a8d37c97d9361af8dac74ab1d6fcfddd73a724e12ffb163ebcf1\""
+    "etag": "W/\"f24ef8e264418481e7f026a05217295eeea5b17cdbf496e91e96de1c44a8a776\""
   },
   "MichalBryxi/open-to-dot-dot-dot": {
     "stars": 4,
-    "etag": "W/\"536cb695af07656d6e683943c91d9330fdcda4c078c94ecc1c865280af826886\""
+    "etag": "W/\"b782e07552e0cacd209d90057cbbc8dbad8863f814080a3a6a8f3698c2adfdba\""
   },
   "MichalBryxi/spotify-flipbook": {
     "stars": 0,
-    "etag": "W/\"7f730a40297e11d99a7b89c3a6b2896c9bec58240dc14a9e87764c6c13ff4b48\""
+    "etag": "W/\"ca4cf20d419560d86d3123259b22a3d8326a261b345c717c7b3ff507e8ca3a25\""
   },
   "michalcichon/humidity-app": {
     "stars": 1,
-    "etag": "W/\"2a28f0a9b4d620ce07e8f4ef1640e194914f8a304db1e4bfbee904b5c8bb0169\""
+    "etag": "W/\"f376c600edf7d7784f28fd154bcbe2fcd96b5e6f53ab237ca21ae54ba99ecbe4\""
   },
   "michalczerwinski/alfred": {
     "stars": 2,
-    "etag": "W/\"26ebca6b070219ceed34a7889926650689a5bdc216dac72f843350306d6ceff4\""
+    "etag": "W/\"2ff1a081a340a049791dbe737dd4d41c9df65c027648b5f6e2d6559138539e60\""
   },
   "michalczerwinski/KeyboardNinja": {
     "stars": 3,
-    "etag": "W/\"e1e7187771979ec1deee7beb6ce2c9ccc898a7bac91f562040eadfd57219b9c8\""
+    "etag": "W/\"eeaaf3e03b12928117d52f927d9b847bc901d975eb3035d5f0f72424c21f0c31\""
   },
   "MichalSkoula/bagatelle": {
     "stars": 4,
-    "etag": "W/\"c23cad8cf7da9a2755ba7427e53c9e36ffd99e933c99ebdb71db78f2dcb7e145\""
+    "etag": "W/\"b93c62ba25e8b45d010bc4059c95d5b129da00938eb1bf78d497537b55104865\""
   },
   "MichalSkoula/powerdocker": {
     "stars": 2,
-    "etag": "W/\"7eedf9f4887236753a760885f4308824c20c9861016e47da43c360065653f165\""
+    "etag": "W/\"03c47705250955ef7aae2c5bd2197e05f8117151aa391581ead03c92ede49e91\""
   },
   "MichalSkoula/powerffmpeg": {
     "stars": 1,
-    "etag": "W/\"ae23ff9d2f6483487273c942bcac6edb08ae8b54f0dbf2aaec7ae27b642fd42c\""
+    "etag": "W/\"5143ebd688cb30129d270d42a53e2a52e7018cb0f5382c0f18a8285276036aa3\""
   },
   "michielpost/ExifSetter": {
     "stars": 3,
-    "etag": "W/\"648955e7c9694c11f48725992c88f8fcd472fbd5e8a833f6775dd016a223e583\""
+    "etag": "W/\"77d23ba7a473c79599cd140e6be616d47c18befead22bd8962cb5b7c257a9c8c\""
   },
   "microsoft/AI-Engineering-Coach": {
-    "stars": 4474,
-    "etag": "W/\"47da9024bfaa4c1e03879f8f43aa3d1ecbf55581963311f97b0b9324e82507ac\""
+    "stars": 4478,
+    "etag": "W/\"795dad0c1996c60443d0ec0b86b80ab58820788f51f0a71e03d15ad67e21f87b\""
   },
   "MiikaNiemela/surprise-confetti-shower": {
     "stars": 1,
-    "etag": "W/\"bbb149d0ad1347cf6fa34e89e01d6aea251b3ad01223f8d33eb3d9445f857231\""
+    "etag": "W/\"1f5b74dcf43e0d399a6e5c0f20c0b3035c3c69923fab44741ebce871b5873cf2\""
   },
   "MikeWilliams-UK/Flipper": {
     "stars": 0,
-    "etag": "W/\"06bad9c81395092459cfcfea929b8f5bed0806b6f74dc9d5f66bc5579fe37c3c\""
+    "etag": "W/\"2c81f5940e8ca7b9dd7406eef55370f35f6b2f5940655c9cabcef77449e4278c\""
   },
   "MikeWilliams-UK/RandomPasswordGeneratorUI": {
     "stars": 0,
-    "etag": "W/\"35a2c4513660cb4f2ee52b0b2b806bbff4749e2ab8079d2a68ad76a49ea2a8ff\""
+    "etag": "W/\"c28e3fa91cfcbb1383cd5e3f7c0d39ecf27a8267bb8fe8578b8c50b726474fc2\""
   },
   "mitdralla/mydentify-ai-crawler-access-checker": {
     "stars": 0,
-    "etag": "W/\"ed81d1ada4120c284850e4ffb85b3fb1684198b98823aa2d8bde625ca51aa134\""
+    "etag": "W/\"a67c10fab5aa67a6412619678350532f0de3749e4d4f0eab80800c1d16f33bc5\""
   },
   "mithunshanbhag/desk-quotes": {
     "stars": 0,
-    "etag": "W/\"c603f3d32cf181fdd6bd6171af40e2a0760729858d3b218533bb8a1953e9709c\""
+    "etag": "W/\"4e5a7e6befe127f1e004e8f3fe554647660d1b444441dbceb3aebc1b010d708f\""
   },
   "mkbaker/tiny-redact": {
     "stars": 0,
-    "etag": "W/\"e3458dd099da217f97eb1c0d06ce6a4fde2999e6c709ba453ef8949288e586e8\""
+    "etag": "W/\"f70ccb6785d9a29368c6343f75e0ee42a008d90f89e5ef0af65759202da5efee\""
   },
   "mobzystems/SeeThroughWindows": {
     "stars": 92,
-    "etag": "W/\"a0d857008cb4bd2d8e697eaa0ef9d38d3a4a532233edf8c929ac984aa662a22c\""
+    "etag": "W/\"2be441071767d002fbc972556620a471a1c11e479090178e4c6c121c4e52fc2f\""
   },
   "Money-Burned/mb-dotnet-console": {
     "stars": 2,
-    "etag": "W/\"c3960e64396dd9a5f6b1059260d42830052e44fde3ef91512ff8c3c946848583\""
+    "etag": "W/\"90fa3d5c3e25055ed1f10748e5f6383583ead8fdcd6a239550df11e319a48cd8\""
   },
   "moochin/lore": {
     "stars": 3,
-    "etag": "W/\"14df366bbba3177e609fb122110ee8a8435040cfab9702ad5ab46eac01f7f501\""
+    "etag": "W/\"01b25da6fc4228a81be68a7b4568079ee64e0f00709286b07b73d7702450b640\""
   },
   "moochin/yakflow": {
     "stars": 2,
-    "etag": "W/\"3a342d5e76fee356a44b7e65db903eb0ef1f00d975036cc329f88e7287d65fcb\""
+    "etag": "W/\"891d000bdbbcd0ccc450aae5ad372455a341787eb3765127a6a708ebec340546\""
   },
   "MorrisLaw/k8s-crashloop-analyzer": {
     "stars": 3,
-    "etag": "W/\"cc4a1d48f03f53626414f0df25fbab55e25ca0d12691399085aa0d50001f1fbd\""
+    "etag": "W/\"a0a68544deb297ff08e01038a6ed04ef602e3ecf8eb1fdc9e8eb842fb69b0344\""
   },
   "mpospirit-apps/Repomance-iOS": {
     "stars": 74,
@@ -1665,11 +1713,11 @@
   },
   "mrballistic/brass-lantern": {
     "stars": 2,
-    "etag": "W/\"f1e7d054bf92bbf212e12008a94d11e7a8e1013fcd667a39946985831987359c\""
+    "etag": "W/\"bb2d8596ece78407cef9db81669b91c635488c533be7df4c89faae0cec11a450\""
   },
   "mrballistic/voltline": {
     "stars": 0,
-    "etag": "W/\"8a026cd25c456f1ef914dad761c76e43b3fc50511d2919dddc7b27422ab22cf4\""
+    "etag": "W/\"def37402e91025879d012ee1d3e56c04f39ff7239356249eec7be3eb25675fea\""
   },
   "MrMamtak/PC-Remote-Controller": {
     "stars": 4,
@@ -1677,131 +1725,131 @@
   },
   "MrSimonC/LLM-Prompt-Injector": {
     "stars": 2,
-    "etag": "W/\"2810ff1225dbdaa5ac47cdf3f81616a74009899a6cf6dba85b7af49b0fb25d73\""
+    "etag": "W/\"052ede45deedb6328c237dddf776c4a2b5ec1fbde804b6fa908b589c277ff5f9\""
   },
   "mtmattei/DeskBoard": {
     "stars": 1,
-    "etag": "W/\"4a22242873e84b56ec6919d7a9cef4c876da4a5795a3f000a6865c5496a2b479\""
+    "etag": "W/\"a8ab07a0ccc44a722467b0e7ef6635f7a67fb148c1fc6b4b29f2c092aabec06a\""
   },
   "MuinMomin/whoop-cli": {
     "stars": 6,
-    "etag": "W/\"3bed265eaa365ed066520f1710492900d5bc01bf9264c14d3357f0269c6d9d47\""
+    "etag": "W/\"ab2ca8e2fe04df49c1c84af48b586aa73f46afc172072472c50be63d90ac24b7\""
   },
   "mwiedemeyer/CloudClipboard": {
     "stars": 1,
-    "etag": "W/\"a75164c414c221ededb1aff6aa4be3fb2d2d8285d4577d432309d891603a25e2\""
+    "etag": "W/\"d6637a9079879b6759a3567db6cc44c3c1b1e18fd43303cd0e50aa0c3fda61ea\""
   },
   "N00rAhmed/Camera-Window": {
     "stars": 3,
-    "etag": "W/\"f708a9319fcbf60a6cea832d6655c471aed0cebf485cbfe3a629bf35f9754b4b\""
+    "etag": "W/\"45de417ae49b9f438b578131ef27a4608f2a0ac5aa83c9f61f3aa970615256ff\""
   },
   "natebru/PauseState": {
     "stars": 1,
-    "etag": "W/\"7087e99b09d12c7557613bd9389bec80d318f97eabef4ec5b016a80cea9d2686\""
+    "etag": "W/\"9c4d14c3fb13ca1a86146f47c0f450cd796300bd49642803fd925c4d9493dc04\""
   },
   "natebru/RustNotepad": {
     "stars": 2,
-    "etag": "W/\"826a9120dedf6110342b3044c2b34e7bc69519072c3e6e5b8e70c1389d63807d\""
+    "etag": "W/\"01cb25228147f5eb148f229347ef930cdd62e0564bae96b2dcc9fecf2a50d135\""
   },
   "nbbaier/into-md": {
     "stars": 2,
-    "etag": "W/\"a77ac6db78b1509e9641073811480b8df87b42ac5bcbdb0e87c25acfff587353\""
+    "etag": "W/\"ab0d1bfbd0d3b255ab70ac6b7d8bd953572e0e93dad10698f085896adb0a5af5\""
   },
   "nickradford/ffmgen": {
     "stars": 4,
-    "etag": "W/\"5f6c0dbe71c3d04e2e44ca7ea0bcb71211808c3d8535517f536bc7222422120f\""
+    "etag": "W/\"75f155efead0bcc4e133ce5f1ab6b1c4ea0c70f3bda0ab34906216788fb3cf06\""
   },
   "nickradford/morph": {
     "stars": 1,
-    "etag": "W/\"1f961862c92f59d7e159101cd03bf326a8f4625d9ca1e74652ef30fb4e5a8ca4\""
+    "etag": "W/\"ec022a2af2e0e17ba7985cce032add027ddfa2ca7c79ecd9fac2540f1f101005\""
   },
   "niels9001/Bezl": {
     "stars": 5,
-    "etag": "W/\"01771bd4731cf673d2048f86564b48a8ee7746f3a1ed3b16fa97b443e617fb1f\""
+    "etag": "W/\"5f98b71a1e757107c5a4933133a21fbe3b16ec58413c8af6ea347faf4fa454b6\""
   },
   "nikhilshivpuja/winsight": {
     "stars": 5,
-    "etag": "W/\"e3b5e9674c81b1d0d508c3995f1be77b40627fe675036d53e6d33f7ad33f9bef\""
+    "etag": "W/\"dc7b9438e3e293cd234a9502fdbf3c36e6cd2eb6e6534b01a68f447358347a1c\""
   },
   "nikhilvmahajan/Wyke": {
     "stars": 3,
-    "etag": "W/\"857d54bf31fdd21e869308f8e661e0085a42765f0802fcca3c33deee49761218\""
+    "etag": "W/\"e91deba9a75f18d870d6d373ae521af10e29be49b6b8b0aeea09bcc62031a4b5\""
   },
   "nirmalkrishnav/clickow": {
     "stars": 2,
-    "etag": "W/\"55cddacb756c0ef2cada4160aca1aaa869d8e41e9e135ff6dbdcf464a8c02d4d\""
+    "etag": "W/\"3755f53f1e0b970e3ad18da0627d4748c7c540085017e629334e950e6408207e\""
   },
   "nischita44/boba-oracle": {
     "stars": 0,
-    "etag": "W/\"4ed5509e02060d6e81ccc8120d9f3dc5fa32fcd2f2781f86e14cc00664d3131c\""
+    "etag": "W/\"f5d8dc937a6bcf92982bbc810836a8b81600f331d3d442ffb1d5d0bd5319538d\""
   },
   "NitorCreations/tai": {
     "stars": 2,
-    "etag": "W/\"1f654acc2809d0c21a9e5fc752f1a6a9e60e221a401099b3e5dbe7af617ab194\""
+    "etag": "W/\"da65b915cb672ac397e687ec209ea2c0702dd00f86e7a922b9fbf6016db47bd4\""
   },
   "NLipatov/TunGo": {
     "stars": 16,
-    "etag": "W/\"e8bd073a160d919c2964b58f4feae49491b9989fefbd7ee8f36386ac5dbeff18\""
+    "etag": "W/\"18eb0b1f84eff05078efb3c84432323552744fcef43b11a523b6e525fbb33cac\""
   },
   "nogipx/vzhukh": {
     "stars": 0,
-    "etag": "W/\"4224e5604d7b56f43eb7badacc59a95d98a69b34a899bc8e09e4b61935408c1e\""
+    "etag": "W/\"23f9fd25970377b573c559c362d8a6bca7f02fe8ef4736a0521d773da705ce1e\""
   },
   "nor0x/burner": {
     "stars": 2,
-    "etag": "W/\"997e73b0e113213cfcd7011d687b46eff4809cc397462b2da4563179eef300b1\""
+    "etag": "W/\"73eef8699dd8803060296541a2a3ac7aac86041e50e0d4633a7ec43838e63136\""
   },
   "nor0x/difflog": {
     "stars": 3,
-    "etag": "W/\"365e9ddb375e6a0505e8c07557d3d116e09425387da794a793ba944e3ced91c8\""
+    "etag": "W/\"a9f70700d36bf2b6bc0ab7fa273b432cdeda3eb8741ae50cfbb68b1bc0bcf99e\""
   },
   "NotMedic/PopUpVideo": {
     "stars": 0,
-    "etag": "W/\"9b3a8e22cd3059fc842a200015d6e85a98a933255330bfa2a1325cd1f2923c40\""
+    "etag": "W/\"b59e6fb032a6376848ab60369ab5ad6947ebad2a1f9128637a3c9afd38a4414b\""
   },
   "nymankla/NymPlayer": {
     "stars": 0,
-    "etag": "W/\"0722183adfed2ce0796347a7ac328743f74284b420aa00fc7405a846a7fee3c4\""
+    "etag": "W/\"cc8f620c30beeac7eda938735b5bb30e8ec8adad8dd6d3310ccb7c5b43901b0c\""
   },
   "nyyhao/gddb-sprite-vram-cli": {
     "stars": 0,
-    "etag": "W/\"d96a11ca074d62873768ae75ed5e0da669e92855e36d63a25adffb71701f01c8\""
+    "etag": "W/\"16f852b795bd24dc3e3748587acb377f402a891674d2fc689cbbf51774ce1805\""
   },
   "octostore/octostore.io": {
     "stars": 50,
-    "etag": "W/\"303184aebaa0be23c97d5ab2c8199c0ee60c0398d0151a3c3cd2cf54a09db989\""
+    "etag": "W/\"d2b45cc3b3fd7f334a0e80753f29df84f56154b721d0d8d7ec238f057e1f1dae\""
   },
   "OddbeakerLLC/bash-ai": {
     "stars": 1,
-    "etag": "W/\"4df259a35651a7a55030b124d8edc961cb01793d231d4211c9d1b7dd3d73806e\""
+    "etag": "W/\"87170bdca32b75c4dc3b7e5473ceb62cf05123a6e745f3da37311010d835de4c\""
   },
   "OddbeakerLLC/powershell-ai": {
     "stars": 3,
-    "etag": "W/\"2065afa1b51c88e4d8ee8adff0dabdca39b0f52477737dcbce08e2afb05c8c77\""
+    "etag": "W/\"a5157174eac460e17a21f94acd32457664a299a79646f389feaa444a41b3fb5a\""
   },
   "olegmurinsky-create/match-4": {
     "stars": 0,
-    "etag": "W/\"01125b3c24c27cb07f04e45a07abe2000ce401dba5747453aebcb2049a7c3e33\""
+    "etag": "W/\"22f39604b0e904a0b701d21dbda93fb2d48216bee2be95eee4b97ca938f60cf2\""
   },
   "olivermue/VpnConnections": {
     "stars": 0,
-    "etag": "W/\"249e379621a449efa0f43c5820b9d61af808b6a405b067dc8defdbc8e339e67c\""
+    "etag": "W/\"5502241cdfc460cde7c3c8ce903fefec2c69442ec6eb891a1f443721f7d9d632\""
   },
   "onecentlin/lucky-draw": {
     "stars": 1,
-    "etag": "W/\"1c2a7b09f85f5f3ae970a3d3751374d4c294353339967d26931147916dedbc40\""
+    "etag": "W/\"123998c9fbad3fea353c8a0a4adc84a2455c36d6dad11ade3570e92333652674\""
   },
   "onecentlin/tinytool-image-crop": {
     "stars": 0,
-    "etag": "W/\"abc3acf3c85cfb7d3aa341243ee920ab216f1bc79c7fc41400369f206cb22a08\""
+    "etag": "W/\"83b5bc1726278cff01373edba17f25185776ce1c3ab6be013a01c43c152f35e5\""
   },
   "Only-Bimal/DigitalClock": {
     "stars": 0,
-    "etag": "W/\"9106491871d145845f1d2eece2ef237823c98b1aed95e8786c7670c0522dcc8a\""
+    "etag": "W/\"b24e65bdbcf4cc3afdc0cf36d0de173bff0c1c21cc528139b9e16f686d54cc83\""
   },
   "oradcliffe/bootleg2cd": {
     "stars": 1,
-    "etag": "W/\"a01ca270d36a44d0d28793df0ba102bf42957d69f07c544faca0a2ad3ffd328b\""
+    "etag": "W/\"57ff0111323b1b5aef359ed1197277c9f6d4611263a3077d6e80f354ee38c7f5\""
   },
   "outbackops/DiagramAgent": {
     "stars": 1,
@@ -1809,551 +1857,563 @@
   },
   "pablocolaiacovo/unlatch": {
     "stars": 1,
-    "etag": "W/\"d63f95a73891ce088053622d862a095baf46e39c2172aee81591becd279454da\""
+    "etag": "W/\"c85bf98c35b40e95da3e2871f54ee5d1f6fbaada77085e977d74be9dadac2578\""
   },
   "pablopoo/onboard": {
     "stars": 0,
-    "etag": "W/\"db07338983728388a676087d57f17d72153806dc463651719d6b595fc6ed87d7\""
+    "etag": "W/\"289b654745d448ea2162a970e5c1733415f013d62f36f799a22cf6629f4ec174\""
   },
   "pablopoo/R2D2.NikkoCam": {
     "stars": 0,
-    "etag": "W/\"45db18a3abf1d994f6ef8ba41f5ebabc8f3637e16ba293679a8d274932f12a2b\""
+    "etag": "W/\"039fd14b87942f450ce1677dc8b6360b8ebbdb814f15b649be5b2a689d1009e6\""
   },
   "pagyP/booknook": {
     "stars": 2,
-    "etag": "W/\"77e335d139791ede9fe6036453f120c744fec3f4318dfa8d50825db4149bb301\""
+    "etag": "W/\"c0f78e99660354809edcfbc4aa9a103ce39c587df5481306f9c6481e676b2b5f\""
   },
   "paulospx/some_if_statements": {
     "stars": 3,
-    "etag": "W/\"b59adc456137b74d05495ab07b4d9dbe8aa3383cf9a449666ef65d6e65e36367\""
+    "etag": "W/\"aac0dda3f7262b14f64dcdfb7766572917ecdaf950528f949c1bbbfb79202ee6\""
   },
   "paurushtaunk/mfa-windows-offline-authenticator-app": {
     "stars": 0,
-    "etag": "W/\"77b7aaf328b8ba2c0865d04adb9671f91ae10a09162a25352b28611d66384290\""
+    "etag": "W/\"48ec91af63a344dd6e97260fa327ffd016c171776857866162a535852baef262\""
   },
   "pcwilliams/solarsystem-web": {
     "stars": 2,
-    "etag": "W/\"461183c6c5192826abcfd6976ab70dc57bea1eeea9a7c481c57394c1c2ef61e7\""
+    "etag": "W/\"ec5f9d9975e7924d9ad2ef2b3b38a43014ec1410e689422445d1bce9a481b1cf\""
   },
   "pdebruin/learncli": {
     "stars": 0,
-    "etag": "W/\"9d22e9d9d8603b924054af8d70cca4d6489306777faad17d009a2c19a186f354\""
+    "etag": "W/\"b480b60b4077bd2aed5a124f5ee9d7cb966a35de45e64da9fe48f6ae39b0fa32\""
   },
   "pdebruin/notepadmin": {
     "stars": 2,
-    "etag": "W/\"f3714552db29c3dca17edaa1d92bddf0e820d1c1c269501d6672c7e5ce02fb6e\""
+    "etag": "W/\"0e9dfe1bbffbf6a4fa006574c88867239e956b45ebf4c2a3ed27bca33625aeb0\""
   },
   "pechavarriaa/CrossPlatformAudioToggle": {
     "stars": 3,
-    "etag": "W/\"e4b5e680588032da9513472175af643bfc0824c1336c21717ee77323b81a6271\""
+    "etag": "W/\"4982e01dda0630ca14ccfd2e108a6da26688ea2afa97b61c8bfcecf6c1cb8918\""
   },
   "PeonPing/peon-ping": {
-    "stars": 5138,
-    "etag": "W/\"3ec721ea808a20a12d5d3bd904717892629d99061cba098906f82d38ccbaed74\""
+    "stars": 5140,
+    "etag": "W/\"29a2e8f0f79a09b2478dc046840e3650398bbe5b62d6f5fe02e93afbf97d5638\""
   },
   "petrroll/markdown-to-teams": {
     "stars": 7,
-    "etag": "W/\"79b6053f96397e74fa1be8bf5c359f79c74416b187989823f87f6971c2898955\""
+    "etag": "W/\"65c440acc3c232b6491cf72f6753eac69df47283351b8455cd2bca2c13f27c62\""
   },
   "petrroll/wikrev": {
     "stars": 1,
-    "etag": "W/\"0b9ae41e02d575e70a6775e4ca352b53eae26987d81670a1b644d073ad1e9a31\""
+    "etag": "W/\"ded4e6e62ac6f7f965aa4b8cce8c92d0b2573c76b67d835e329c40da3faea1d4\""
   },
   "phenixita/vpc": {
     "stars": 1,
-    "etag": "W/\"295640a690a77be0654de2af074f0d26e60abad9dff3ad639afe4923f3859440\""
+    "etag": "W/\"56876b5abc934cd627cb40d995f05be7e62b8e5782df324a79e5a6457e49ea5a\""
   },
   "philbir/tap": {
     "stars": 7,
-    "etag": "W/\"f1b5ce76f946bf6a62eb14e1c5a3037a712afe1b69408fad9d32de7a8d4682ee\""
+    "etag": "W/\"3fa2f5d3a7066b0eae554fc12a972de395a1b6d4d0bd904f63a7da978a2030e4\""
   },
   "philnash/time.philna.sh": {
     "stars": 1,
-    "etag": "W/\"390269697630749c606e168d32ecf6b704467f766072d3c887f5004d67c52252\""
+    "etag": "W/\"32cb05c547f40580aa95d9af4d573e65748e6c0dd366d885f4aa75c0ad7c4692\""
+  },
+  "physicalaff/Knight-Chess-Helper": {
+    "stars": 10,
+    "etag": "W/\"41ac96d096578fc53fd107334ed5b9a49e1ac4445a80064735c31035d3948550\""
   },
   "powersshell/CopilotCLISetup": {
     "stars": 0,
-    "etag": "W/\"c56744864221ff226ddf6fe5d82b3744209f298a950c67b2dee685a21bbc723e\""
+    "etag": "W/\"c74fd60ecde8551b60528895dd25afd150f7deda0afc1ae4b0497aace1c2b883\""
   },
   "pradeep-vishnu/Convert-Image-Maps": {
     "stars": 0,
-    "etag": "W/\"35f403c6e2cb3c3f57d9c91b0d2d07db476d17ef6eea80fc1a43e37905461708\""
+    "etag": "W/\"84a717abc55666dcaad7469d63af5fe3e94c4108312bb03972a18a976224bd71\""
   },
   "pradeep-vishnu/LaTeXBox": {
     "stars": 1,
-    "etag": "W/\"77147e4a70d657d1c077f03893a7b380737f1ac05fd467707c1cf5547600aef6\""
+    "etag": "W/\"89e3ae62ff0381557816a463e08bf371d5a774c1edd607bfb1872b8a4f1f086a\""
   },
   "pradeep-vishnu/roarwpm-type-test": {
     "stars": 0,
-    "etag": "W/\"17f0897d89c6e1644183acf34019b1a0bbab02847d663ee7c7162dc715f03577\""
+    "etag": "W/\"d342e70e44a244de869b264bf5a3f688bd3f3ca930dbd51c5bb9018154421a5d\""
   },
   "pradeep-vishnu/The-Game-Name-is-FEED-FISH": {
     "stars": 0,
-    "etag": "W/\"804578964447909db42c6214e5b83cb7673557e40dadc0a5e156abf0c3a91920\""
+    "etag": "W/\"a86b054063dfb0821fa7ee6fa71f08a0e28e084a82436d91b41e35d5288b74c3\""
   },
   "pradeep-vishnu/The-Game-Name-Is-PASS": {
     "stars": 0,
-    "etag": "W/\"78b08cf23f55fa5e13cba245bf7d2d6f29b4fa1aa681180ee6db71caf7773323\""
+    "etag": "W/\"d14ec2cc0bdae8a948f88821d5414b3464f6eef207fad19fe87f70ae0b9a59af\""
   },
   "prathiraj/geotagphoto": {
     "stars": 1,
-    "etag": "W/\"0d794114dce3b8d3503baa0b7146c7369dd753cbb4e1ed7153601a4b9172bc0d\""
+    "etag": "W/\"3bce9c68c03055c23926d848edd58c04e92b89c90c1871b803a3ecd9116a82cc\""
   },
   "prathiraj/teams-quick-chat": {
     "stars": 1,
-    "etag": "W/\"ce5af1bbe82415850b2dd0b8796068b8225823e91736e69009ad04d43cb4a856\""
+    "etag": "W/\"257a86dc0396503c3ae92e2bc025cbd35f3c429b0f4a7d706c35e69b636672ec\""
   },
   "pratyansh-agrawal/promptring": {
     "stars": 8,
-    "etag": "W/\"7f81b9eb518581186006ed48a04052c146e1b11085faf73929b0399ab1ad7eff\""
+    "etag": "W/\"1bd5f67602550f10066bb05d703b4f3c41fdd61f69fb0869db2de5bfcd5e4007\""
   },
   "priyanr/diffviewer": {
     "stars": 0,
-    "etag": "W/\"6c8fc404ed74642ad7ace9ebf5491a37b46cd50a8470bc94ee05e6b2e0f549c2\""
+    "etag": "W/\"40407e65c62b14bf8107c957ed16c1118e8a1b443e66dfe84db5b099fd70f434\""
   },
   "priyanshu92/zoomit-for-mac": {
     "stars": 2,
-    "etag": "W/\"d4234662edddf1ed90eef7a7f88fd1f52446f300332442d57468a8d33af09bf9\""
+    "etag": "W/\"5caf31f1211d549fa04db4f9fa2c41fa754e163ce303ab4619274438ba0b4b03\""
   },
   "rajmenon/katana": {
     "stars": 2,
-    "etag": "W/\"07c80879697ee532f9f4619c5a1401968ad61567e5dc7d3e6e9acfc7d4f6ceff\""
+    "etag": "W/\"e5ccd79e2d23d302314cab7144e01689ec8c70f63ea2025621889d37c0e912dc\""
   },
   "randomsnowflake/nrw-events": {
     "stars": 1,
-    "etag": "W/\"471e5d34d426d5ce4320a0a4285d0988d8f8aa54070d876fd40fbb375d948bfb\""
+    "etag": "W/\"aa2d5aca75e3bed34c0a200b6379a0df4d49d2b88cfbd5cee320e65effcc5243\""
   },
   "randusr836/flac-mirror": {
     "stars": 3,
-    "etag": "W/\"a1a8a2ee601d3a8067e3d85756aeafba52c0845f313655e83e695400f062c450\""
+    "etag": "W/\"a149f24433b85981e263571bdbf4d365563d2c40225648585b3af2ef21ed2fb2\""
   },
   "ranjanmadhu/markdown-studio": {
     "stars": 0,
-    "etag": "W/\"07413446afc51e6a553b066b6f81b1c07532c1bb9beaa5e58d68bcf5b735861a\""
+    "etag": "W/\"820bd0f7f81497b8519f144bfa0ee7b22ba7132b4796a46689fcc76c403ee896\""
   },
   "rcconsult/ppxai": {
     "stars": 6,
-    "etag": "W/\"f880ea378dfc7c5f108d9ef29a8df35f8c9b4c0ce1e8a192c457f482415b31fd\""
+    "etag": "W/\"0f8c311e3e4c670e5e9f343f63199308419d4eeaae555992ef13eb942fad9dbf\""
   },
   "rcoenmans/snitch": {
     "stars": 1,
-    "etag": "W/\"11c6aa069f6d15d9d6600fbfd4542c3a45780ab162f6dbf757da82ff87d5879e\""
+    "etag": "W/\"10ef6200439828855d91e16f6c520f47005630c60863d94db1c898d800848aa2\""
   },
   "relmer/Casso": {
-    "stars": 22,
-    "etag": "W/\"b2a64f874186b3841da8a12a5e49dfdfbb1a70606754441b9e49ae4bbdb21531\""
+    "stars": 27,
+    "etag": "W/\"cfed31d1fab56dd1ea0dc395614a96e3edd454731a63496023351016453e9675\""
   },
   "relmer/MatrixRain": {
     "stars": 7,
-    "etag": "W/\"1f76b6952bdddf83d338fe54dff51f43cb1e6604398a386597a6ed69bba0452f\""
+    "etag": "W/\"5fbd1c1026c3730ad3ac27411d4556a0712b7d2fd9b887e6195153a6189d7215\""
   },
   "relmer/TCDir": {
     "stars": 1,
-    "etag": "W/\"ad25bef2d423d85bf6125c751284d972ef00769e5b39e8e579163b66c557870c\""
+    "etag": "W/\"210c44d3058d9f23d833446c6eaf37a3f0a824256154a9b34d4c1aed13ad650d\""
+  },
+  "repoforai/repoforai-mcp": {
+    "stars": 0,
+    "etag": "W/\"afe9840e5f5003ee6b94a8dcaced80343446b4aed1844a34e459dceee52d6df2\""
   },
   "rgonek/sqlharness": {
     "stars": 0,
-    "etag": "W/\"5a4036aaa34fa5d74e3f30d504a3921065eee56289604cd65f605351e9720a04\""
+    "etag": "W/\"c98a22ff97231ec0ce6b7d08f033b745b70eddd47c01c968cce5e3cdd5ad4c99\""
   },
   "rhinoc/xprite": {
-    "stars": 47,
-    "etag": "W/\"8ab47368070df42e62f84d3146f9c1b70ea82f088713f1388485a25022423db0\""
+    "stars": 50,
+    "etag": "W/\"f3e8f038263840b3b2c4ba5e0654fc8be584534a0356f373db35e400c26b9155\""
   },
   "rishabkumar7/aws-sentinel": {
     "stars": 31,
-    "etag": "W/\"5129e4ab4cb3b4e8ba38baad918161112a735fb0c3b74527dbdc150221dbfd0f\""
+    "etag": "W/\"51b360c8443ad4c2033e01cac14a39e295bae29ee33e1c6b54d379c16c01f6ca\""
   },
   "robertev-ronin/token-tap": {
     "stars": 0,
-    "etag": "W/\"cf1eacd9d4f2d045b2f3299b82c2ac3510be18440c9201a96968015e561070df\""
+    "etag": "W/\"019fe6c2fd203a9e1fa738a88cdbae1859c35029ed9f19a1a0b61d65940d64a5\""
   },
   "robertev-ronin/winscope-mcp": {
     "stars": 1,
-    "etag": "W/\"2a1c64077097d1b2b69bf313a18267193d245197756fb19a969cdc452ec762a9\""
+    "etag": "W/\"e91512e1cdddc24f1803e441254e2fabfe129284e397752bc0fe7afc53d1d9b4\""
   },
   "robertobissanti/tinyedit": {
     "stars": 8,
-    "etag": "W/\"b2a46fb69c628c95e72ac6c3af68a274adf8a72e69ea10f527b2a3d4aac28f49\""
+    "etag": "W/\"061d02e2fce62334352d49998af441bf91a84a723edf7fc75e7fea2d92b57398\""
   },
   "RobQuincey/devtools-location-override": {
     "stars": 12,
-    "etag": "W/\"f0ed7b46baee44bdd91534c0c8354ac96c00f115192216a7c9a6194f4062ac52\""
+    "etag": "W/\"1b07d67df7e5b9481e0dd53a48f666476b959b920c360b9560094421eef09e71\""
   },
   "robsonferr/klicker": {
     "stars": 1,
-    "etag": "W/\"7d8b8c969547781408e43dff029f1ee5a8f9db8cc60bc41ad792e7fc7a717fd4\""
+    "etag": "W/\"a6d2d2df094daafcb56b4d61bf8a2a959317354823a2b9fd3624d8819b283474\""
   },
   "robsonferr/stash": {
     "stars": 0,
-    "etag": "W/\"c27a536cd9509f73fec212092e00c3c08ea5247fed3504e49a39220d81eb5c80\""
+    "etag": "W/\"5a402e120d20f76d782678443b81ee9f65a9bcabc042cc37a3ed4b5d58ddd63b\""
   },
   "rodmhgl/linkdingctl": {
     "stars": 0,
-    "etag": "W/\"94e600be9a2a99003ff446c01bb9fecbf0eabae51b49114c47af06f5bc08b233\""
+    "etag": "W/\"84bdd8278e345dcfc5059dd54483c8a9498878f167a51ed947f1e56859880db5\""
   },
   "rodrimc/display-auto-scale": {
     "stars": 6,
-    "etag": "W/\"3251ba87edaf71c0397abed70bf4cca0f047fde49044c966206d7ac4b87f03c0\""
+    "etag": "W/\"1a5808691f9593c1fb48117543865b1852c673c45124b11d29276752e25846a6\""
   },
   "rogerbarreto/copilot-booster": {
     "stars": 7,
-    "etag": "W/\"1b7712a2f8b1b4eb0fa38731cd3e71c3f14bd0feb655c18b89dc5eecaa355aff\""
+    "etag": "W/\"d62946fdd4c2c40e5c7763c5a4b38651ff11b569c4960e40c96d14fbbfe68560\""
   },
   "Romaixn/cbz-converter": {
     "stars": 16,
-    "etag": "W/\"4e0764101b1e3b48a0d23f344e30f8fccc22487f7a45218023e2b7c6d6f7ddd0\""
+    "etag": "W/\"a1be5fe7d0be982c406a26cc6f445ba7297daf4295f834f2b32731bb60364861\""
   },
   "romalpani/realpomo": {
     "stars": 2,
-    "etag": "W/\"8ff838ee354d5422e51d25c37a76d34e859826eceddd4ac7f38614f7bd645f8b\""
+    "etag": "W/\"5bd9681264e77794a5419d78ff0bce2924ca9498635d58126f5789db58741587\""
   },
   "roschinsky/dotnet-all-about": {
     "stars": 1,
-    "etag": "W/\"92dd53c75787093988fa9a1b60d9e52c1d89d13715efb5ff7943b4c650292087\""
+    "etag": "W/\"09cabbb5b0c47270f73885d1226a82681a62b196e6f1920157ec3df9736122b6\""
   },
   "safedep/gryph": {
     "stars": 186,
-    "etag": "W/\"8f066b9b2b06997ef50f941f534492f0dbc3c030edd6c98d283db34cef4b0e4a\""
+    "etag": "W/\"56ed32e7f08faaba1e8463c14ef41070b9a8bea85eed03337c56789f2de8c1c2\""
   },
   "saguiitay/monthly-analytics-report": {
     "stars": 0,
-    "etag": "W/\"6d0f8826c1263f820667e1eb0fa8ae7df884734d48834ac48da66afafc7acbdb\""
+    "etag": "W/\"a12265b0b454f564b1fd2a5fc8e1d2d365cd789c06c0980762f064e34a90c6be\""
+  },
+  "sai-parivar/kinetik-docx-check": {
+    "stars": 0,
+    "etag": "W/\"5a11fc1837de963e760b3c0b82b1218bcf0397fd5a00a923f47f4608685fef0a\""
   },
   "Sararellano/balizas-v16": {
     "stars": 1,
-    "etag": "W/\"2a9f8c2454afdc7640967dbd1f59499439f2825b440da1edda1dbdddd8435a87\""
+    "etag": "W/\"cd0060a586e9854120d8d52f487139a8883c1be9caeee1421a415146e413e035\""
   },
   "sarron93/raspisnoy": {
     "stars": 0,
-    "etag": "W/\"ced74d417dbdfdf68f78a18ef21e66890f83448abbb2881d432e2b6d1b5b4e1b\""
+    "etag": "W/\"ab71b704777000f601169b8f090e28cb9949a2b1474faaed25a2388efd7ea848\""
   },
   "sasler/TroubleScout": {
-    "stars": 9,
-    "etag": "W/\"59409bcb562cea8b4f32fa377ca2ed0860d0bdab8a5ab913036d83fc272a14d2\""
+    "stars": 10,
+    "etag": "W/\"b69d4f3b2334dd7aa36cf516c0733a3ebc4d4f7a3f990d31cc05006aa1aef69d\""
   },
   "scaryrawr/sl": {
     "stars": 7,
-    "etag": "W/\"3c1e9d957a3f5bcf8677b55ff82f63cef80f0444df011a368d838d50de07a64d\""
+    "etag": "W/\"8304250918bedbc1e1ecf7f2a6986e031d4494fc33495717498081ef08fbbba8\""
   },
   "scrapertweeter3-prog/ai-serving-cost": {
     "stars": 0,
-    "etag": "W/\"008de47c5b43831ccbad1715f0bf8b6e4ac216caff58ef941038ffa695f82a77\""
+    "etag": "W/\"ea8e170f949e5175f368fa483c51becaed470d7547862dbf4420c41cccfd4a22\""
   },
   "scrapertweeter3-prog/ai-text-detector": {
     "stars": 0,
-    "etag": "W/\"490ea208032439ee7be5b28f98bce2a0fdbbca674405e9f47623c80abaf38ccd\""
+    "etag": "W/\"e4b1b375ef17688f858ac4cce5f057ada4a49d8778890b76785e1dd5cdb6411c\""
   },
   "scrapertweeter3-prog/cost-per-decade": {
     "stars": 0,
-    "etag": "W/\"562449ed109ed21b3d08948985ee33e2ddf59bb6ecfb5990c5a874a877451b49\""
+    "etag": "W/\"2a93be2632b7485ddfe8755e8215675ac84a2d005ee81b392b2489824ecf5fb8\""
   },
   "scrapertweeter3-prog/deactivationpricer": {
     "stars": 0,
-    "etag": "W/\"62e3fd4ab7103133c1e08c1d5c2b1475a7af05b892a386f5fee8e0abac68990f\""
+    "etag": "W/\"12c9d87beb25376589ab502d951182bcd43dedd3e5f58e9c3f6c5217012ea6c9\""
   },
   "scrapertweeter3-prog/fire-calc": {
     "stars": 0,
-    "etag": "W/\"85dfb525530ff1c7eeee3213cbcd155db7669dcdb7cee7e527c565fd2599ea8f\""
+    "etag": "W/\"17a20a9a3a2ef08838a25cd5c6e9b12d57a3ef141bca52262a5d3251b5a69591\""
   },
   "scrapertweeter3-prog/fireflavortax": {
     "stars": 0,
-    "etag": "W/\"0d63b13d0a655dcde7acdc7f1b3b8d46af0bbb47a4c34353056030f527a95b88\""
+    "etag": "W/\"a65a3185d8dec0c83bfd972065d5cd992bbcef5e4e8655bb71fec9d9829e87ed\""
   },
   "scrapertweeter3-prog/flatratemath": {
     "stars": 0,
-    "etag": "W/\"86a83eb47b86c733df5948e5e74e8e0c954a5d66713b0861819141d1efb8c0cc\""
+    "etag": "W/\"e4a12e4fd2dff3f41ebfc6dedf2e1e7c5cf122b5ccb408ec76972eea2b5f86da\""
   },
   "scrapertweeter3-prog/proteincost": {
     "stars": 0,
-    "etag": "W/\"708f6388e60f90c509ee18fe016d9b6ef95567cb390d419c8fe5785c47f3b310\""
+    "etag": "W/\"5d75bc59ba92c1cdc7a21cb3f268191f7fad47dc492f16015f51a949ccc62bb5\""
   },
   "scrapertweeter3-prog/recovery-lab-math": {
     "stars": 0,
-    "etag": "W/\"9d9e50063fed73965eaec26c3dad23a36a74a98f216a9258bfbf7b51e879ad01\""
+    "etag": "W/\"2fb1aa4ab10da7dec4d7200b93c1e03221c6e4f97f1df499d2e343b4b3a7fc5f\""
   },
   "scrapertweeter3-prog/seqsurvive": {
     "stars": 0,
-    "etag": "W/\"763aed575e6a6aceef6081a4809949a9a8cedf3f2998519ea49bd9df0dc4144d\""
+    "etag": "W/\"6fbb6adddf65819d2107ee17194f4880c03ddb7376a6f237aa4de1a84867c925\""
   },
   "scrapertweeter3-prog/side-hustle-scripts": {
     "stars": 0,
-    "etag": "W/\"74e8dbae9c695d8f3cd4ede3815ba3de12b851e6c553bb331f0bf56eecaf305e\""
+    "etag": "W/\"3a36b3266d66b6381de2623664bd9e25362bc97f610a9c4927c98587f5d1993d\""
   },
   "scrapertweeter3-prog/urlprobe": {
     "stars": 0,
-    "etag": "W/\"2ee85acfef1419ce29042ee961e9da8140c4b5ba8b1d6b20c4bbe79c59e30542\""
+    "etag": "W/\"bf23390a85a9fff25ceab191d7687862c3dfb23780fa73cce321e9644e413a99\""
   },
   "sdolgin/DHCP-Flipswitch": {
     "stars": 1,
-    "etag": "W/\"d3056ee5d7ae96d2c46fd3c98aee299b22011b490323c80ae90216902a3657e0\""
+    "etag": "W/\"6e8a59310690ea144232e903b0b67d39e9abfa68ba3f57d6d22cb14813dd7460\""
   },
   "sdolgin/KustoExporter": {
     "stars": 2,
-    "etag": "W/\"60a78dee91ad350da1d7d81c0580b5bb6581e633d1cffe3b814b82be3bf71af7\""
+    "etag": "W/\"ba1699ec23d0840686f17c3775b80e725f37a83d4bc5c54dcf417bbcd848c93a\""
   },
   "seb07-cloud/pim-tui": {
     "stars": 12,
-    "etag": "W/\"88cbf799a8043c6b32ea032a2cd6bf44fd3c8dccf50106def89a1b821d4ce729\""
+    "etag": "W/\"7df264c013a5bf9b124e6d40f15c37b45c25ec99ba077b70c42b1ebe07f9a365\""
   },
   "seifip/kilobat-cli": {
     "stars": 9,
-    "etag": "W/\"ae34c6dfe32bc495d57c6fb644d7ff8d2222a8db6efdb54b41cca2eaeffa8234\""
+    "etag": "W/\"aa5e2aa807a343ae8e6751748ba43aafc5be2456c945b847d2ed251f9abf700f\""
   },
   "seiggy/package-update-skill": {
     "stars": 2,
-    "etag": "W/\"c50473ba5bbd25d19c043d9d692df373825f81e8b0b2934e28db8b5d918df248\""
+    "etag": "W/\"34528d335612d7b9ba00b7b8883451a39a57e5f04328bb92ac2c11a2b0f1eb7f\""
   },
   "seiggy/wslc-desktop": {
     "stars": 4,
-    "etag": "W/\"157aa6e502ca0bc9d23db0bb759e6411cc6f8994536773c81129e24fb2909f1b\""
+    "etag": "W/\"2a8770c9b1b576d2ffc25fe6092d5e336f5b1e9c867a08eddebc126c1dfee294\""
   },
   "sejoyce/looper": {
     "stars": 1,
-    "etag": "W/\"75384015f4f2fb372951ec5683a981fb8ea28852a48cdcc96ddc704daa910de4\""
+    "etag": "W/\"9c73cbfe751efa85a57b6025b6c764aa1b95750883bdc5e02cce8c8065501c16\""
   },
   "sejoyce/paint-palette": {
     "stars": 1,
-    "etag": "W/\"4ca35813d58dbdbe8bb219e51a9bc21e9ca520498238cc7d8fb3956187359a6b\""
+    "etag": "W/\"f97ad5d3400ffc8670ba2515607c2a10f89a11a629f812992a170b5583eb8bf1\""
   },
   "seligj95/retake": {
     "stars": 1,
-    "etag": "W/\"567cc37116673d3eb7b78d17f226d773c5bb88974bb681f153c08833b0099e60\""
+    "etag": "W/\"338aa2b0c043c4e8ac2afab75ad4bfcf4cb0ddba64734d1e38e1cab7939b49a7\""
   },
   "seligj95/stash": {
     "stars": 1,
-    "etag": "W/\"88a530d4e472b315e9e06d28f93c1c7fe4ef28dc21fa51b34c685c262df0d3cf\""
+    "etag": "W/\"de5a8aa17911ec4c5f43809b040ffa0a6d1b59181a4a951b1eb4e580922f8fa8\""
   },
   "semihcihan/ContextBrief": {
     "stars": 4,
-    "etag": "W/\"400e3383a355aa44a82fb0a491065f0e1c5c00c8d695fca78803f8cd3a09b88d\""
+    "etag": "W/\"7c9d6dabebccf6a4c0c853717fdcf8acaae0b8533bf952d8298ff08ffe7cc449\""
   },
   "SergeyLukashov/QuinSlate": {
     "stars": 7,
-    "etag": "W/\"1eecebe0561b7b074e4b0af3a57c34af9acd02b803bdf45ba47c3576a7a80c45\""
+    "etag": "W/\"427a6cb6733a5f0f4388309c146ab861bf8bb8716c9452e97d41a24029de5712\""
   },
   "shanselman/agent-constellation": {
     "stars": 2,
-    "etag": "W/\"cd64d77348ca9047b7fb2b32bfc35ffc59ac7f7c0e876cb955ef1edae0b52155\""
+    "etag": "W/\"60f12df06720ab929573d7c2ea537ff1b9584db7820c04bf3a0b121add865779\""
   },
   "shanselman/babysmash": {
     "stars": 271,
-    "etag": "W/\"1019a3ae8748243cbc49499dad5cd63d65defe2d2cd29e849c4ad4126affee66\""
+    "etag": "W/\"a144867cccc4e0d87a9d352900f7e7b0c43560d5a3fbd0cf96de08bdb112e7e2\""
   },
   "shanselman/cert-inspector": {
     "stars": 223,
-    "etag": "W/\"1142e9783303f5cbc813b06d752c31ae09f9b77481a4b7830eac38c9ceb67fb4\""
+    "etag": "W/\"7c49aba68f8039f51ede709b597ea95923653162098fb938b4d7f63f125d20c6\""
   },
   "shanselman/depop-to-pirateship": {
     "stars": 0,
-    "etag": "W/\"dd8addf36ef705dd5c6fdc73d0a4b31b667273e56699c33583599bcb4b8cb50f\""
+    "etag": "W/\"20ca115707e9854be0fe6dfe8f7628c595f7b3d4e968787bd86ccf699adcdbc1\""
   },
   "shanselman/ExplorerGitRepos": {
     "stars": 3,
-    "etag": "W/\"5a1270045dc6997747900f76951f9d7af9e1ecca68001ffb67878d5b5fb152ab\""
+    "etag": "W/\"c580d2e93262c6addeb26cb24c572477cfc7447232a0f973ec86b6c3304baa2c\""
   },
   "shanselman/github-artifacts-analyzer": {
     "stars": 123,
-    "etag": "W/\"44430c8759fb34b77f4f55f3a8e66d4e1573251d0f5e322b3bb68edf8d8f0b0d\""
+    "etag": "W/\"7aac98ee090609773c7c7244d66ca9eec02f17e1153b53b044a5e000bb76749e\""
   },
   "shanselman/gputaskman": {
-    "stars": 4131,
-    "etag": "W/\"4636e50e3d73c02ca5fa6a262b402ef07524bd75a1c9253cfaf89f70b7e7875e\""
+    "stars": 4159,
+    "etag": "W/\"fca3b2ed193d696cf7f9bd751dc10b81e4dc5c0e3137ca5c04ef5f34c2dd7930\""
   },
   "shanselman/haptic-outside-labs": {
     "stars": 16,
-    "etag": "W/\"f3a93f42557b4616293a1f88c88f84251e1d6ff8d51cbd4e1f5285a55d4c91db\""
+    "etag": "W/\"1118575802fe1acb876ba6723bdde2c7c125d55b12d3fc3f4644caa68c1f891f\""
   },
   "shanselman/HomePageNightScoutWidget": {
     "stars": 0,
-    "etag": "W/\"c092da4386617dd71ada33ea60a9fd4ddd406e8138717462ab858d2da25d4b13\""
+    "etag": "W/\"c25fe4effd218ca7d0c2d41e5b47dc0ed9f9c1906a0bfabe745e131b4b1e666d\""
   },
   "shanselman/markwatch": {
     "stars": 6,
-    "etag": "W/\"d9f28a5d04319589d280b9cbf1c08dcdcc799c6d31289cab857d1c9cd485ec66\""
+    "etag": "W/\"2f7b55610de3d97dd97f9472fc9e135a2f46ecb706edf553fdee8a75786553fc\""
   },
   "shanselman/MaximizeToVirtualDesktop": {
     "stars": 210,
-    "etag": "W/\"434b43364b86a432ba7e9e39b4c8ce68604b2e636d1e09b6f1bebad9cb115f7a\""
+    "etag": "W/\"a964dd09ffc08917b80cb600a24543ba46a854460c543f7e13af5a84860a4dd1\""
   },
   "shanselman/nightscout-cgm-skill": {
     "stars": 58,
-    "etag": "W/\"ecf8fd1caf540b23ffa5206ede9b414439a3c4fd5d578be2c2c0f03df5bb9dc3\""
+    "etag": "W/\"6b155be3bc23198373688e8daa46c4c5041e4ab6a906fd10aaac54d93be60956\""
   },
   "shanselman/opencalendarcompanion": {
-    "stars": 179,
-    "etag": "W/\"ac08f190a8535afb2a01c378b5b4cb06334b76007082763bad89b4f22928a7ce\""
+    "stars": 183,
+    "etag": "W/\"3eb8b171d4329b9e104218122ed208a69971b986bbd0b8d27a6fe12f42504984\""
   },
   "shanselman/openclaw-windows-hub": {
-    "stars": 2243,
-    "etag": "W/\"cca8e173234ce9cd1e58a405940123c46031499efc23c79db31773dc65d0d36c\""
+    "stars": 2247,
+    "etag": "W/\"ba08f2554720eef764aaa8696d4fd3a7eb0dee9e80e675be25b48234cbf879f6\""
   },
   "shanselman/PeekDesktop": {
     "stars": 923,
-    "etag": "W/\"8789f8cbbe177fd37ec9f9717ac92aa75df4b80c91e47377f08332b7502b950a\""
+    "etag": "W/\"b9ff20ada37c6c2fd534ad94b6d89e541402068ce17a34b6f82f7c022e7c5138\""
   },
   "shanselman/PokeyForWindows": {
     "stars": 13,
-    "etag": "W/\"cf2834b6630bfbc97b61a1b3381dde5ab6efc881c677d43ee2154714b2f7cdf1\""
+    "etag": "W/\"a03943f041e2b7c2ecb2556d49cf97366a9576c6181ecde34f368455df980f1a\""
   },
   "shanselman/posturr-windows": {
     "stars": 19,
-    "etag": "W/\"3ff54406e9b6111b7052ddef74899e4a821f63cfccf6ece112048ba0701deca7\""
+    "etag": "W/\"a8399e1dcf8a0945a70e5e47763343aaf3a9a461726817c279e50f5bb9a11028\""
   },
   "shanselman/PSforMuscleMemory": {
     "stars": 19,
-    "etag": "W/\"f0a4d17d8de2df2eea2c60f3afdda0267e5fe66dc566558b33d403f5caeedc7f\""
+    "etag": "W/\"6e62fba50baa398b21bdf1a1ae213b542fcded667aa60a818c06586386f4c31f\""
   },
   "shanselman/SmallestDotNet": {
     "stars": 135,
-    "etag": "W/\"5a00448bd79c8c71cea7ad98ef91ab6846ee873ad7779399835db1075e3a4943\""
+    "etag": "W/\"0f1528b1f119b7c4476c9bcabbb6e2d1fdb3bc5793afe5609ee62280029ba741\""
   },
   "shanselman/splitpanefix": {
     "stars": 46,
-    "etag": "W/\"ec6f6d2a9b387f34913b177b636a50f879ff2c9a463cb1ba29c245f3717d37b6\""
+    "etag": "W/\"54c26a4c8c8a8a98268c50d752e8ae59b149a3835d9d8149832afbd3d6307706\""
   },
   "shanselman/TAILOR": {
     "stars": 1,
-    "etag": "W/\"63673e7ea635c40bdb9d6093aaf9ea2b0d51d6d02dfe340ba3c2341c94cb1191\""
+    "etag": "W/\"470b58966997cf4e173d74fbff555cdcd8afcae2b780647fd34d684402329c06\""
   },
   "shanselman/toasty": {
-    "stars": 456,
-    "etag": "W/\"b9010d61334b1c7cb28efdb38b48acc6998b08800bdad4e118ba64acb545bbdf\""
+    "stars": 458,
+    "etag": "W/\"21348cd2f1dad49a942639c6962aa614ffa146dd205a2cffd60900fdad525aa0\""
   },
   "shanselman/WindowsEdgeLight": {
-    "stars": 390,
-    "etag": "W/\"054b20b7d7e217942598bead8c392a774b73906d3388192dde6006e49a52f8b1\""
+    "stars": 392,
+    "etag": "W/\"cfbb3b42159ba87ed7636d50c835a96f048e8e565a42f930054f336a9b652226\""
   },
   "shanselman/winget-tui": {
-    "stars": 500,
-    "etag": "W/\"3f28f7e9c3281b637883997371bbdb0c2c87174ec012b4c8e97b543db0df8477\""
+    "stars": 504,
+    "etag": "W/\"701c3aa0733ea72f5c19eaa37520cd67bfd541ff203392cebcc91b66c1f3167e\""
   },
   "ShinySoftware/Commander": {
     "stars": 1,
-    "etag": "W/\"98bde97236af80b4b3da5be21af36edddaa31965d05ca1360f6bde31bb749233\""
+    "etag": "W/\"8eead88000fea68bb8b01fb8e4ad55b9c36b7b64f5ea6495d9f9cc99e7aabc63\""
   },
   "ShinySoftware/Notcho": {
     "stars": 1,
-    "etag": "W/\"cb02a06712a7ecbd59a42164c1e2617f92b90172f67c7f8bc6dfab745bd94881\""
+    "etag": "W/\"4b614a7817ba4ed91f9b750e41ba9deb60f7d4e94a072532cd982bb65a7f5a4c\""
   },
   "ShinySoftware/ShinyFileServe": {
     "stars": 0,
-    "etag": "W/\"199dcea412cc0cd42115b1de5b1a98b2c75cdedf925066e0dad19eb1aefa742b\""
+    "etag": "W/\"d4e66b36b8c6be14e06c40b4c5e2189160c2d15fc33748dfced56dba36eb2481\""
   },
   "sholman/SQLScriptRunner": {
     "stars": 0,
-    "etag": "W/\"9140371185f736a84b2cbc6e528650acd4ca542a7548f5238983c9c3e883224f\""
+    "etag": "W/\"62341879580914fa1c35fce312892b7a3f7d763bf29dafa3f8a1c278c586dc46\""
   },
   "shrayasr/Defn": {
     "stars": 1,
-    "etag": "W/\"932078c8d9a5f3e978e105dfb4fbcfe1d7877c78f74f7b8493e1492ce882b5ed\""
+    "etag": "W/\"a7684d1b4cc39b5938dd1897af33d9589d7a156e00ba67d4f421b7c769176c50\""
   },
   "shreedharv16/Trace-Your-Code": {
     "stars": 0,
-    "etag": "W/\"4eddf6627cb86aec37a4fae2f3968056758d8070c6758c33c1488822aca6d88c\""
+    "etag": "W/\"cc495351b0082e1360eb311d81dc2dfefa2da52d4e3b698c7ee0d77a6289d84d\""
   },
   "siddheshp/AmazonQ-LogViewer": {
     "stars": 0,
-    "etag": "W/\"a3ac3d6356fd67f6fdc9d41538df93450047f8f6982d835d83f21a39b49d1ce4\""
+    "etag": "W/\"ac8d8494329ac57f8f3614a3941c504336a60610f113b4a8fc6710322459a095\""
   },
   "siddheshp/Github-Copilot-Customizer": {
     "stars": 0,
-    "etag": "W/\"8409aeb95f9c4294614c7d623a6c3a2901592e0c8f8d1939a32e791a211ec2a9\""
+    "etag": "W/\"2d3acf03ce17f13776d65a862d8f61d08f3e20b7f71d1df0b79c33659fe85140\""
   },
   "SimCubeLtd/synapse": {
     "stars": 1,
-    "etag": "W/\"0d8b2f1f70a0af5a691bc1e5dd643649087ab4d011a4675c5272b5d7d78c4aa0\""
+    "etag": "W/\"144cbe5a43fc042c48db2bfe64e11303e460cf2662d63334552b3043e023cdcf\""
   },
   "Simon-He95/markstream-vue": {
-    "stars": 3066,
-    "etag": "W/\"c641c3496f4537e8f911b0adb799b48d66dec7ddabad561c583860c89f93cdb8\""
+    "stars": 3067,
+    "etag": "W/\"2c507f7fbb10cf5b7933617f1c6a1a9c502803d39df5813fa0d6e8553d97974b\""
   },
   "simonkurtz-MSFT/MockAPI": {
     "stars": 1,
-    "etag": "W/\"16df1c6bf69603a82d4a3571113d1d8c4c6073bdc4d91d8c1095e25a70af03d3\""
+    "etag": "W/\"27436e27c113f4b92c30b10acab7b496e4a75b40305dc6e3ea9eebc8d91ccce0\""
   },
   "simonkurtz-MSFT/simple-linkedin-composer": {
     "stars": 11,
-    "etag": "W/\"f17a341102b5ac62997ecd9ef3003c3fc694ccb659854d5accf23894cd6ae9a3\""
+    "etag": "W/\"36dbc2bc10cc345210e12d279f003e8c6b668130e0a2cf7971d4ccdd1a0e7230\""
   },
   "simonkurtz-MSFT/tool-checker": {
     "stars": 0,
-    "etag": "W/\"67622dd24600823b83f65815bd7d65172088e8c283217185341bf21d81a476ca\""
+    "etag": "W/\"5d4f7e24a60ad9ad9ff99ca7c02b9d4223f811b4400250cac6397af38f0d4e06\""
   },
   "slaveOftime/open-relay": {
     "stars": 111,
-    "etag": "W/\"74708d8b624d48774466f2a714a72d8b15f5c4f41647ed679776b9c953ac71fc\""
+    "etag": "W/\"382e59f6df4e7b25945c712a6d3b154026d9a1e974f2d4ed31aa6c6fa8778859\""
   },
   "softwareworkercom/byo": {
     "stars": 1,
-    "etag": "W/\"9e77e891e98cf2ef2158e3c9047021fae9540d754fb1b287434123864da4652d\""
+    "etag": "W/\"c864639abfb880b06d5e70c64d852e30d21ef6155d679c78b1214272a86f1352\""
   },
   "sonnemaf/XamlDiff": {
     "stars": 0,
-    "etag": "W/\"3f0b6e006af09e29646610b229a69a8107ee59772af08cb908a3defdc5374c73\""
+    "etag": "W/\"4721ec5ea0adc5331785a308b727cd3e156f82a4832f02c0f774fbef60499732\""
   },
   "sophikos/free-math-sheets": {
     "stars": 3,
-    "etag": "W/\"4c95bb683eb7cd15933e221c3b3363a3b12e03da32892333049cb865e9bf7441\""
+    "etag": "W/\"ec3bc5b0d30b839609bdc38e3d7624c05c3189d73d7579d5460aa4e567a8be3e\""
   },
   "spboyer/sensei": {
     "stars": 61,
-    "etag": "W/\"a3b8e8e7de97439f4c7ed2b91ccf34ecef185009ba3de7d20bd1d77b95368e19\""
+    "etag": "W/\"142837dc28a5812e9c4e3cc73fc69a4469aab200a2b1d0e113c1e5b9555e08e1\""
   },
   "Spectara/Revela": {
     "stars": 10,
-    "etag": "W/\"600cbc452da351873bbf60e180259e847849db20745be0bca461f54b91935cfd\""
+    "etag": "W/\"da5eb4cc83b17420a29a42a3f95c48c7d8a207a8fe1db0625d22d0e3b2fd9e91\""
   },
   "spgennard/list": {
     "stars": 0,
-    "etag": "W/\"aea87e4e33e309d9b00d165c5ac196bc3ec6d2f7534bb2789bdcb3a11b50cc67\""
+    "etag": "W/\"169947de1c56bfdc1b2d6591f4948c5ff9236f4676e66bd7237ebc054cdc6de5\""
   },
   "sphildreth/decentdb": {
     "stars": 7,
-    "etag": "W/\"9039a5744cd20fdb818c949744e178b9d6c2b39ac9d11a16b2e6312803341020\""
+    "etag": "W/\"6a32413f5f6a9cc60cc83e9060b3059961d9981621f7ff1ec8477d50f10a8f02\""
   },
   "standardbeagle/ps-bash": {
     "stars": 24,
-    "etag": "W/\"2519076db12aa222bbf69396c6a4d743b3347145c77d34d4ed3fc66fdb0dd87d\""
+    "etag": "W/\"24387e8b3be944ddc64d93be8b0849942c26b92f2e3f0316e18ce02f44cdd142\""
   },
   "standardbeagle/scanner": {
     "stars": 1,
-    "etag": "W/\"d590f0bc7854216907267c6ec9fd78eac04a9ed15f1a34e43f29c35c257b5e1c\""
+    "etag": "W/\"46518a19d7ff3b303c1ef2e1befa7bfd28f6047209b3bb67b605f31963b3c53c\""
   },
   "stympy/forkwatch": {
     "stars": 10,
-    "etag": "W/\"58e519b435edd6a20d139c836d29d64a8f8953d68531e57f926065babc188ff7\""
+    "etag": "W/\"22b990f6692cad85463964385ce28ed871a081553c4341aafdb14cdfbc95a10b\""
   },
   "sukanth/mindmark": {
     "stars": 1,
-    "etag": "W/\"e59c67b2419f0af3b66c8f63b4bf2a5fef72a6c787ec3c9b4203fca9dbd707ce\""
+    "etag": "W/\"30106bb911a233155b0eff3dda023254d3f70411ca06cd08c087819a191589ae\""
   },
   "sumantmodak/tiney.to": {
     "stars": 12,
-    "etag": "W/\"34caf99e6810a8de1ff91fbcf95360ffbf8cc5acf9e031279bfc4a517fc0b46f\""
+    "etag": "W/\"99406306d5c7a90f0496b5c11431b452e9e85ed6bcd076fb9b50b9c79872f4c7\""
   },
   "supermem613/ShutUpAFK": {
     "stars": 2,
-    "etag": "W/\"01a94e383de817fd3f544890c09eeb56861b723e5687f0daff99f94351a379d7\""
+    "etag": "W/\"731705916dab2e1607d79ee13190ae0fb53d8734a2b5fc1161c8d962537c84c9\""
   },
   "susscr/yaml-preflight": {
     "stars": 0,
-    "etag": "W/\"f04ea8ff40063e13c00f9ab694da3503b771741393eadee33bcee182ae5f648e\""
+    "etag": "W/\"82e9fb577b94c284a5773bbaec788e96ae3cc9facd4aaa0b1f91a2707780c9dd\""
   },
   "TB1982/vas": {
     "stars": 0,
-    "etag": "W/\"2fc536541924863731be7658113a15862daca228c8895b5517067438f3862fb3\""
+    "etag": "W/\"1c00ffc31c6bd850c4003ad1d80922c348876bea01ea7a3c4722bc112354fdf8\""
   },
   "Tdue21/password-generator": {
     "stars": 1,
-    "etag": "W/\"b3a240c3b5c963cafc4d15de9a2c78864e9f30b01dbc007a0ba6a78efad26145\""
+    "etag": "W/\"d1be12b4596eb36aa58845426f33bb4e0091893c8ff51212a3f00c110e5adb71\""
   },
   "thebenlamm/FAMP": {
     "stars": 1,
-    "etag": "W/\"d06d760403bdb6bb9436c791abe823329a39875b513bf282312102a2aec5e4ff\""
+    "etag": "W/\"77d0c161f28cdacb95cd4929aa7cc3d4dcf7132afd5d5914006a77752ad3fbf8\""
   },
   "TheBlueSky/dotnet-venv": {
     "stars": 6,
-    "etag": "W/\"b29c0e2f3d1da2b68e998103cb034df4255a37652e87a79184bc5c242b588359\""
+    "etag": "W/\"599fd18088cbcb2d378bc456a974bb982e97cd6b0f5b7280dd6bca7fe9524e5e\""
   },
   "TheJoeFin/Simple-Icon-File-Maker": {
     "stars": 276,
@@ -2361,351 +2421,355 @@
   },
   "TheJoeFin/Simple-QR-Code-Maker": {
     "stars": 120,
-    "etag": "W/\"7ec931b4528c8830c03010bc6b03c4866743b6cf543c6ff26d77615ae4547b5b\""
+    "etag": "W/\"f434e4c76b87c30931913253a16de9af28707129f7d4bdd0f4c6056456293c97\""
   },
   "TheJoeFin/Trdo": {
-    "stars": 260,
-    "etag": "W/\"53679080466faf468b3783a24df7e131e71985c0b2ce756a8df2caf8ea9f3118\""
+    "stars": 261,
+    "etag": "W/\"d3cbd9b8f9ad734d4a309f03463ec3b41aff7f8dc9e2097e8185a65fc292ca49\""
   },
   "thgossler/AzTagger": {
     "stars": 8,
-    "etag": "W/\"3e33c937b2dd46bd96e1a2392ffd132c48655078dfaabace0527e1829de9f7e9\""
+    "etag": "W/\"fff9151a2191d57c723bc128a666f74dc0b9a2a52d8702f43595bc88bc20dc9e\""
   },
   "thgossler/md-table-buddy": {
     "stars": 2,
-    "etag": "W/\"4cf984510e7b52a71830c70fa84c8230fcd6dabfa67c8338fc985873e08ad276\""
+    "etag": "W/\"937b88ed2a8438e030b81a98ebc5f8f180431f70470340559d750a061cb58be1\""
   },
   "thgossler/mdv": {
     "stars": 13,
-    "etag": "W/\"85956025a7a008f0e6eb0984b14126179cfbb1afb26e0f6ef0093d39f9346c5b\""
+    "etag": "W/\"4c4fbe2a8d00a504da3b02c0a54ce6566dcb50089ab94adbbccc8589ccd691b5\""
   },
   "thgossler/WebPageHost": {
     "stars": 20,
-    "etag": "W/\"857337aaececad0c7168f6339962b72f97718a1aa38a8d2e0a64a31c72ca6212\""
+    "etag": "W/\"a945b29d6939de49b83c9409ffd01ab0774b487d7080d6829855399f3d432eeb\""
   },
   "thiagogbeier/urlclilangcleaner": {
     "stars": 1,
-    "etag": "W/\"8c108c341aa0120d622db497b0c799df24dc455c381ecbde334b4f9ec47f9318\""
+    "etag": "W/\"a467daaad35687bd01885801b9009cfaf28bee9e8ce6dfa7e2a5d22dc5bb406e\""
   },
   "thomas-taylor/password-maker": {
     "stars": 0,
-    "etag": "W/\"62ba2d420c9db76ac8ed951e0349e53098bbc007a6dc71a602f6ce4b33bb2c05\""
+    "etag": "W/\"373e3027348a3b39c06e1662600720b8d41a4dd6405792f8ebdc2c4a6dd4e786\""
   },
   "tiborepcek/tvnviewer-helper": {
     "stars": 0,
-    "etag": "W/\"960305efb31cd05035f00adf2d4df2376a57ac92b3298950a78f6bf37070111b\""
+    "etag": "W/\"cac5b52d35eb5255eea554b9faee97bec447e7772e9c388d8d882f6c03df1f0d\""
   },
   "Timmoth/page-squeeze": {
     "stars": 3,
-    "etag": "W/\"285a63d648f1de881cbb4a80fbad811951e80d5404ce32c0ea523f77dab40314\""
+    "etag": "W/\"2dcfb22cfeb5253d229144016c23adb8b97a6082ac2e45052fb58e4a45d7399b\""
   },
   "Timmoth/RackPeek": {
-    "stars": 1873,
-    "etag": "W/\"1fcd15707fe73b7a9eaa8e70ef56326b7424695aabaef87898ecaed12b1309d9\""
+    "stars": 1883,
+    "etag": "W/\"5bc4a94542a76973f027795cbaa78705233a3f28fc325b4e85bd0ec3bad1149a\""
   },
   "timschps/copilot-journey-tui": {
     "stars": 1,
-    "etag": "W/\"6b473a617e94a46615e1ede45d7d9a75538e77ee7c56292f5d5e1da8f3519222\""
+    "etag": "W/\"c5180d790452ce6cc93707259b38f89faba59acddd6d970dea2bcfc5aea8323f\""
   },
   "tmcknight/bridgeview-ais": {
     "stars": 5,
-    "etag": "W/\"6729e36a0eb9c4ec449113c224a7c0c1c91842945ef387469d0812135731e5d4\""
+    "etag": "W/\"736842119db7b7a6e4d6b55796d8b1ad93833b895d35e3587d5181f57d761782\""
   },
   "tmcknight/imposter-game": {
     "stars": 1,
-    "etag": "W/\"f6db93d8b1277530b35db51840f11c60477efa3070b57c5a1f50c93fc7e40f3b\""
+    "etag": "W/\"44fd3bc3550b67e89a9ccb1dcfe090236c658afdaa29af3e5b21f5a7798a4a9f\""
+  },
+  "tn8or/QueueCumber": {
+    "stars": 0,
+    "etag": "W/\"5b8ca7fe2581dabd53ab7d29e27b8fa27fd3f9a632f40560c500b03318fc9c9c\""
   },
   "tndata/CodingAgentExplorer": {
     "stars": 55,
-    "etag": "W/\"5df7c7ef49d5d8fbc5bafb5cc4701d78566d93590b9f479c8dd5b242b06678cc\""
+    "etag": "W/\"a543317fd89eba93eda2ce6ff9a99ebd8cbedcd343a2bcc22bb28ce27512a58f\""
   },
   "toddwhitehead/ptreegold": {
     "stars": 0,
-    "etag": "W/\"19276b321a330970901e56642f49d3a6186b9c24a3a202439d9978e90063e5ba\""
+    "etag": "W/\"04f911b8b993dabd32c5e745b740d49d4de1343341ced3034a9a4947599648bf\""
   },
   "tomgix123-dotcom/ARCA": {
     "stars": 1,
-    "etag": "W/\"2c69f1e0acf306006df8b6c43b4beae7266334b8a0950105e93d0923150cf0db\""
+    "etag": "W/\"8e0f6680dbb90b24ad2b360a01ad4d4819586a47b18fb2c37c22f29a6ff14c5f\""
   },
   "Tominick/dangeon-cartographer": {
     "stars": 0,
-    "etag": "W/\"4b447bd3466acf6c168ef94da433f6b3c70ac751ce618c7a4384f1edee491fe5\""
+    "etag": "W/\"e0c74f83ea29e4d92ed14249eeb828022a7a4e5336d787bcc60adc6e8c863d67\""
   },
   "trackd/fullscreen": {
-    "stars": 5,
-    "etag": "W/\"d5bdec93c565b0dd516c5f9bc84555f7cde905cef1189b9f51a293e16f860f2d\""
+    "stars": 6,
+    "etag": "W/\"79e7e09e25d74178bc10cd56b42c1881a9b5b575bf3736a38e69f44a8c9abb72\""
   },
   "trackd/Sixel": {
     "stars": 62,
-    "etag": "W/\"ec3798a0aa689889f66e6650a2a60e106fd969e082715c800de8b0837d20b18f\""
+    "etag": "W/\"4139e6fac10a1b39e11c8c4e07d5ec8a29b80f77971476968d02b6df0faf4df2\""
   },
   "trackd/Statusline": {
-    "stars": 6,
-    "etag": "W/\"a23779ed087f3d8c5c53bd10c3126a5ce9650c832faff13c7fdbf3f4baf79b57\""
+    "stars": 7,
+    "etag": "W/\"042b2d2220c2911b1e13059876c4dca29db89004540046723d52800d7fdb086b\""
   },
   "trackd/TextMate": {
-    "stars": 13,
-    "etag": "W/\"c0de46f343c83d7d4691f80de0044e23a7acf8951a6ebfd1205aac51427ed5af\""
+    "stars": 14,
+    "etag": "W/\"bc030a03bdf0258a95aaadcb802f2eb75ef5c9cbea5ae4ce57e5449e3dbf8d86\""
   },
   "travis-mcdevitt/pods.exe": {
     "stars": 1,
-    "etag": "W/\"556aae4e3a8ea1596aa0698d15c813c6606845d2fcc23122f18c7a765304e165\""
+    "etag": "W/\"7a03cf7355233fd66f8d2a19abdd802937f38b656a35783086d29d9316695643\""
   },
   "Treit/ComplexityRipper": {
     "stars": 3,
-    "etag": "W/\"3b0242774bf62c4343b9efdbf5dc7f7e0ff5d326368748205d314e2f211088be\""
+    "etag": "W/\"9c8976a4bff2620603e1e47161adc8fd68f96b9c4ba564b8a9cd179c072ddd67\""
   },
   "trondhindenes/folia": {
     "stars": 0,
-    "etag": "W/\"6a9bf9a820e9ed9fed414c8f48b46dcb988678f794735c695efb9d5e279d8197\""
+    "etag": "W/\"ea7ac6f769813429cc5eefcb9808c92b7c61bfb8c01a7070e0647c7ad9eecff3\""
   },
   "trondhindenes/pleph": {
     "stars": 1,
-    "etag": "W/\"30755cb35db8db49ae99f98cc8e28088b96a0c919ee219ec84e8dbc291018a7d\""
+    "etag": "W/\"7190fe6ebdf4367361fe9d032b64f86854e89ba3ceca482738067ba4d23bb639\""
   },
   "trondhindenes/pogo": {
     "stars": 0,
-    "etag": "W/\"793aad914e3ce7af731024040872a8684c428ef1d2b2085af06ee8256bdb9343\""
+    "etag": "W/\"f3ff43c776acdbe470a867985d8651c4383b9d64af1ede37de3bd89cbab1584b\""
   },
   "trrahul/MelliLex": {
     "stars": 15,
-    "etag": "W/\"bd0b36d2d432fb3dd66faa6094330233f4a51f76340d3cfc4293281a908e4540\""
+    "etag": "W/\"ba50ae5d1552d2efce84831ba5454748beef7edb6ca2c8052cd5f3251eac1260\""
   },
   "trsdn/mdviewer": {
     "stars": 13,
-    "etag": "W/\"58e7a4770b828c36b5b61d46569610e4db258eb4f9ed19be65b7fd6ed684632e\""
+    "etag": "W/\"408967a5fab2027ee3cdb8372b9015088719ec825caa06f86e6e3dfc874ace18\""
   },
   "TSchmiedlechner/TaskDeck": {
     "stars": 1,
-    "etag": "W/\"d541746c3d711f30de5daa42c1bf7d498cb207c5505229d1f948209fce575054\""
+    "etag": "W/\"4051cac7b4ee669d454c12f939bc46edbec0d20652d9c8411ec972f536db3fcf\""
   },
   "tsjdev-apps/image-convertr-avalonia": {
     "stars": 1,
-    "etag": "W/\"d3be039eb9409f2af96aad34120b3a56203cc1a7072fe7200811af7f4f1623e8\""
+    "etag": "W/\"d1e62b689b1df2b7ef58a8001e4a14302ee1af28fba8e2902c88d25b72d5f67a\""
   },
   "tsjdev-apps/image-renamr-avalonia": {
     "stars": 1,
-    "etag": "W/\"b43d9615d31792c9560800120dd5fb0f2f42ba3a4839fc7ed257ff800461234a\""
+    "etag": "W/\"564cb0dd6b454098415a0b05f06e49edfed8e4c81a0780d08e4d4d5990a9b939\""
   },
   "tsjdev-apps/image-resizr-avalonia": {
     "stars": 1,
-    "etag": "W/\"c458c1bc942cc9320fa0cb2f2357271c6870f6c9f2a66a31e5d5c65e6124b14b\""
+    "etag": "W/\"3d487af22f4beb450ae27c6707f2baa5db1a2cf21fb21fbb579b6b2458d4d505\""
   },
   "tsjdev-apps/image-sortr-avalonia": {
     "stars": 3,
-    "etag": "W/\"2bce0ea87e0c56ba2c3af4a473422c2df905b7d3517b58da6df907a5c8022597\""
+    "etag": "W/\"12d1de40b64efa1eea442fecf96d4dc89d00828b2b6aaf2e84d5aac8f81cf0bb\""
   },
   "tsjdev-apps/piccaptionr": {
     "stars": 1,
-    "etag": "W/\"b15f78408698d4712a2e4a87ae20c3976dac1e359ebcd4fc078083f2ce269719\""
+    "etag": "W/\"92eb9be54a0347f440776d4dfd1fa67b0796a33ce664ffdf44e8fa278007cb08\""
   },
   "tsjdev-apps/webpconverter-avalonia": {
     "stars": 1,
-    "etag": "W/\"b6e8d8ac8d88171264772c0dadf506b93e65028a50e0f34d0a3c96c35d2e8aa1\""
+    "etag": "W/\"b253a438b7aae0416efc53eee6bc681bec79cf50aef7ff6ff98496ab8153b351\""
   },
   "Turner-Levey/agent-instruction-drift-checker": {
     "stars": 0,
-    "etag": "W/\"42f58b1ea8e61360f106878407a31f4fdeb1dc719b0c569a3a01684e38b67606\""
+    "etag": "W/\"ca227481db61d37e6e35aca63e2121d9a84b9017b968d8edcbc264cb8ae987bc\""
   },
   "Turner-Levey/agents-md-repo-readiness-checker": {
     "stars": 0,
-    "etag": "W/\"485c82300f0f90a0616410cad1328261089c974306dda4c6beda6af39eb4a956\""
+    "etag": "W/\"19ffef2527e1ab9fbf1d8ad6aee706c2844030d2ed04fc644aabdd4832b99e57\""
   },
   "Turner-Levey/ai-crawler-robots-builder": {
     "stars": 0,
-    "etag": "W/\"9c33df72d0af51c7fae43c73e238b720493ad6da1349e2b32a18077ae6ad7ac6\""
+    "etag": "W/\"83c34a5d81334ee7bc58830717b1ff3d1b048bae164db6f0534fefde7f07613c\""
   },
   "Turner-Levey/claude-code-hooks-settings-checker": {
     "stars": 0,
-    "etag": "W/\"9d37a4a7bf2764bacda25ac32489209ef89ed1b97ef302085846c0ab23b88878\""
+    "etag": "W/\"521f23d0066360c9126c6e885eb863b1b2453fb7e5405e84157dfae8c9e80a6b\""
   },
   "Turner-Levey/foia-deadline-calculator": {
     "stars": 1,
-    "etag": "W/\"8f7a604750d980eb676dc75a73f6392947fa802fd84a29bfbdbe8dd6658a65bc\""
+    "etag": "W/\"310259b4cb76b7678a084d6f00e6d78ec57853d05af0dd9e841379889da4d3ec\""
   },
   "Turner-Levey/form-d-deadline-calculator": {
     "stars": 0,
-    "etag": "W/\"1efd1d44f581f11b1ba6ee293e6e73a14e217c0774186a3c3d97042ea969407e\""
+    "etag": "W/\"c6a539502e255d8a9e27087c93d174675581dca2a32d55caffff07f4f2c6ab65\""
   },
   "Turner-Levey/indexnow-payload-builder": {
     "stars": 0,
-    "etag": "W/\"204a83fb530a30243661186ba473494aab5a53e5c65eb056589b47b014fcacff\""
+    "etag": "W/\"b54ff967811f05a51419a4bbf0328c90d05fbcc3b3a34befd19071ff346737e7\""
   },
   "Turner-Levey/kev-deadline-planner": {
     "stars": 0,
-    "etag": "W/\"498bc53a7109a30b7ec5ea54f1a7b95024eeeabf101d2501d00dde62a675d764\""
+    "etag": "W/\"12f7b3cfdef8c4912a33295f366d6d97500f8ea534cbeb7f5e08772c6cf83ee3\""
   },
   "Turner-Levey/micro-saas-runway-price-floor-calculator": {
     "stars": 1,
-    "etag": "W/\"cbec12d7269cd21d01cbf0ef7ce46cb7a58f0af55a337b17fc27b4266400f114\""
+    "etag": "W/\"9241b12caa38180559e9ed9d8c0fb70cc0364e4ca868dc14a5b2f538465be44f\""
   },
   "Turner-Levey/saas-pricing-page-confidence-checklist": {
     "stars": 0,
-    "etag": "W/\"2cc7943ef5cd044d3b4cc10ddfa1e41950d38c9ff5073f628d7d4f85c70ee5a9\""
+    "etag": "W/\"419c74ae136c25762e540b55ba6c571d9bc195d4abbe30c3b31cba7283f44b91\""
   },
   "Turner-Levey/sec-13d-13g-deadline-calculator": {
     "stars": 0,
-    "etag": "W/\"b7f48abc8b56acca143164acc2eb54de3f826c5f43c649f38cfb2bc74cf1ef32\""
+    "etag": "W/\"be8f6a8eeeabddc7269a2f43a8369e788ba5bd7a585dd4d06f7a7b3eca93e609\""
   },
   "Turner-Levey/sec-filing-fee-calculator": {
     "stars": 0,
-    "etag": "W/\"e2625338e4c335ec0ff57b0eede5eb2237dd978f2e797ea340d04a8e024e15d7\""
+    "etag": "W/\"5ab480c742df7da899d6991b3bb7bcf7ea67dd26fef48ca5b79aad08280b8138\""
   },
   "Turner-Levey/section-16-deadline-calculator": {
     "stars": 0,
-    "etag": "W/\"98abb9da56d1e77aa60f97c1c26aaea99bfe430ddbe3ccea5c0bf0c2a40d03f1\""
+    "etag": "W/\"5187518119d7abdc7151acfb1c3846176c160e6de68c8b05a135328caaec83fd\""
   },
   "Turner-Levey/trial-to-paid-conversion-sample-size-calculator": {
     "stars": 0,
-    "etag": "W/\"6194589436bac827807cb19606e53b15898c5e27e21011637a254e366180b0ee\""
+    "etag": "W/\"14a6a7076a54e8db305a7a444ee77ce55eca6399d170525f6cda9249ddc837bb\""
   },
   "tw40210/FROAV_LLM": {
     "stars": 1,
-    "etag": "W/\"8f479bb2a767b392e9fdac2f959d17186c9bee2cc63a556d0978e4a799e9d2aa\""
+    "etag": "W/\"ced7628d5e16dc6de16995a128a2e2e776207bb720e6b2c216436006d8249ace\""
   },
   "twodawg/DoodleAI": {
     "stars": 1,
-    "etag": "W/\"bbceb19c041176a6ca93963a260a4d50b52d154b7caaa55ee0704fdd8c3ff6b7\""
+    "etag": "W/\"af46c4f26f0a98324fdf4be2bab47b247debe03422ad101c8b43c034b8aeb15a\""
   },
   "twodawg/LayerProWeb": {
     "stars": 1,
-    "etag": "W/\"e2f9b8ba9ffd6e03b044cf059a99720585313f3f339c8ddfbc7d080bfe41ea44\""
+    "etag": "W/\"753b633dfb2a310f511b494f82c42ea51cdd1c852fa100a593aa185d76090290\""
   },
   "U-C-S/Hurl": {
     "stars": 485,
-    "etag": "W/\"ab11fda707ef64b092c4ad8e1c6cdef22679e673bdedcb76e07ba1b2523106be\""
+    "etag": "W/\"0de4aee702462225d9756c4b148ee36fedd755bf62ef211a7ae37a405482fb26\""
   },
   "UiPath/graphtty": {
     "stars": 14,
-    "etag": "W/\"ef82a571f48772d8692379eab5217bdc6c62cc0680b9cf1b894f90fe6ffcb424\""
+    "etag": "W/\"3f5af8ac85be0bdcb5974e2caba7166832b97c74bdc380f0e5469bffb930611f\""
   },
   "unitMeasure/x86-asm-formatter": {
     "stars": 1,
-    "etag": "W/\"fbbca4df190a57ab796e83345179cb3d480b21dc778aab0545f8478ae10ede77\""
+    "etag": "W/\"24a8360b6c94e9db5afc4cee65f23cc8d8234207fc5108d9c19f0127e2dadc12\""
   },
   "UstDoesTech/last-letter": {
     "stars": 0,
-    "etag": "W/\"879f36f240fb6920af74859972183c3977d5a86f0e2513214282deb9f5e170b5\""
+    "etag": "W/\"159f58fe7d3ad4ebfaba140c4f896552559834fd844b49835a0242f88ce4ece6\""
   },
   "vabs/caricature": {
     "stars": 0,
-    "etag": "W/\"6ebbb1dce12baac6b1a92a7213867628f85fcd951eb9cffa09e32cd953531515\""
+    "etag": "W/\"3fcd4f7cf280ad51bb2c1aa441b33296232e0f85e6bfc3469556bca24a4f6a2c\""
   },
   "vbyazilim/basichttpdebugger": {
     "stars": 3,
-    "etag": "W/\"a2856412716085d5e300c3dd4d2693a963e3b9756b22bba34760f61fe2728736\""
+    "etag": "W/\"f81d36d6d514c923a02acc26195a2a59a84eebad86c3fa4796d5ea1349ccfa81\""
   },
   "vcsmemo/vidsizer": {
     "stars": 0,
-    "etag": "W/\"0ebe788acb673d4fb1f70ce510ac65ad5e74d8d7847d239776aead8ebd0ed254\""
+    "etag": "W/\"019690a55e3a1e4be2abeeb9271d2e0f8d3097a3c6acf64f9438073699bf9b78\""
   },
   "vicslive/F1SimHubLive": {
     "stars": 3,
-    "etag": "W/\"7d7f92a43f854a726d0e84f3629316d08ffb7d9b6d6ef08294cf13224c07f1f3\""
+    "etag": "W/\"b31ee927950bfbf7388334cad7f87572a9fac16426d0d3faedc2204aeebac775\""
   },
   "vieiraae/clip-sidekick": {
     "stars": 1,
-    "etag": "W/\"5659383137080f74599a7824d9cfebb69314f8ea39fb5f1716241a24aa264153\""
+    "etag": "W/\"0c19b26ee0590ec0b3c92f1ffdc6ab2549c6a1098d24d896c83ca95ac5419d8f\""
   },
   "vigo/git-init-githubrepo": {
     "stars": 10,
-    "etag": "W/\"2dd151dcfe8556ba9639ec1bc4cf902c55e1cd8b11d5ee5f0016e520477594e2\""
+    "etag": "W/\"32daed1fa19792bc70a4d53a0cb42bff0cea6b00dd9b938c3017eac972f8db9d\""
   },
   "vigo/leech": {
     "stars": 0,
-    "etag": "W/\"116ffe22db55cbb51d6c286645ee28a9604bcb97ed8c6f765fc6b661299321b8\""
+    "etag": "W/\"23db76c731e182d5302146cddf0d06dee78af1fc0ab992dab0e94aa6c1eb6441\""
   },
   "vigo/lsvirtualenvs": {
     "stars": 4,
-    "etag": "W/\"ad9bc4efd41ecce6ec8ca78a9a55e3603234480fea128c44f6d16e4751470b55\""
+    "etag": "W/\"27a6503acfbeccdedb775cf1b3107445b994055c04a3fe861348831592d8a242\""
   },
   "vigo/statoo": {
     "stars": 35,
-    "etag": "W/\"3d7d5016b85b7e56391d17b30bf18bf56a6eadf35abae15cc49bdc55d77c3531\""
+    "etag": "W/\"5e60e6df85589e63afbcb0727b928bc7d47cd26a33a0fc1aa6f1319eac086851\""
   },
   "vigo/tablo": {
     "stars": 5,
-    "etag": "W/\"621b142b96d97a3edfa31dff8b8d53150dee5098baa6f1f3daf2b8fbe0cf33a1\""
+    "etag": "W/\"cf11929c39e8155eaaa8020027b4a30201c75afbca75e2a8c9612a9f12e7f1e3\""
   },
   "vipulgupta2048/unlock-pdf-mac": {
     "stars": 0,
-    "etag": "W/\"c615778c8f45d629dea9be6d5df4db481907d2166dd057b15a16f8886abbe0f3\""
+    "etag": "W/\"81690d3190c1639507535fc480b62b7bbf30524d6e41bb142904594a4f2aa6f6\""
   },
   "VisualBean/turbo-waffle": {
     "stars": 2,
-    "etag": "W/\"fb5cef698e380e3d7494c57b4ab696461e1fc2a70e6443dd7ac23f2331baf865\""
+    "etag": "W/\"da4937f0f7d43ffa191a76e5feb5f6940bb6c2a0605850883244c03e1999ee51\""
   },
   "VitSimon/AntiStegText": {
     "stars": 1,
-    "etag": "W/\"ed19767ca00ab19141e93595a38caa2185dfc25d6ddc5c4dcd823b94d29cc24a\""
+    "etag": "W/\"9b431ba9cc4d7d08aaf93ee018df10f06a7df104b58f27bebabd431872333b05\""
   },
   "VitSimon/urlshort": {
     "stars": 0,
-    "etag": "W/\"797947263b989b0eac4860cece769cc349765db0d840f2cdb682074c3f5d1775\""
+    "etag": "W/\"851cd021be228f8f08c9b6a67bef5f61dd7b015fc5a890e7a1d78ca40e4e5508\""
   },
   "vpshostreview/vhr-vps-benchmark": {
     "stars": 3,
-    "etag": "W/\"138fcbb6b226d44d5390219abd3c71b76dacabb08ffd3205fda32e4269e5bd43\""
+    "etag": "W/\"9cc19b2c70a4a0bf443b995e4e576d217d40f3b24933cc1e44ebf0b1ae800788\""
   },
   "waldekmastykarz/atifact": {
     "stars": 6,
-    "etag": "W/\"9f90d8cc99b31abc742b36787aa3e2661b5930a6870cc73bc213e2ba50142a12\""
+    "etag": "W/\"2125caeb8a1f017a357d7710cdf6dad63fba049af0ca2715627c6866fb54bd5a\""
   },
   "waldekmastykarz/gitload": {
     "stars": 6,
-    "etag": "W/\"7192b17d5306f2411985229f1852862ae32a86a11cba304646dc482536ec3212\""
+    "etag": "W/\"630273c4586608e499cb1d3bd18127d1747eac8d38c83b7ce2a5cbbc5a905f4c\""
   },
   "waldekmastykarz/jsonck": {
     "stars": 0,
-    "etag": "W/\"dc2dbe0488c9b902810574b4019f86f4582b871fb6b7b9652e10655cd58f2f6a\""
+    "etag": "W/\"2e9b8162ba8e34dd074604b4e9487625805e32232e841d1f62aba356935c5f6e\""
   },
   "waldekmastykarz/jyml": {
     "stars": 0,
-    "etag": "W/\"65c102f8cb709d003627b17fb36a874f9047f6eff5d36e6a77d6110d3d3a756a\""
+    "etag": "W/\"4430eccd20b0c70df084bdfa9a07fbd6b3e39536984969ae3e6b837ff883a990\""
   },
   "waldekmastykarz/mdstr": {
     "stars": 0,
-    "etag": "W/\"d738c5c6ad07745bb897f85afe064492f440dba5355ea48fa6d8a032dbac6afd\""
+    "etag": "W/\"020c94894f08eb3d348223bd5f8a0f86647bd566988c1905f697510ba3a76b2c\""
   },
   "waldekmastykarz/proxystat-win": {
     "stars": 0,
-    "etag": "W/\"ee84ba901d7350be900c67632b65c3bdcadae6146851f65f17485272adfbe67a\""
+    "etag": "W/\"30866c853eb4709f3e0e85b544d46cc171d6ec9fb4a4cca5137dcae8e212cb55\""
   },
   "waldekmastykarz/rungrep": {
     "stars": 0,
-    "etag": "W/\"9e61fbd5da0eaca106d8409dd1f613bb6b55a23435f1c1b47ea4a1f1ceda8455\""
+    "etag": "W/\"23cf2943d8142b6d095586f44094599179fde3a171e8c978cc7154dbb68f8994\""
   },
   "waldekmastykarz/tokviz": {
     "stars": 3,
-    "etag": "W/\"ef18d0ae3f5a4dc85d6e21b6c1208a047cc926afc8d80ec93b9dd148cb0a1d51\""
+    "etag": "W/\"076342038510e515159adc9a1d2271722d5408e9daf7b43e641ec195408c2fec\""
   },
   "waldekmastykarz/vsc-atifviz": {
     "stars": 1,
-    "etag": "W/\"6371333edfac615e75a7326657f8cfd7ea333049135e8ccd9171408c9c77e5c1\""
+    "etag": "W/\"85531bccdc7e4e8f58c589aa4232a6c29bd0048222c228aaf3145151f36da7f5\""
   },
   "wasichris/visual-focusing": {
     "stars": 0,
-    "etag": "W/\"f9b342578ce0779e1036be03c1d002d9a21dd8335f0f7b5445a04f4bd2f48497\""
+    "etag": "W/\"6b9b58e25bdeac8425811dd7b43d513e8389a062a8be15c2303f414a0c7725cf\""
   },
   "wertzui/DotnetVersionReader": {
     "stars": 0,
-    "etag": "W/\"c3aee35068bff50fc7dd9997f34e77f90a6caf31769cae800b623fa22c763476\""
+    "etag": "W/\"ffde9ec3e741dc982bfc01084fb18955012ce6a3034fba3265a55f06ad782737\""
   },
   "wi5nia/noaislop": {
     "stars": 5,
-    "etag": "W/\"f92760dd7ef164fae3c34957fd4ec3575736c0779c3cdbea2bd6751962e78df0\""
+    "etag": "W/\"833ac6c0feaf767257a74177d93936bc113eb60daf95c000fb62c940af5ba1fe\""
   },
   "willibrandon/dotsider": {
     "stars": 5,
-    "etag": "W/\"8156372ec63e711c2a0e887ed626c1daf1169bc201eb930e7bee26c2afa43a89\""
+    "etag": "W/\"d0867d7320e68f6393176a28f40b25ed1dc1a7fe1d7882544f2a415f7e6e7862\""
   },
   "willibrandon/ilrepl": {
     "stars": 4,
-    "etag": "W/\"cd67698041794119271aa4cd45a040b76d24da8253bbbadd8da8753655449c04\""
+    "etag": "W/\"f4f3238dbf3780f596c51e207bf362bb6842b24b193f2db11f9c53b16e3fa6ab\""
   },
   "willvelida/code-minions": {
     "stars": 23,
-    "etag": "W/\"76f5256d65872ee1b01a88f36eeedcb2403d06cb5d45a76f27ad327748b77721\""
+    "etag": "W/\"6f85e1e88a0594162cfa50fecdf71d294acf708f33027b4d8662c7d52646aba9\""
   },
   "windskywen/solar-path": {
     "stars": 2,
@@ -2713,74 +2777,78 @@
   },
   "woanware/VirtualDesktopUtils": {
     "stars": 6,
-    "etag": "W/\"816c8c0d87dbf64fcb13c9b421a5f569f44ae24b1b1f7d6c12a7d11eb3f5caab\""
+    "etag": "W/\"20cf4562e0275cb32c3ab27bca62a7892bd35b1e42e61c658cabcab06b4cd431\""
   },
   "Wolfram33/winpacho": {
     "stars": 10,
-    "etag": "W/\"c2b7a8f5cada72eb4926c7d9a4bb892a650df88ed984e4c44ae51afc576db8e9\""
+    "etag": "W/\"b9ea28a60b9a74002601d77260ec6215d842dbd19b674f593dc194603456e387\""
   },
   "wolverin0/clawtrol": {
     "stars": 41,
-    "etag": "W/\"a7727e11ba61183c9a68e9988e97862e678438df3f1071fe7da6769bd0a5a181\""
+    "etag": "W/\"9b6626c9e22d26abff11e5efd60b53f76d91baf79870dbd4a44ff6221afbdd99\""
   },
   "wrightops-ai/bounty-red-flag-card": {
     "stars": 0,
-    "etag": "W/\"1b963cef2f8a10df3bcb4b06f08906455ca0ec0d9290b79c306c80ca60330ad1\""
+    "etag": "W/\"b93eda96c232996d9cdc3b612f37884f2285f24b4c73aecaceda8057735aca0e\""
   },
   "xiaokillua/chrome-mcp-bridge": {
     "stars": 0,
-    "etag": "W/\"896bb4edef94193fb95d2ace5135549c3d338be9a46643a9c16ad8d8e38061f6\""
+    "etag": "W/\"02b3a5024a295cda102ac57d996b95ac613109d5ef403a011b1f6ce825ba491b\""
+  },
+  "Xyzophic/spec-probe": {
+    "stars": 0,
+    "etag": "W/\"4f4d6419e77848d59e58a8056d6906c72d8bcfb676bef0916909302937b84645\""
   },
   "yoannchaudet/delta-board": {
     "stars": 3,
-    "etag": "W/\"690589d784b7c9ca9760c51735483c59d8a8b287f8f8c76356a0c452140e72f4\""
+    "etag": "W/\"0a307283f4edfae9c94e2599632497d853b0b243c1d67139052c82b0d2e3a0ff\""
   },
   "Yortw/winix": {
     "stars": 15,
-    "etag": "W/\"7ced449ec069b01178b8dd5ba23b74679d2a002a9bf2aeacf938926830fd1cdf\""
+    "etag": "W/\"86aff44ac2ab05d1c24f68f6ab6a52129d7efd1593e202ac85da97e21c17eb10\""
   },
   "Yoshi325/grin": {
     "stars": 0,
-    "etag": "W/\"dfc950a170ed7e395d3be107ff547cb2fabe6834a33802b9a7176d6332d3b621\""
+    "etag": "W/\"2cb87a5bbb68e22eeff696e8098f846fbe5054fa0ff741a3db7f20469b9ec6ff\""
   },
   "yuceldaglar/MyFileExplorer": {
     "stars": 4,
-    "etag": "W/\"b48b01cfcfa32fe6c9988adefa479ee9c8a08b3cad56eabe1cf0bd52048bfb51\""
+    "etag": "W/\"c16198fa97b6584e62d8cf10ade800b65182b4e41d2993dee43a69ef3d1d0685\""
   },
   "yusufk/gautrain-schedule": {
     "stars": 1,
-    "etag": "W/\"3018e6987f986a72640891e183bc2deccd9d3dfc258e467b495cc0ee5d827df3\""
+    "etag": "W/\"f285e3ef7a49e38542055c66345ed29f59b4a573525122579cd59dc2416ced96\""
   },
   "yusufk/head-tracked-audio": {
     "stars": 1,
-    "etag": "W/\"aedd25dbf49d242bee1446d27bc767ba0493520e8d4019d10bcda59bb9e28d4a\""
+    "etag": "W/\"ecba26e0ee300feb03fbf8ea842f5c1aa6e9a792bba607dabfce18a72b4853f6\""
   },
   "yusufk/mempalace-viewer": {
     "stars": 4,
-    "etag": "W/\"729ea5fdfb41a76d894f5eb80a35bdd1dbb20d70f8cbbd2ff9fdb2b78789dff2\""
+    "etag": "W/\"32afb14d245937787d450c51a26d666a3413dbcd1b666c0da6a33e95fc13fef4\""
   },
   "yusufk/recipo": {
     "stars": 0,
-    "etag": "W/\"74dce3c42f4b46f7e9fe2c3e3b93ea7004601da19f274078da65e24324dd6839\""
+    "etag": "W/\"e9c842219c4ee896c116c5fd8763994b7b27592fd87f0c9fa7c2e87313aa5622\""
   },
   "yusufk/ZoomacIt": {
     "stars": 0,
-    "etag": "W/\"625b3077840ece4264747f8503ad997a7873b16997219f0163f48dca5544d852\""
+    "etag": "W/\"83439f8591d2442b939dfeabe44be4f420eb5ce60dfe0988a371708689cea163\""
   },
   "ZeroOne3010/gpx-comparer": {
     "stars": 0,
-    "etag": "W/\"029f2ef2c37c55bfffc07219117558a8e5b501de376ff9a9bf8f0d6f367204c1\""
+    "etag": "W/\"ce94d9b8ede7cfe5d6e4cce7566f62de2b47954d8dd8a69eb72f9ccd47f322b7\""
   },
   "ZeroOne3010/pngtools": {
     "stars": 1,
-    "etag": "W/\"18a60b48dd283b35f15d6c9c239bdefd83bce43fd62b7bc8acd34ca64fc57384\""
+    "etag": "W/\"8d6d995368d456a5cb7a97937bf2c99e5c22d55de63e7e038a239f5ebf39cfd8\""
   },
   "Zevedei-Partner-Ltd/DebugWindowLayout": {
     "stars": 1,
-    "etag": "W/\"0e5e94533036e60d2ecc4193867397a42fdf1e37a73c4b81dfc8880e1f458f34\""
+    "etag": "W/\"a92a2fa4ee8a3bff0bfd80d28c3cf615e9d1a3bc3aa19c73b9fbbcd621cc1ca4\""
   },
   "ZichenYuan/vibecode_learn": {
     "stars": 10,
-    "etag": "W/\"9b2d8f3a1171c0ee31431a91ce063209fb960b1d99a145ea8f2adfc176c6fd0e\""
+    "etag": "W/\"84a045135398d33bcb4c46b87d737482ce2c81e797a411737ef3b95b403f66ba\""
   }
 }
