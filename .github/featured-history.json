@@ -1,12 +1,12 @@
 {
-  "lastRun": "2026-11-12",
+  "lastRun": "2026-12-21",
   "selectedSlugs": [
-    "easi-run",
-    "gpu-task-manager",
-    "devwinui",
-    "hurl",
-    "sharpide",
-    "peon-ping"
+    "iap-break-even",
+    "image-mcp-server",
+    "my-stream-timer",
+    "akii-seo-audit",
+    "knight-chess-helper",
+    "github-flashback"
   ],
   "lastFeatured": {
     "peekdesktop": "2026-04-14",
@@ -29,6 +29,12 @@
     "hurl": "2026-11-12",
     "sharpide": "2026-11-12",
     "peon-ping": "2026-11-12",
-    "gpu-task-manager": "2026-11-12"
+    "gpu-task-manager": "2026-11-12",
+    "iap-break-even": "2026-12-21",
+    "image-mcp-server": "2026-12-21",
+    "my-stream-timer": "2026-12-21",
+    "akii-seo-audit": "2026-12-21",
+    "knight-chess-helper": "2026-12-21",
+    "github-flashback": "2026-12-21"
   }
 }

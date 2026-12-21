@@ -11,7 +11,7 @@ tags: ["github", "web", "year-in-review", "developer-tools", "data-visualization
 language: "TypeScript"
 license: "MIT"
 date_added: "2026-12-15"
-featured: false
+featured: true
 ai_summary: "Take a rewind-worthy trip through your GitHub year, with shareable cards and a reel of your highlights."
 ai_features: ["🚀 Explore developer profiles", "⚔️ Compare two people", "📚 Revisit public repositories", "🤖 Dig into AI usage"]
 ---

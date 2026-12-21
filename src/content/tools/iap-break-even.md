@@ -12,7 +12,7 @@ language: "TypeScript"
 license: "MIT"
 theme: "ocean"
 date_added: "2026-12-21"
-featured: false
+featured: true
 ---
 
 I built this to answer a question I kept coming back to when planning an app launch. Can the app pay for its next month of installs while the store still holds the last month's sales?

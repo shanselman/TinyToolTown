@@ -10,7 +10,7 @@ tags: ["seo", "claude-code", "website-audit"]
 language: "Markdown"
 license: "MIT"
 date_added: "2026-12-04"
-featured: false
+featured: true
 ai_summary: "Give your website a search-engine checkup without leaving Claude Code. Spot crawlability and indexing issues, then polish your pages for search and AI discovery."
 ai_features: ["🕷️ Crawlability and indexing audits", "🧩 Schema markup generation", "🔑 Keyword clustering", "🤖 AI visibility estimates"]
 ---
