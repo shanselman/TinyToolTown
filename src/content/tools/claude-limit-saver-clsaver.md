@@ -4,6 +4,7 @@ tagline: "Tiny zero-dependency Rust CLI that compresses prompts and context so y
 author: "Aaqil Mohamed"
 author_github: "aaqilmohamedkt"
 github_url: "https://github.com/aaqilmohamedkt/claude-limit-saver"
+thumbnail: "/thumbnails/claude-limit-saver-clsaver.webp"
 tags: ["cli", "ai", "claude", "token-optimization"]
 language: "Rust"
 license: "MIT"
