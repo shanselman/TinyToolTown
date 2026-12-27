@@ -10,6 +10,8 @@ language: "Rust"
 license: "MIT"
 date_added: "2026-12-22"
 featured: false
+ai_summary: "Give your Claude limits a little breathing room: this tiny Rust CLI trims prompt fluff and context locally, so more of your usage goes to the good stuff."
+ai_features: ["✂️ Safe or aggressive prompt compression", "🧹 Minifies code, deduplicates logs, and compacts JSON", "📊 Tracks model-aware token budgets"]
 ---
 
 I'm the author (Aaqil Mohamed, @aaqilmohamedkt), submitting my own tool.

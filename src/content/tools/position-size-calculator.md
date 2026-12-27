@@ -11,6 +11,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-12-24"
 featured: false
+ai_summary: "Those tiny float bugs can turn a valid lot size 0.01 too small, but exact whole-number and fraction math keeps every trade calculation honest. It works offline and asks for prices instead of tricky pip assumptions."
+ai_features: ["🔢 Exact BigInt and fraction math prevents float rounding errors", "📏 Entry and stop prices avoid confusing pip sizes", "🌐 Single-file offline HTML plus Python access", "🪙 Multi-market contracts with broker-step rounding"]
 ---
 
 With ordinary floating-point numbers, 1,272 out of 2,520 common EURUSD trade plans come out 0.01 lot too small. $5 of risk with entry 1.07 and stop 1.069 is exactly 0.05 lots, yet `1.07 - 1.069` evaluates to `0.001000000000000112`, so rounding down loses a step to 0.04 lots.

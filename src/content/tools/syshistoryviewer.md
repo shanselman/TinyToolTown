@@ -11,6 +11,8 @@ language: "C"
 license: "MIT"
 date_added: "2026-12-24"
 featured: false
+ai_summary: "This tiny Windows history recorder lets you scrub through past CPU and memory spikes, revealing exactly which processes were hogging resources."
+ai_features: ["🚀 Records every second in a super-light one-exe app", "🕹️ Scrubs CPU and memory graphs to inspect any moment", "🔥 Spots hot moments and follows process activity", "🎨 Supports dark mode, DPI scaling, and no-admin operation"]
 ---
 
 A very low-memory system history recorder and viewer for Windows, written in plain C against Win32 and GDI. One small exe, no runtime, no installer. Record while something is slow, then drag through time to see what was busy.

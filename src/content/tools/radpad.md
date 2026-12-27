@@ -11,6 +11,8 @@ language: "c++"
 license: "MIT"
 date_added: "2026-12-24"
 featured: false
+ai_summary: "Give your Windows note-taking a boost with syntax highlighting, handy tabs, and a clean WinUI feel. It’s a lightweight editor that’s ready for quick notes and code alike."
+ai_features: ["🗂️ Tabbed editing with quick keyboard shortcuts", "🎨 Syntax highlighting for loaded languages", "🛠️ Run external tools like compilers and linters", "🌐 Open web pages and files from URLs"]
 ---
 
 RadPad is a fast, native Windows 11 Notepad replacement built in C++ with WinUI 3. It keeps the instant startup and simplicity of classic Notepad while adding lightweight syntax highlighting for quick code and config edits without the bloat of a full IDE.

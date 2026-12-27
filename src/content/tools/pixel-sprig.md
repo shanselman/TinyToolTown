@@ -13,6 +13,8 @@ license: "0BSD"
 theme: "retro"
 date_added: "2026-12-22"
 featured: false
+ai_summary: "Turn a tiny 7×7 doodle into a charming README divider—like planting a little pixel garden between your sections."
+ai_features: ["🎨 Draw on an interactive 7×7 grid", "✨ Export transparent SVG dividers", "🔁 Repeat stamps or feature a single design", "⌨️ Edit with clicks or keyboard controls"]
 ---
 
 The default divider repeats a purple sprout three times in a 976-byte SVG. I’m Ariel from CopySprig. I use a local image here so the line between sections travels with your README, even in a ZIP. Draw a stamp, check it against both backgrounds, then save the SVG beside your Markdown. Try Heart with Sea and turn off Repeat for a single teal heart.

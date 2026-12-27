@@ -13,6 +13,8 @@ license: "MIT"
 theme: "ocean"
 date_added: "2026-12-21"
 featured: false
+ai_summary: "Tweak a store payout date and see when your subscription app earns back its investment. It’s a crystal ball for cash flow, minus the mysterious fog."
+ai_features: ["📅 Store payout timing", "📈 Subscription cohort modeling", "💸 Capital requirement estimates", "🎯 Acquisition and conversion targets"]
 ---
 
 I built this to answer a question I kept coming back to when planning an app launch. Can the app pay for its next month of installs while the store still holds the last month's sales?

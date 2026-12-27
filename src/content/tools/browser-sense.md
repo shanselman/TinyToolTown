@@ -12,6 +12,8 @@ language: "Python"
 license: "Apache-2.0"
 date_added: "2026-12-24"
 featured: false
+ai_summary: "Give your coding agent ears in Chrome, so it can notice page changes and get back to work without a nudge. You can even hop into an in-page chat to steer it along!"
+ai_features: ["👂 Listens for page changes", "💬 In-page chat", "🖱️ Clicks and fills forms", "📸 Screenshots and video"]
 ---
 
 My coding agent asks me to sign up for something. I sign up. Then I have to go back and type "done", because it has no idea that it happened. So I put a tiny listener in the page. The page changes, and Claude Code wakes up and goes on.

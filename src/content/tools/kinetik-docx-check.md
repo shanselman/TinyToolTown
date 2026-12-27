@@ -12,6 +12,8 @@ license: "MIT"
 theme: "forest"
 date_added: "2026-12-21"
 featured: false
+ai_summary: "Catch sneaky Word line-break glitches before they flatten your code blocks or addresses. This tiny checker runs locally, so your DOCX stays yours."
+ai_features: ["🔎 Checks DOCX for suspicious raw newlines", "📴 Runs offline in your browser or Python", "📊 Returns a compact JSON result"]
 ---
 
 I built this after seeing generated Word files lose line breaks in code blocks, addresses and JSON table cells. Run one command on a local DOCX to flag raw newlines, out-of-order table properties and stray footnote markers. You can gate an export job with the exit code. The checker is free, runs offline and never changes or uploads the file.

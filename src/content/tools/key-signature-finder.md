@@ -13,6 +13,8 @@ license: "MIT"
 theme: "pastel"
 date_added: "2026-12-22"
 featured: false
+ai_summary: "This tiny key-signature sleuth counts sharps and flats, pairs every major key with its minor relative, and turns music theory into a flip-friendly practice deck."
+ai_features: ["🎵 Three-way lookup across 15 signatures", "🃏 45-card browser practice deck", "🔊 Optional sound and scales for Anki study", "📄 Printable warm-ups and shareable quiz links"]
 ---
 
 Three flats can mean E♭ major or C minor. I’m Ariel from CopySprig. I put the signature in one row and the two scales underneath it so you can see how the same notes change order. Pick a key, copy a practice card, or shuffle all 15 signatures and try to name each pair before the answer appears. The whole deck runs in one offline HTML file.

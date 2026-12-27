@@ -13,6 +13,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-12-22"
 featured: false
+ai_summary: "Catch breaking Go API changes before they surprise your users. Compare versions, spot risky public changes, and keep your next release from turning into a compile-time plot twist."
+ai_features: ["🔍 Compare module versions and Git revisions", "🚨 Flag breaking public API changes", "🤖 Check pull requests with GitHub Actions", "🎛️ Set CI failure policies"]
 ---
 
 If you maintain a Go library or SDK, your tests can pass while your users' builds break. Sometimes all it takes is renaming a method.
