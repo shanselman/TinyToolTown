@@ -11,7 +11,7 @@ tags: ["photo", "pdf", "fonts", "ocr", "browser"]
 language: "TypeScript"
 license: "MIT"
 date_added: "2026-12-28"
-featured: false
+featured: true
 ---
 
 Open a photo, a screenshot or a PDF, tap some text and type something else. It looks for the closest font, then copies the size, colour, thickness and blur, and fills in what was behind the old word.

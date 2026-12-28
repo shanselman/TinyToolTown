@@ -11,7 +11,7 @@ tags: ["linux", "docker", "mcp", "automation", "browser"]
 language: "Rust"
 license: "AGPL-3.0-only"
 date_added: "2026-11-11"
-featured: true
+featured: false
 ai_summary: "Give every AI agent its own self-hosted Chrome session, with a live view so you can jump in for logins, 2FA, or CAPTCHAs. Your agent waits patiently, then picks up right where it left off."
 ai_features: ["🖥️ Isolated Chrome sessions on your own server", "🤝 One-click human takeover", "🔑 Persistent sessions with saved logins", "🔌 Connect through MCP or REST"]
 ---

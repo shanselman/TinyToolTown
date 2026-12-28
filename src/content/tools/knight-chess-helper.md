@@ -10,7 +10,7 @@ tags: ["chess", "education", "browser-extension", "stockfish", "open-source"]
 language: "JavaScript"
 license: "MIT"
 date_added: "2026-12-18"
-featured: false
+featured: true
 ai_summary: "Give a finished chess game a clever post-match debrief: Stockfish spots the turning points, then lets you explore better lines right in your browser."
 ai_features: ["♟️ Local Stockfish analysis", "📊 Game graph and mistake finder", "🔍 Compare played moves with better lines", "🌍 English and Russian panels"]
 ---

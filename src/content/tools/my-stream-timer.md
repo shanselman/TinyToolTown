@@ -11,7 +11,7 @@ tags: ["streaming", "obs", "timer", "stream-deck", "windows"]
 language: "C#"
 license: "MIT"
 date_added: "2026-12-18"
-featured: false
+featured: true
 ai_summary: "Give your stream a Timer that’s always on cue: this handy sidekick writes countdown, count-up, and clock text files for OBS overlays, with Stream Deck-friendly automation to keep the show flowing."
 ai_features: ["⏱️ Multiple countdown and count-up timers", "🎥 Text-file overlays for OBS and SLOBS", "🎛️ Stream Deck automation and keyboard shortcuts", "🔔 Per-timer sounds and custom alerts"]
 ---

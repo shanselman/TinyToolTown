@@ -10,7 +10,7 @@ tags: ["windows", "file-explorer", "favorites", "quick-access", "folders"]
 language: "C#"
 license: "GPL-3.0"
 date_added: "2026-12-22"
-featured: false
+featured: true
 ai_summary: "This tray-based pane brings your favorite folders, recent spots, drives, and app destinations right into Explorer and file dialogs, so window wandering becomes a one-click joy."
 ai_features: ["🚀 Pins folders into groups and tabs for instant navigation", "🪟 Floats beside, embeds inside, or docks at the screen edge", "💾 Works in Explorer plus Open and Save dialogs", "🔍 Searches folders locally with themes, profiles, and recents"]
 ---
