@@ -3,7 +3,7 @@ name: "Simple Icon File Maker"
 tagline: "Generate .ico files from images and SVGs, open .ico files, and some extra tools"
 author: "Joe Finney"
 author_github: "TheJoeFin"
-github_url: "https://github.com/TheJoeFin/Simple-Icon-File-Maker"
+github_url: "https://github.com/Atrejoe/Simple-Icon-File-Maker"
 thumbnail: "/thumbnails/simple-icon-file-maker.webp"
 tags: ["windows", "winui", ".ico", "icon", "developer tool"]
 license: "MIT"
@@ -14,3 +14,5 @@ ai_features: ["ðŸŽ¨ Drag and drop or paste images directly from clipboard", "ðŸ”
 ---
 
 As a developer I have needed .ico files for my apps. I don't like the idea of going to a random website, so I built my own app using C# and WinUI. In addition to making icons I wanted the ability to view icons in zoomed pixel perfection, so I built that too!
+
+The original repository is no longer public. The GitHub link points to an MIT-licensed fork of Joe Finney's original source.
