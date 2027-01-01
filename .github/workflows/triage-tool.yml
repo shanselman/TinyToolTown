@@ -30,7 +30,7 @@ jobs:
           script: |
             const fs = require('fs');
             const path = require('path');
-            const { getField: getFieldShared, normalizeRepoFromUrl } = require(`${process.env.GITHUB_WORKSPACE}/scripts/issue-form-parser.cjs`);
+            const { getField: getFieldShared, parseGitHubToolSource } = require(`${process.env.GITHUB_WORKSPACE}/scripts/issue-form-parser.cjs`);
 
             const isManual = context.eventName === 'workflow_dispatch';
             let issuesToTriage = [];
@@ -92,7 +92,7 @@ jobs:
             await ensureLabel('ready-to-approve', '0075ca', 'Passes all automated checks — ready for maintainer approval');
             await ensureLabel('duplicate', 'cfd3d7', 'A tool for this repository is already listed');
 
-            // Map existing tool repos -> slug for duplicate detection.
+            // Map each tool source (repo root or monorepo directory) to its listed slug.
             const TOOLS_DIR = 'src/content/tools';
             const existingRepos = new Map();
             if (fs.existsSync(TOOLS_DIR)) {
@@ -100,7 +100,7 @@ jobs:
                 if (!file.endsWith('.md')) continue;
                 const md = fs.readFileSync(path.join(TOOLS_DIR, file), 'utf-8');
                 const urlMatch = md.match(/^github_url:\s*["']?(https?:\/\/[^\s"']+)/m);
-                const key = urlMatch ? normalizeRepoFromUrl(urlMatch[1]) : null;
+                const key = parseGitHubToolSource(urlMatch?.[1])?.key;
                 if (key && !existingRepos.has(key)) existingRepos.set(key, file.replace(/\.md$/, ''));
               }
             }
@@ -118,8 +118,8 @@ jobs:
             const labelsToAdd = [];
             let needsAttention = false;
 
-            // Duplicate detection: is this repo already listed as a tool?
-            const repoKey = normalizeRepoFromUrl(github_url);
+            const source = parseGitHubToolSource(github_url);
+            const repoKey = source?.key;
             const isDuplicate = !!(repoKey && existingRepos.has(repoKey));
             if (isDuplicate) {
               console.log(`  ♻️ Duplicate of existing tool "${existingRepos.get(repoKey)}" (${repoKey})`);
@@ -157,25 +157,15 @@ jobs:
             let hasRepoLicense = false;
             let hasImage = false;
 
-            const repoMatch = github_url.match(/github\.com\/([^/]+)\/([^/\s]+)/);
-            if (repoMatch) {
-              const [, owner, repo] = repoMatch;
-              const repoName = repo.replace(/\/$/, '');
+            if (source) {
+              const { owner, repo: repoName, directory, ref } = source;
+              const readmeParams = { owner, repo: repoName, ref, mediaType: { format: 'raw' } };
 
               try {
                 const { data } = await github.rest.repos.get({ owner, repo: repoName });
                 repoExists = true;
                 repoData = data;
                 console.log(`  ✅ Repo exists: ${owner}/${repoName} (${data.stargazers_count} ⭐)`);
-
-                // Check for README
-                try {
-                  await github.rest.repos.getReadme({ owner, repo: repoName });
-                  hasReadme = true;
-                  console.log('  ✅ README found');
-                } catch {
-                  console.log('  ⚠️ No README');
-                }
 
                 // Check for license via API
                 if (data.license && data.license.spdx_id && data.license.spdx_id !== 'NOASSERTION') {
@@ -187,10 +177,11 @@ jobs:
 
                 // Check for images in README (potential thumbnail)
                 try {
-                  const readmeResp = await github.rest.repos.getReadme({
-                    owner, repo: repoName,
-                    mediaType: { format: 'raw' }
-                  });
+                  const readmeResp = directory
+                    ? await github.rest.repos.getReadmeInDirectory({ ...readmeParams, dir: directory })
+                    : await github.rest.repos.getReadme(readmeParams);
+                  hasReadme = true;
+                  console.log('  ✅ README found');
                   const readme = typeof readmeResp.data === 'string' ? readmeResp.data : '';
                   const imgRegex = /!\[.*?\]\((.*?)\)|<img[^>]+src=["']([^"']+)["']/gi;
                   let match;
@@ -208,8 +199,8 @@ jobs:
                   } else {
                     console.log('  ⚠️ No images found in README');
                   }
-                } catch {
-                  console.log('  ⚠️ Could not parse README for images');
+                } catch (error) {
+                  console.log(`  ⚠️ Could not read README: ${error.status || error.message}`);
                 }
 
               } catch (err) {
@@ -279,7 +270,7 @@ jobs:
                 commentProblems.push(`⚠️ **Missing required fields** — please make sure your submission includes: ${missingFieldNames.join(', ')}.`);
               }
               if (isDuplicate) {
-                commentProblems.push(`♻️ **Possible duplicate** — a tool for \`${repoKey}\` is already listed on Tiny Tool Town as **${existingRepos.get(repoKey)}**. If this is a different tool, let us know; otherwise we'll close this as a duplicate.`);
+                commentProblems.push(`♻️ **Possible duplicate** — \`${repoKey}\` is already listed on Tiny Tool Town as **${existingRepos.get(repoKey)}**. If this is a different tool, let us know; otherwise we'll close this as a duplicate.`);
               }
               if (!repoExists && github_url) {
                 commentProblems.push(`❌ **Repository not accessible** — we couldn't reach \`${github_url}\`. Please make sure it's public and the URL is correct.`);

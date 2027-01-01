@@ -50,9 +50,9 @@ describe('AI summary prompt and response handling', () => {
     expect(response).toBe(VALID_RESPONSE);
   });
 
-  it('retries a forbidden README fetch with the workflow token', async () => {
+  it.each([403, 404])('retries a README fetch returning HTTP %i with the workflow token', async (status) => {
     const fetchImpl = vi.fn()
-      .mockResolvedValueOnce({ status: 403, ok: false })
+      .mockResolvedValueOnce({ status, ok: false })
       .mockResolvedValueOnce({ status: 200, ok: true, text: async () => 'Public README' });
 
     await expect(fetchReadme('microsoft', 'AI-Engineering-Coach', {
@@ -64,6 +64,37 @@ describe('AI summary prompt and response handling', () => {
     expect(fetchImpl).toHaveBeenCalledTimes(2);
     expect(fetchImpl.mock.calls[0][1].headers.Authorization).toBe('Bearer copilot-token');
     expect(fetchImpl.mock.calls[1][1].headers.Authorization).toBe('Bearer workflow-token');
+  });
+
+  it('reports an unavailable README after both tokens receive HTTP 404', async () => {
+    const fetchImpl = vi.fn().mockResolvedValue({ status: 404, ok: false });
+
+    await expect(fetchReadme('owner', 'gone', {
+      token: 'copilot-token',
+      fallbackToken: 'workflow-token',
+      fetchImpl
+    })).resolves.toBeNull();
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+  });
+
+  it('uses the directory and revision for a monorepo tool README', async () => {
+    const fetchImpl = vi.fn().mockResolvedValue({ ok: true, text: async () => 'Tool README' });
+    await expect(fetchReadme('owner', 'repo', {
+      directory: 'src/My Tool', ref: 'release/v2', fetchImpl
+    })).resolves.toBe('Tool README');
+    expect(fetchImpl.mock.calls[0][0]).toBe('https://api.github.com/repos/owner/repo/readme/src/My%20Tool?ref=release%2Fv2');
+  });
+
+  it.each([401, 403, 429, 503])('still fails when the fallback returns HTTP %i', async (status) => {
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce({ status: 404, ok: false })
+      .mockResolvedValueOnce({ status, ok: false });
+
+    await expect(fetchReadme('owner', 'repo', {
+      token: 'copilot-token',
+      fallbackToken: 'workflow-token',
+      fetchImpl
+    })).rejects.toThrow(`README request returned HTTP ${status}`);
   });
 
   it('accepts one valid summary and rejects duplicated sentinel blocks', () => {

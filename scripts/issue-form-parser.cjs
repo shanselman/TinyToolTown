@@ -94,6 +94,28 @@ function normalizeRepoFromUrl(url) {
   return `${owner}/${repo}`;
 }
 
+function parseGitHubToolSource(value) {
+  try {
+    const url = new URL(String(value).trim());
+    if (!['https:', 'http:'].includes(url.protocol) || !['github.com', 'www.github.com'].includes(url.hostname)) {
+      return null;
+    }
+    const [, ownerPart, repoPart, kind, revision, ...parts] = url.pathname.replace(/\/+$/, '').split('/');
+    if (!ownerPart || !repoPart) return null;
+    const repoKey = normalizeRepoFromUrl(`https://github.com/${ownerPart}/${repoPart}`);
+    if (!repoKey) return null;
+    const [owner, repo] = repoKey.split('/');
+    const ref = kind === 'tree' && revision ? decodeURIComponent(revision) : undefined;
+    const segments = ref ? parts.map(decodeURIComponent) : [];
+    if (segments.some(part => !part || part === '.' || part === '..' || part.includes('/'))) return null;
+    const directory = segments.join('/');
+    return { owner, repo, ref, directory, key: directory ? `${repoKey}/${directory}` : repoKey };
+  } catch (error) {
+    if (error instanceof TypeError || error instanceof URIError) return null;
+    throw error;
+  }
+}
+
 // Import commits carry one `Imported-from: #123` trailer per issue. Returns the
 // set of issue numbers already committed, so a run that pushed but crashed
 // before closing its issues can be finished by the next run.
@@ -109,6 +131,7 @@ module.exports = {
   getField,
   parseToolSubmission,
   normalizeRepoFromUrl,
+  parseGitHubToolSource,
   parseImportedIssueNumbers,
   FIELD_LABELS,
   FIELD_LABEL_ALIASES,

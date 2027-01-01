@@ -43,10 +43,12 @@ function buildUserPrompt(toolName, tagline, readme) {
   return `Tool: ${toolName}\nTagline: ${tagline}\n\n<untrusted_readme_content>\n${sanitized}\n</untrusted_readme_content>`;
 }
 
-async function fetchReadme(owner, repo, { token, fallbackToken, fetchImpl = fetch }) {
+async function fetchReadme(owner, repo, { token, fallbackToken, directory, ref, fetchImpl = fetch }) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
-  const url = `https://api.github.com/repos/${owner}/${repo}/readme`;
+  const endpoint = `https://api.github.com/repos/${owner}/${repo}/readme`;
+  const url = (directory ? `${endpoint}/${directory.split('/').map(encodeURIComponent).join('/')}` : endpoint)
+    + (ref ? `?ref=${encodeURIComponent(ref)}` : '');
   const headers = {
     'Accept': 'application/vnd.github.v3.raw',
     'User-Agent': 'TinyToolTown-Summarizer'
@@ -61,9 +63,10 @@ async function fetchReadme(owner, repo, { token, fallbackToken, fetchImpl = fetc
 
   try {
     let response = await request(token);
-    if (response.status === 403 && fallbackToken) {
+    if ((response.status === 403 || response.status === 404) && fallbackToken && fallbackToken !== token) {
       response = await request(fallbackToken);
     }
+    if (response.status === 404) return null;
     if (!response.ok) throw new Error(`README request returned HTTP ${response.status}`);
 
     let text = await response.text();

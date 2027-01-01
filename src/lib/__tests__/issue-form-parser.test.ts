@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-const { getField, parseToolSubmission, normalizeRepoFromUrl, parseImportedIssueNumbers } = require('../../../scripts/issue-form-parser.cjs');
+const { getField, parseToolSubmission, normalizeRepoFromUrl, parseGitHubToolSource, parseImportedIssueNumbers } = require('../../../scripts/issue-form-parser.cjs');
 
 // A realistic GitHub issue-form body as posted by the submit-tool template.
 const REAL_BODY = `### Tool Name
@@ -188,6 +188,26 @@ describe('normalizeRepoFromUrl', () => {
     expect(normalizeRepoFromUrl('https://github.com/owner/repo/')).toBe(canonical);
     expect(normalizeRepoFromUrl('https://github.com/owner/repo/tree/main')).toBe(canonical);
     expect(normalizeRepoFromUrl('https://github.com/Owner/Repo.')).toBe(canonical);
+  });
+
+  describe('parseGitHubToolSource', () => {
+    it('separates nu-port from the other tools in the same repository', () => {
+      const root = 'https://github.com/d20Tek/cli-tools';
+      const key = (url: string) => parseGitHubToolSource(url)?.key;
+      expect(key(`${root}/tree/main/src/D20Tek.NuGet.Portfolio`)).not.toBe(key(root));
+      expect(key(`${root}/tree/main/src/D20Tek.NuGet.Portfolio`))
+        .not.toBe(key(`${root}/tree/main/src/D20Tek.Tools.CreateGuid`));
+      expect(key(`${root}/tree/main/src/D20Tek.NuGet.Portfolio`))
+        .toBe(key('https://www.github.com/D20TEK/cli-tools/tree/next/src/D20Tek.NuGet.Portfolio/'));
+      expect(key(`${root}/tree/main`)).toBe(key(root));
+    });
+
+    it('parses an encoded branch and directory, and rejects non-GitHub URLs', () => {
+      expect(parseGitHubToolSource('https://github.com/owner/repo/tree/release%2Fv2/src/My%20Tool')).toMatchObject({
+        owner: 'owner', repo: 'repo', ref: 'release/v2', directory: 'src/My Tool'
+      });
+      expect(parseGitHubToolSource('https://example.com/github.com/owner/repo/tree/main/tool')).toBeNull();
+    });
   });
 
   it('returns null for non-github or malformed URLs', () => {

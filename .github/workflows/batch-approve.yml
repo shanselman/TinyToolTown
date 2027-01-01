@@ -43,7 +43,7 @@ jobs:
             const path = require('path');
             const { execFileSync } = require('child_process');
             const sharp = require('sharp');
-            const { getField, normalizeRepoFromUrl, parseImportedIssueNumbers } = require(`${process.env.GITHUB_WORKSPACE}/scripts/issue-form-parser.cjs`);
+            const { getField, parseGitHubToolSource, parseImportedIssueNumbers } = require(`${process.env.GITHUB_WORKSPACE}/scripts/issue-form-parser.cjs`);
 
             const owner = context.repo.owner;
             const repo = context.repo.repo;
@@ -214,8 +214,7 @@ jobs:
             const processed = [];
             const failed = [];
 
-            // Build a map of existing tool repos -> slug for duplicate detection.
-            // A repo that already has a tool page must not be imported again.
+            // A tool source (repo root or a specific monorepo directory) can have only one page.
             const TOOLS_DIR = 'src/content/tools';
             const existingRepos = new Map();
             if (fs.existsSync(TOOLS_DIR)) {
@@ -223,7 +222,7 @@ jobs:
                 if (!file.endsWith('.md')) continue;
                 const md = fs.readFileSync(path.join(TOOLS_DIR, file), 'utf-8');
                 const urlMatch = md.match(/^github_url:\s*["']?(https?:\/\/[^\s"']+)/m);
-                const key = urlMatch ? normalizeRepoFromUrl(urlMatch[1]) : null;
+                const key = parseGitHubToolSource(urlMatch?.[1])?.key;
                 if (key && !existingRepos.has(key)) {
                   existingRepos.set(key, file.replace(/\.md$/, ''));
                 }
@@ -269,8 +268,10 @@ jobs:
                   throw new Error('GitHub URL is invalid');
                 }
 
-                const repoKey = normalizeRepoFromUrl(github_url);
-                if (repoKey && existingRepos.has(repoKey)) {
+                const source = parseGitHubToolSource(github_url);
+                if (!source) throw new Error('GitHub URL is invalid');
+                const { key: repoKey } = source;
+                if (existingRepos.has(repoKey)) {
                   if (alreadyImported.has(issue.number)) {
                     recovered.push({
                       issueNumber: issue.number,
@@ -322,14 +323,10 @@ jobs:
                   throw new Error(`Slug collision: unable to allocate unique slug for ${baseSlug}.md`);
                 }
 
-                const repoMatch = github_url.match(/github\.com\/([^/]+)\/([^/]+)/);
-                if (repoMatch) {
-                  const repoOwner = repoMatch[1];
-                  const repoName = repoMatch[2].replace(/\/$/, '');
-                  const { data: repoData } = await github.rest.repos.get({ owner: repoOwner, repo: repoName });
-                  if (repoData.private) {
-                    throw new Error('Repository is private');
-                  }
+                const { owner: repoOwner, repo: repoName, directory, ref } = source;
+                const { data: repoData } = await github.rest.repos.get({ owner: repoOwner, repo: repoName });
+                if (repoData.private) {
+                  throw new Error('Repository is private');
                 }
 
                 // Clean website_url: strip HTML tags and normalize empty/no-response values
@@ -414,9 +411,6 @@ jobs:
                 writtenFilePath = filePath;
 
                 // Thumbnail extraction
-                const repoClean = github_url.replace(/\/$/, '');
-                const repoOwner = repoClean.split('/')[3];
-                const repoName = repoClean.split('/')[4];
                 let thumbPath = null;
 
                 if (thumbnail_url_clean) {
@@ -489,9 +483,11 @@ jobs:
                 }
 
                 if (!thumbPath) {
-                  for (const branch of ['main', 'master']) {
+                  for (const branch of ref ? [ref] : ['main', 'master']) {
                     try {
-                      const readmeRes = await fetch(`https://raw.githubusercontent.com/${repoOwner}/${repoName}/${branch}/README.md`);
+                      const dir = directory ? `${directory.split('/').map(encodeURIComponent).join('/')}/` : '';
+                      const readmeUrl = `https://raw.githubusercontent.com/${repoOwner}/${repoName}/${encodeURIComponent(branch)}/${dir}README.md`;
+                      const readmeRes = await fetch(readmeUrl);
                       if (!readmeRes.ok) continue;
                       const readme = await readmeRes.text();
 
@@ -507,10 +503,7 @@ jobs:
                       const imageCandidates = [];
                       for (const imgPath of topImages) {
                         try {
-                          let imgUrl = imgPath;
-                          if (!imgPath.startsWith('http')) {
-                            imgUrl = `https://raw.githubusercontent.com/${repoOwner}/${repoName}/${branch}/${imgPath.replace(/^\.\//, '')}`;
-                          }
+                          const imgUrl = new URL(imgPath, readmeUrl).href;
                           const imgRes = await fetch(imgUrl);
                           if (!imgRes.ok) continue;
                           const contentLen = parseInt(imgRes.headers.get('content-length') || '0', 10);
@@ -556,7 +549,7 @@ jobs:
                   slug,
                   authorGithub: cleanAuthorGithub,
                 });
-                if (repoKey) existingRepos.set(repoKey, slug);
+                existingRepos.set(repoKey, slug);
                 console.log(`Prepared #${issue.number}: ${name}`);
               } catch (err) {
                 const reason = err.message || 'Unknown error';

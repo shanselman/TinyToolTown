@@ -58,6 +58,7 @@ jobs:
             const path = require('path');
             const { CopilotClient, RuntimeConnection } = require('@microsoft/copilot-sdk');
             const { fetchReadme, generateSummary, parseResponse, yamlStr } = require(path.join(process.cwd(), 'scripts', 'ai-summary.cjs'));
+            const { parseGitHubToolSource } = require(path.join(process.cwd(), 'scripts', 'issue-form-parser.cjs'));
 
             const TOOLS_DIR = 'src/content/tools';
             const token = process.env.COPILOT_TOKEN;
@@ -91,7 +92,7 @@ jobs:
             const mdFiles = fs.readdirSync(TOOLS_DIR).filter(f => f.endsWith('.md')).sort();
             console.log(`📋 Found ${mdFiles.length} tool files (mode=${mode}, limit=${limit})`);
 
-            let processed = 0, skipped = 0, failed = 0;
+            let processed = 0, skipped = 0, unavailable = 0, failed = 0;
             let targeted = 0;
 
             const runtimeDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'ttt-copilot-summary-'));
@@ -128,27 +129,32 @@ jobs:
 
               console.log(`[${i+1}/${mdFiles.length}] ${file}`);
 
-              // Parse github URL for owner/repo
-              const ghUrl = fm.github_url || '';
-              const urlMatch = ghUrl.match(/github\.com\/([^/]+)\/([^/\s]+)/);
-              if (!urlMatch) {
+              const source = parseGitHubToolSource(fm.github_url);
+              if (!source) {
                 console.log('  ⚠️ no github URL, skipping');
                 failed++;
                 continue;
               }
 
-              const [, owner, repo] = urlMatch;
-              console.log(`  📡 fetching README: ${owner}/${repo}`);
+              const { owner, repo, directory, ref, key } = source;
+              console.log(`  📡 fetching README: ${key}`);
               let readme;
               try {
                 readme = await fetchReadme(owner, repo, {
                   token,
-                  fallbackToken: process.env.README_TOKEN
+                  fallbackToken: process.env.README_TOKEN,
+                  directory,
+                  ref
                 });
               } catch (error) {
                 const message = error instanceof Error ? error.message : String(error);
                 console.log(`  ⚠️ ${message.split(token).join('[redacted]').slice(0, 200)}`);
                 failed++;
+                continue;
+              }
+              if (readme === null) {
+                core.warning(`Skipping ${file}: GitHub returned HTTP 404 for the README at ${key}.`);
+                unavailable++;
                 continue;
               }
               console.log(`  ✅ README fetched (${readme.length} chars)`);
@@ -213,6 +219,7 @@ jobs:
             console.log(`\n═══════════════════════════════════════════════`);
             console.log(`  ✅ Processed: ${processed}`);
             console.log(`  ⏭️  Skipped:   ${skipped}`);
+            console.log(`  README unavailable (HTTP 404): ${unavailable}`);
             console.log(`  ❌ Failed:    ${failed}`);
             console.log(`═══════════════════════════════════════════════`);
             if (failed > 0) {

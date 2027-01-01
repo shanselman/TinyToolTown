@@ -24,8 +24,19 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Restore generated social cards
+        uses: actions/cache@v5
+        with:
+          path: |
+            public/social
+            ${{ runner.temp }}/ttt-social-manifest.json
+          key: social-cards-${{ runner.os }}-${{ hashFiles('scripts/generate-social.mjs', 'scripts/social-card.mjs', 'src/lib/author-utils.js', 'package-lock.json') }}-${{ github.sha }}
+          restore-keys: |
+            social-cards-${{ runner.os }}-${{ hashFiles('scripts/generate-social.mjs', 'scripts/social-card.mjs', 'src/lib/author-utils.js', 'package-lock.json') }}-
       - name: Generate social cards (incremental)
-        run: npm run social
+        env:
+          SOCIAL_CACHE_MANIFEST: ${{ runner.temp }}/ttt-social-manifest.json
+        run: npm run social -- --prune
       - run: npm run build
       - uses: actions/upload-pages-artifact@v5
         with:

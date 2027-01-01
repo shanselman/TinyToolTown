@@ -57,6 +57,8 @@ Why did you build it? Why is it delightful?
 
 `release_url` and `download_url` are optional. Use `download_url` only for a direct download you control; otherwise, a GitHub repo automatically gets a "View releases" link without implying a binary exists.
 
+If the repository contains several independent tools, link to the submitted tool's directory (`https://github.com/you/repo/tree/main/path/to/tool`) and include a README in that directory.
+
 ## Author Pages
 
 Author pages are generated from the `author_github` value on each tool. You do **not** need to create a separate author file to get a page — submit one accepted tool and your author page exists automatically.
@@ -120,6 +122,8 @@ npm run build    # Build for production
 npm run preview  # Preview production build
 ```
 
+Pages deploys reuse generated social cards across checkouts when the tool or author data and its thumbnail are unchanged. Renderer or dependency changes invalidate that cache.
+
 ## WebMCP
 
 Tiny Tool Town uses the [static-site WebMCP approach](https://montemagno.com/adding-webmcp-to-a-static-hugo-site-on-github-pages/): Astro builds `/webmcp/index.json` from the public tools collection, and GitHub Pages serves it as a static file. A compatible browser registers three tools in the open tab. Other browsers load neither the tool module nor its catalog; even in supported browsers the catalog is fetched only on the first valid call.
@@ -141,6 +145,8 @@ JSON.parse(await document.modelContext.executeTool(search, { limit: 3 }));
 ```
 
 ## AI Summary Generator
+
+The scheduled GitHub Actions workflow reads the tool's directory README for monorepo submissions. It skips and reports tools whose README returns HTTP 404 after trying its available tokens. Other fetch and generation errors still fail the run; successfully generated summaries can still publish.
 
 A .NET 10 CLI tool in `tools/TinyToolSummarizer/` that uses the [GitHub Copilot SDK](https://github.com/jamesmontemagno/hello-copilot-sdk-dotnet) to auto-generate fun AI summaries and key features for every tool in the directory.
 
