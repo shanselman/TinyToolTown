@@ -10,6 +10,8 @@ language: "C#"
 license: "MIT"
 date_added: "2027-01-01"
 featured: false
+ai_summary: "Turn your NuGet downloads into a living portfolio! Track daily snapshots and spot trends, top gainers, and which versions are catching on."
+ai_features: ["📈 Daily download history and trends", "🗂️ Organize packages into collections", "🔎 Compare gains by package and version", "📤 Export history to CSV or JSON"]
 ---
 
 NuGet.org shows your total downloads, but not how they change from day to day. So I built nu-port.

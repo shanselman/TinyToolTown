@@ -9,6 +9,8 @@ language: "Python"
 license: "MIT"
 date_added: "2027-01-01"
 featured: false
+ai_summary: "Take a pricing time machine to December 2026 and see what software plans cost your team—no internet required!"
+ai_features: ["📦 184 software tools", "👥 Five team sizes", "🐍 Package-free Python lookup", "🔎 Source pages and dates"]
 ---
 
 Maintainer scope: this submission covers only the standalone offline Python tool added by the submitter. The hosted API, MCP server, and editor extension are not part of the listing.

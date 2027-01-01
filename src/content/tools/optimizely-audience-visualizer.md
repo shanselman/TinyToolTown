@@ -12,6 +12,8 @@ language: "Typescript"
 license: "MIT"
 date_added: "2026-12-31"
 featured: false
+ai_summary: "Turn audience-and-experiment sprawl into a colorful interactive treemap, so you can spot which audiences are doing the heavy lifting at a glance. Filter, explore, and export your Optimizely data with ease."
+ai_features: ["🗺️ Treemap sized by experiment count", "🚦 Color-coded audience usage", "🔎 Search and multi-select filters", "📥 Export visuals as PNG and data as Excel"]
 ---
 
 An interactive treemap visualization tool for Optimizely audiences and experiments. Visualize which experiments are targeting which audiences at a glance.

@@ -10,6 +10,8 @@ language: "Rust"
 license: "MIT"
 date_added: "2026-12-31"
 featured: false
+ai_summary: "Give your GitHub artifact uploads and downloads a speed boost without reinventing your workflow. Less waiting, more shipping!"
+ai_features: ["🚀 Faster uploads and downloads", "🔄 Drop-in action replacements", "📦 Standard ZIP archives", "💻 Linux and macOS support"]
 ---
 
 Hey, I'm the CTO of Zipline. We run GitHub Actions jobs on fast and very cheap Linux machines, and fast-artifact is a free tool we made. Would love to see it in the town 🙂

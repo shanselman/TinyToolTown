@@ -13,6 +13,8 @@ license: "MIT"
 theme: "pastel"
 date_added: "2026-12-31"
 featured: false
+ai_summary: "This screen-corner capybara keeps your chosen text and pictures handy for later, without watching your clipboard or going online. A cozy little clipboard stash with search, tags, and a speech bubble for long notes!"
+ai_features: ["📋 Save text and pictures for easy repasting", "🔎 Search notes by name, description, tags, or date", "🫧 Read long text in a speech bubble", "🔒 Local-only storage with no clipboard monitoring"]
 ---
 
 I made it because I missed the clipboard history Windows had, and I always need to copy something for later. Now I give it to the capybara, and it waits on the pile until I need it. I can name it, tag it and give it a date. If a note is long, the capybara shows all of it in a speech bubble. It only keeps what I give it, and it never goes online. "Bara" is Swedish for "just".

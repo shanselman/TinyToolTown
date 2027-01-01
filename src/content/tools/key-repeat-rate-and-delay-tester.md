@@ -10,6 +10,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-12-28"
 featured: false
+ai_summary: "Hold a key and get the lowdown on its repeat speed and delay—an easy browser check for when your keyboard feels a little too eager or a little too sleepy."
+ai_features: ["⌨️ Measures key repeat speed", "⏱️ Reveals the initial delay", "🌐 Runs in your browser"]
 ---
 
 A held key can feel sluggish at first and then run away with the cursor. I maintain KeyboardTester.click and built this little browser test to separate those two timings. Hold A for a few seconds and watch the event bars. The first pause is shown in milliseconds, and the repeats that follow are measured in hertz. Try it again after changing one keyboard setting. The numbers describe events reaching the browser and cannot measure USB polling speed.

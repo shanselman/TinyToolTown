@@ -13,6 +13,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-12-31"
 featured: false
+ai_summary: "Replay README examples across Git commits to catch the moment a once-working command starts fibbing. Check what it prints, not just whether it exits happily."
+ai_features: ["🔁 Compare examples across commits", "🔎 Check output by substring or whole line", "🧭 Find runnable commands in Markdown", "🌐 Test locally in your browser"]
 ---
 
 A quickstart can exit successfully and still print the wrong answer. I built Readme Replay to catch that before a reader has to report it. The CLI runs a reviewed example at two commits and checks the output.

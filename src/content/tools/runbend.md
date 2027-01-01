@@ -13,6 +13,8 @@ license: "MIT"
 theme: "terminal"
 date_added: "2026-12-31"
 featured: false
+ai_summary: "Cut a CI job in half and watch the bottleneck shuffle to find out what actually improves your finish time. It turns timing guesses into a plan for the smallest total change."
+ai_features: ["🚀 Replay completed GitHub Actions runs", "📊 Compare job and step cuts side by side", "🎯 Plan the smallest changes to hit a deadline", "🧪 Rank estimates across local snapshots and CI runs"]
 ---
 
 I wanted to know which job was worth speeding up before changing a workflow. In the bundled Vite run, halving Windows removes 98 seconds of work and saves zero seconds of waiting. Halve macOS instead and the estimated finish moves from 6:16 to 3:38. Now try 75% and see why it stops getting faster.

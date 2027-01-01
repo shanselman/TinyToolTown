@@ -11,6 +11,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-12-28"
 featured: false
+ai_summary: "Give your checkout a multilingual accessibility checkup, from clipped labels to keyboard paths. Catch translation hiccups before they crash the party!"
+ai_features: ["🌍 Translation file checks", "🔍 Accessibility scans", "⌨️ Keyboard path comparisons", "📴 Offline testing"]
 ---
 
 An English checkout label fit neatly, but the Tamil version ran out of room. I built Prism to make that easy to spot before a design ships. Pick a language, narrow the button and turn the text up to 200%. The two buttons show what a single line cuts off and what wrapping saves.

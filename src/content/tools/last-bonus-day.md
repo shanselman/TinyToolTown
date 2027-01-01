@@ -13,6 +13,8 @@ license: "MIT"
 theme: "ocean"
 date_added: "2026-12-31"
 featured: false
+ai_summary: "Thursday dinner plans, reverse-engineered! Find the latest dates to use every voucher before it expires, without turning your calendar into a guessing game."
+ai_features: ["🗓️ Find the latest feasible visit dates", "🎯 Match merchant days and your availability", "🚫 Skip blackouts and busy days", "📅 Export calendar files in English or 简体中文"]
 ---
 
 The date printed on a restaurant bonus can be a terrible day to set a reminder. In the January 2027 example, the vouchers expire on Sunday the 31st. Thursday is the only day that works for both the offer and your schedule. If you need two visits a week apart, the first one has to happen by the 21st.

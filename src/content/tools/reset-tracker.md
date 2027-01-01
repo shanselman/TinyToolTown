@@ -11,6 +11,8 @@ language: "JavaScript"
 license: "MIT"
 date_added: "2026-12-31"
 featured: false
+ai_summary: "Keep reset surprises at bay with a handy timeline of coding assistant announcements and observations. See what happened and when, without the guesswork!"
+ai_features: ["🤖 Codex Claude and Gemini tracking", "🕒 Announcement and observation timelines", "🗺️ Time zone aware heatmaps", "📡 RSS feeds and CSV export"]
 ---
 
 A message saying “by 4 pm” tells me a deadline, but it doesn't tell me whether a reset has happened yet. I built Reset Tracker so I could put the source post next to the recorded event time, change time zones, and see which reports are still pending. It follows public updates for Codex, Claude Code and Google Antigravity. Each has its own RSS feed. The tracker never reads anyone's personal quota.

@@ -9,6 +9,8 @@ thumbnail_source: "https://raw.githubusercontent.com/asiliskender/yiome/main/doc
 tags: ["reader"]
 date_added: "2026-12-31"
 featured: false
+ai_summary: "Your read-later nook lives right on your own computer, ready for articles, PDFs, videos, and feeds. Highlight, annotate, and keep your research close— with optional Obsidian syncing for extra brainpower."
+ai_features: ["📚 Save articles, PDFs, YouTube videos, and RSS feeds", "✍️ Highlight passages and add notes, tags, and quotes", "🔎 Search and organize your library with filters", "🧠 Send highlights to your Obsidian vault"]
 ---
 
 yiome is a self-hosted read-later and highlighting app. Save web articles, PDFs, YouTube videos and RSS posts, read them in a clean view, and highlight the parts worth keeping with colors, notes and tags.
