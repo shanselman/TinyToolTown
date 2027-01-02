@@ -234,6 +234,10 @@ async function main() {
     const toolPath = path.join(TOOLS_DIR, file);
     const content = fs.readFileSync(toolPath, 'utf-8');
     const fm = parseFrontmatter(content);
+    if (fm.skip_thumbnail?.trim() === 'true') {
+      console.log(`Skipping thumbnail for ${slug}: opted out`);
+      continue;
+    }
     const githubUrl = fm.github_url;
 
     if (!githubUrl) {

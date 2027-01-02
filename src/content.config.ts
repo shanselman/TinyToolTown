@@ -14,6 +14,7 @@ const tools = defineCollection({
     download_url: z.string().url().optional(),
     thumbnail_source: z.string().url().optional(),
     thumbnail: z.string().optional(),
+    skip_thumbnail: z.boolean().optional(),
     tags: z.array(z.string()),
     language: z.string().optional(),
     license: z.string().optional(),

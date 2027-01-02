@@ -245,13 +245,14 @@ jobs:
               let writtenThumbFile = null;
               try {
                 const body = issue.body || '';
+                const skipThumbnail = issue.labels?.some(label => label === 'skip-thumbnail' || label.name === 'skip-thumbnail');
 
                 const name = getField(body, 'Tool Name');
                 const tagline = getField(body, 'One-line description');
                 const description = getField(body, 'Tell us about your tool');
                 let github_url = getField(body, 'GitHub Repository URL');
                 const website_url = getField(body, 'Website or Demo URL (optional)');
-                const thumbnail_url = getField(body, 'Thumbnail image URL (optional)');
+                const thumbnail_url = skipThumbnail ? '' : getField(body, 'Thumbnail image URL (optional)');
                 const author = getField(body, 'Your Name');
                 const author_github = getField(body, 'Your GitHub Username');
                 const tagsRaw = getField(body, 'Tags (comma-separated)');
@@ -389,7 +390,9 @@ jobs:
                 if (website_url_clean) {
                   lines.push(`website_url: ${yamlStr(website_url_clean)}`);
                 }
-                if (thumbnail_url_clean) {
+                if (skipThumbnail) {
+                  lines.push('skip_thumbnail: true');
+                } else if (thumbnail_url_clean) {
                   lines.push(`thumbnail_source: ${yamlStr(thumbnail_url_clean)}`);
                 }
                 lines.push(`tags: [${tags.map(t => `"${t.replace(/"/g, '')}"`).join(', ')}]`);
@@ -436,26 +439,24 @@ jobs:
                   }
                 }
 
-                const comments = await github.rest.issues.listComments({
-                  owner,
-                  repo,
-                  issue_number: issue.number,
-                });
-
                 let imageFromComment = null;
-                // Scan the issue body first, then any follow-up comments.
-                // Submitters often paste/upload images directly in the issue body,
-                // not in a comment, so missing the body was leaving tools thumbnail-less.
-                const bodySources = [{ body: issue.body || '' }, ...comments.data];
-                for (const src of bodySources) {
-                  const text = src.body || '';
-                  // Match markdown images: ![alt](url) or HTML images: <img ... src="url" ...>
-                  const mdImg = text.match(/!\[[^\]]*\]\((https?:\/\/[^)]+)\)/);
-                  const htmlImg = text.match(/<img[^>]+src=["'](https?:\/\/[^"']+)["']/i);
-                  const uploadedImg = mdImg || htmlImg;
-                  if (uploadedImg) {
-                    imageFromComment = uploadedImg[1];
-                    break;
+                if (!skipThumbnail) {
+                  const { data: comments } = await github.rest.issues.listComments({
+                    owner,
+                    repo,
+                    issue_number: issue.number,
+                  });
+
+                  // Scan the original submission first, then follow-up comments.
+                  for (const src of [{ body }, ...comments]) {
+                    const text = src.body || '';
+                    const mdImg = text.match(/!\[[^\]]*\]\((https?:\/\/[^)]+)\)/);
+                    const htmlImg = text.match(/<img[^>]+src=["'](https?:\/\/[^"']+)["']/i);
+                    const uploadedImg = mdImg || htmlImg;
+                    if (uploadedImg) {
+                      imageFromComment = uploadedImg[1];
+                      break;
+                    }
                   }
                 }
 
@@ -482,7 +483,7 @@ jobs:
                   }
                 }
 
-                if (!thumbPath) {
+                if (!skipThumbnail && !thumbPath) {
                   for (const branch of ref ? [ref] : ['main', 'master']) {
                     try {
                       const dir = directory ? `${directory.split('/').map(encodeURIComponent).join('/')}/` : '';

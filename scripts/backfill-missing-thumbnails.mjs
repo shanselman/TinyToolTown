@@ -85,6 +85,7 @@ async function processOne(toolFile) {
 
   const content = fs.readFileSync(toolFile, 'utf8');
   const fm = parseFrontmatter(content);
+  if (fm.skip_thumbnail?.trim() === 'true') return { slug, status: 'opted-out' };
   if (!fm.github_url) return { slug, status: 'no-url' };
 
   const issue = await findIssueForRepo(fm.github_url);

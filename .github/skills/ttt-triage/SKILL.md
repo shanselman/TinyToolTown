@@ -102,6 +102,10 @@ gh auth switch -u shanselman
 **Never label issues with `approved` directly.** Always use `queued-import`.
 The `batch-approve.yml` workflow is the sole writer and drains the queue.
 
+To publish a listing without a preview image, add `skip-thumbnail` before `queued-import`.
+The importer ignores all thumbnail sources and writes `skip_thumbnail: true`
+so the refresh and backfill scripts won't add a thumbnail later.
+
 ### Follow-up Comments
 
 Before making a final decision, check whether the submitter recently commented that they added a license, fixed the repo, or uploaded an image.
